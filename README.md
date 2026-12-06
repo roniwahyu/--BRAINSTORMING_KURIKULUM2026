@@ -14,6 +14,9 @@ Repositori kerja penyusunan Kurikulum OBE Program Studi **Sistem dan Teknologi I
 | CPL, CPMK, BoK dan batas materi | [Dokumen 043 induk](KURIKULUM2026_REVISI/043_MATRIKS_CPL_CPMK_BoK_DAN_BOUNDARY_GUARDRAILS.md) · [Dokumen 037](KURIKULUM2026_REVISI/037_BOUNDARY_OF_TOPICS_DAN_MATRIKS_ANTI_OVERLAP_KURIKULUM.md) | Matriks dan batas antar-MK. |
 | Rencana dan rubrik perangkat ajar | [Manifest perangkat ajar](KURIKULUM2026_REVISI/PERANGKAT_AJAR/README.md) | Penomoran `055`–`100` dan aturan penempatan. |
 | Revisi Web Front End | [Rancangan STI-311](KURIKULUM2026_REVISI/043_STI-311_WEB_FRONT_END_DEVELOPMENT_DASAR_USULAN_07112026.md) · [Audit dampak](KURIKULUM2026_REVISI/LAPORAN_AUDIT_DAMPAK_STI-311.md) | Lingkup baru dan pekerjaan validasi MK hilir. |
+| Kecukupan dosen & rumpun SISTER | [KDS-2026](KURIKULUM2026_REVISI/KEBUTUHAN_DOSEN_DAN_PETA_RUMPUN_ILMU_SISTEKIN_2026_2027_10112026.md) | Draf [U]: analisis 5 dosen tetap, rekomendasi rekrutmen, risiko rumpun SISTER. |
+| Benchmarking klaster vs APTIKOM & CS2023 | [PKR-2026](KURIKULUM2026_REVISI/PEMETAAN_KLASTER_RANTING_ILMU_SISTEKIN_CS2023_APTIKOM_10112026.md) | Draf [U]: pemetaan 3 klaster peminatan; memuat temuan label BoK yang perlu koreksi. |
+| Kondisi repo terkini | [SPR-2026](KURIKULUM2026_REVISI/SURVEY_PEMETAAN_REPO_KURIKULUM2026_REVISI_02122026.md) | Survei & pemetaan repo 2 Desember 2026, daftar temuan P1–P4. |
 | Akses bacaan web | [Portal HTML](KURIKULUM2026_REVISI/index.html) | Navigasi tambahan; perhatikan peringatan versi pada portal. |
 | Aturan untuk kontributor dan agent | [AGENTS.md](AGENTS.md) | Ketentuan proyek, sumber, dan alur kerja. |
 | Akses dokumen SiTI/SISTEKIN dari repo GitHub sumber | [Skill `kurikulum-github-access`](.opencode/skills/kurikulum-github-access/SKILL.md) | Menemukan, membaca, dan mengutip dokumen `KURIKULUM2026_REVISI/` dari repo `roniwahyu/--BRAINSTORMING_KURIKULUM2026`. |
@@ -31,20 +34,22 @@ KURIKULUM2026_REVISI/          Dokumen kurikulum aktif dan bahan kerja
 ├── INDEX.md                   Indeks dokumen dan paket MK, dapat diperbarui dengan skrip
 ├── 003 / 004 / 005 / 007...  Dokumen induk OBE dan struktur kurikulum
 ├── 037 / 043...               Boundary, matriks, dan rancangan STI-311
-├── PERANGKAT_AJAR/            RPS, SAP, outline, asesmen, dan rubrik
+├── KDS-2026 / PKR-2026 / SPR-2026  Draf analisis dosen, benchmarking klaster, survei repo
+├── PERANGKAT_AJAR/            RPS, SAP, outline, asesmen, dan rubrik (055–100 + 113)
 ├── _tools/                    Pemeriksaan dan generator
 ├── HTML/                      Portal dan salinan HTML yang dihasilkan sebelumnya
-├── PDF/ dan DOCX/             Ekspor; versinya perlu diverifikasi
+├── PDF/, DOCX/, EXCEL/        Ekspor; versinya perlu diverifikasi
 └── assets/                    Aset dokumen dan ilustrasi
-KURIKULUM2025/                 Dokumen referensi kurikulum 2025
-KURIKULUM2026_ZCODE/           Dokumen analisis awal/historis
-KURIKULUM2026_REVISI_OPUS5/    Bahan kerja alternatif
+INFORMATIKA_2026/              Bahan kerja proyek sibling Prodi Teknik Informatika
+KPT_FIX_3PRODI/                Bahan kerja KPT tiga prodi
 BUKU_OBE/                      Referensi buku dan panduan OBE
-SURVEY_PEMETAAN2026/           Bahan riset, survei, dan pemetaan
+ARSIP/                         Arsip: KURIKULUM2025 (ground truth SIAKAD),
+                               KURIKULUM2026_ZCODE, KURIKULUM2026_REVISI_OPUS5,
+                               SURVEY_PEMETAAN2026, folder workspace lama
 AGENTS.md                      Instruksi dan sumber kerja proyek
 ```
 
-Untuk data Kurikulum 2025, rujuk [laporan resmi SIAKAD](<KURIKULUM2025/Laporan%20Daftar%20Kurikulum%20Prodi%20Sistekin.pdf>); jangan mengganti sumber primer dengan draft analisis lama. Analisis lama `analisis_vmts_sistekin.md` dan `analisis_mk_sistekin.md` menggunakan metode pembobotan yang tidak tervalidasi; **jangan gunakan skor 47,5%, 57,1% atau 100% dari kedua dokumen tersebut** sebagai kesimpulan akreditasi. Arah AI/Smart Systems + Technopreneurship merujuk keputusan rapat 9 Juni 2026.
+Untuk data Kurikulum 2025, rujuk [laporan resmi SIAKAD](<ARSIP/KURIKULUM2025/Laporan%20Daftar%20Kurikulum%20Prodi%20Sistekin.pdf>) — folder `KURIKULUM2025/` sudah dipindahkan ke `ARSIP/` (per 2 Desember 2026); jangan mengganti sumber primer dengan draft analisis lama. Analisis lama `analisis_vmts_sistekin.md` dan `analisis_mk_sistekin.md` menggunakan metode pembobotan yang tidak tervalidasi; **jangan gunakan skor 47,5%, 57,1% atau 100% dari kedua dokumen tersebut** sebagai kesimpulan akreditasi. Arah AI/Smart Systems + Technopreneurship merujuk keputusan rapat 9 Juni 2026.
 
 ## Statistik beban studi yang disampaikan
 
@@ -62,8 +67,10 @@ Untuk data Kurikulum 2025, rujuk [laporan resmi SIAKAD](<KURIKULUM2025/Laporan%2
 ## Ringkasan status
 
 - Dokumen 005 juga mencatat portofolio **67 MK / 182 SKS** yang ditawarkan; angka ini bukan jumlah paket perangkat ajar yang sudah tersedia.
-- Nomor `055`–`100`: **46 MK Core STI dan pilihan STA/STB/STC**, masing-masing lima Markdown (230 berkas). Berkas tersedia belum berarti mutu dan pengesahannya sudah selesai.
-- Paket `113` untuk **FST-714 Skripsi / Tugas Akhir** juga tersedia dalam lima Markdown, tetapi berada di luar hitungan 46 MK tersebut. Jangan menganggap seluruh FST/MKU sudah memiliki paket.
+- Nomor `055`–`100`: **46 MK Core STI dan pilihan STA/STB/STC**, masing-masing lima Markdown (230 berkas). Bersama paket `113` (**FST-714 Skripsi / Tugas Akhir**, lima Markdown), total berkas perangkat ajar **235**. Berkas tersedia belum berarti mutu dan pengesahannya sudah selesai; jangan menganggap seluruh FST/MKU sudah memiliki paket.
+- **KDS-2026** dan **PKR-2026** berstatus draf [U] belum disahkan. PKR-2026 memuat temuan terverifikasi yang menunggu tindak lanjut Tim Kurikulum: 8 salah label kode BoK pada Dokumen 005 §4, 1 kesalahan aritmetika pada Dokumen 004 §6.2, dan 3 konflik identitas MK antar-dokumen induk (lihat PKR-2026 §8.2–§8.3).
+- **Pindahan folder:** `KURIKULUM2025/` kini berada di `ARSIP/`. Skrip `verify_k2025_ground_truth.py` masih memakai path lama dan **saat ini gagal** — perlu diperbaiki sebelum verifier dipakai lagi (temuan P1 pada SPR-2026).
+- Folder `REKAYASA PERANGKAT LUNAK/` dan `WEB FRONT END/` di dalam `PERANGKAT_AJAR/` berisi duplikat paket 063 dan 065; waspadai sunting-ganda.
 - Revisi **STI-311** diselaraskan pada dokumen Markdown terkait: HTML/CSS dasar–menengah, Flexbox lanjutan, pengenalan Bootstrap/Tailwind dan JavaScript dasar; React/API bukan capaian STI-311 yang baru. Tinjauan dan pengesahan akademik serta keputusan penempatan materi hilir masih diperlukan.
 - Salinan HTML dan ekspor XLSX/DOCX/PDF dapat berbeda dari sumber Markdown. Ekspor yang belum diregenerasi atau diverifikasi **tidak boleh diasumsikan mutakhir**. Dokumen backup/pilot lama dipertahankan sebagai arsip.
 
