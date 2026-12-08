@@ -14,6 +14,10 @@ Kembali ke [README repositori](../README.md) · [Panduan perangkat ajar](PERANGK
 - [043 — matriks induk](043_MATRIKS_CPL_CPMK_BoK_DAN_BOUNDARY_GUARDRAILS.md)
 - [043 — rancangan revisi STI-311](043_STI-311_WEB_FRONT_END_DEVELOPMENT_DASAR_USULAN_07112026.md)
 - [Audit dampak STI-311 dan MK hilir](LAPORAN_AUDIT_DAMPAK_STI-311.md)
+- [KDS-2026 — kebutuhan dosen & peta rumpun ilmu (draf)](KEBUTUHAN_DOSEN_DAN_PETA_RUMPUN_ILMU_SISTEKIN_2026_2027_10112026.md)
+- [PKR-2026 — pemetaan klaster ranting ilmu CS2023 & APTIKOM (draf)](PEMETAAN_KLASTER_RANTING_ILMU_SISTEKIN_CS2023_APTIKOM_10112026.md)
+- [SPR-2026 — survei & pemetaan repo](SURVEY_PEMETAAN_REPO_KURIKULUM2026_REVISI_02122026.md)
+- [Presentasi perkenalan Prodi SISTEKIN — BINUS BDSRC (.pptx)](PRESENTASI_PERKENALAN_SISTEKIN_BINUS_BDSRC.pptx)
 
 ## Perangkat ajar: Core STI dan peminatan
 
@@ -193,6 +197,7 @@ Dokumen bertanda **arsip** atau **pilot lama** dapat berisi informasi historis; 
 - [RPS_STI-311_Web_Front_End_Development_V2_VANILLA_REV2.md](RPS_STI-311_Web_Front_End_Development_V2_VANILLA_REV2.md) — arsip/pilot lama
 - [RPS_STI-416_Web_Back_End_Development.md](RPS_STI-416_Web_Back_End_Development.md)
 - [RPS_STI-416_Web_Back_End_Development_V2_SIMPLIFIED.md](RPS_STI-416_Web_Back_End_Development_V2_SIMPLIFIED.md)
+- [SURVEY_PEMETAAN_REPO_KURIKULUM2026_REVISI_02122026.md](SURVEY_PEMETAAN_REPO_KURIKULUM2026_REVISI_02122026.md)
 - [VERIFIKASI_KESELARASAN_RPS_STI416_V2_DENGAN_DOK_007.md](VERIFIKASI_KESELARASAN_RPS_STI416_V2_DENGAN_DOK_007.md)
 
 ---

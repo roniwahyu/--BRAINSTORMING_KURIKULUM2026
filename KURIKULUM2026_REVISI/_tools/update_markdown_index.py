@@ -56,6 +56,10 @@ def build() -> str:
         ('043_MATRIKS_CPL_CPMK_BoK_DAN_BOUNDARY_GUARDRAILS.md', '043 — matriks induk'),
         ('043_STI-311_WEB_FRONT_END_DEVELOPMENT_DASAR_USULAN_07112026.md', '043 — rancangan revisi STI-311'),
         ('LAPORAN_AUDIT_DAMPAK_STI-311.md', 'Audit dampak STI-311 dan MK hilir'),
+        ('KEBUTUHAN_DOSEN_DAN_PETA_RUMPUN_ILMU_SISTEKIN_2026_2027_10112026.md', 'KDS-2026 — kebutuhan dosen & peta rumpun ilmu (draf)'),
+        ('PEMETAAN_KLASTER_RANTING_ILMU_SISTEKIN_CS2023_APTIKOM_10112026.md', 'PKR-2026 — pemetaan klaster ranting ilmu CS2023 & APTIKOM (draf)'),
+        ('SURVEY_PEMETAAN_REPO_KURIKULUM2026_REVISI_02122026.md', 'SPR-2026 — survei & pemetaan repo'),
+        ('PRESENTASI_PERKENALAN_SISTEKIN_BINUS_BDSRC.pptx', 'Presentasi perkenalan Prodi SISTEKIN — BINUS BDSRC (.pptx)'),
     ]
     for filename, label in quick:
         path = ROOT / filename
