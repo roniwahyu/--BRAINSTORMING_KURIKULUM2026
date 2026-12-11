@@ -196,43 +196,52 @@ Gambar 1\. Pemetaan Kurikulum	31
 
 # **DAFTAR LAMPIRAN**
 
-Lampiran 1\. ST Tim Penyusun Kurikulum	83  
-Lampiran 2\. SK Penetapan Kurikulum	84  
-Lampiran 3\. Berita Acara Penyusunan Kurikulum	84  
-Lampiran 4\. Notulensi Rapat Kurikulum	84  
-Lampiran 5\. Daftar Hadir Rapat Kurikulum	85  
-Lampiran 6\. Dokumentasi FGD Stakeholder	86  
-Lampiran 7\. Daftar Hadir FGD Stakeholder	87  
-Lampiran 8\. Hasil Tracer Study	89  
-Lampiran 9\. Hasil Analisis Kebutuhan Stakeholder	90  
-Lampiran 10\. Hasil Benchmarking Kurikulum	90  
-Lampiran 11\. Profil Lulusan dan Deskripsinya	90  
-Lampiran 12\. Rumusan CPL	91  
-Lampiran 13\. Matriks Profil Lulusan dengan CPL	92  
-Lampiran 14\. Matriks CPL dengan KKNI/SN-Dikti	92  
-Lampiran 15\. Matriks Bahan Kajian dengan Mata Kuliah	93  
-Lampiran 16\. Matriks CPL dengan Bahan Kajian	95  
-Lampiran 17\. Matriks CPL dengan Mata Kuliah	96  
-Lampiran 18\. Daftar Mata Kuliah	97  
-Lampiran 19\. Struktur Kurikulum per Semester	101  
-Lampiran 20\. Peta Kurikulum	103  
-Lampiran 21\. Daftar Mata Kuliah Pilihan/Konsentrasi	104  
-Lampiran 22\. RPS seluruh mata kuliah	104  
-Lampiran 23\. Rencana Tugas Mahasiswa	104  
-Lampiran 24\. Rubrik Penilaian	104  
-Lampiran 25\. Instrumen Penilaian CPL	104  
-Lampiran 26\. Pedoman MBKM Program Studi	105  
-Lampiran 27\. SOP Pelaksanaan MBKM	105  
-Lampiran 28\. Format Rekognisi/Konversi MBKM	105  
-Lampiran 29\. SOP Penyusunan dan Peninjauan RPS	106  
-Lampiran 30\. SOP Evaluasi Kurikulum	106  
-Lampiran 31\. SOP Penilaian Pembelajaran	106  
-Lampiran 32\. SOP Tugas Akhir/Skripsi	106  
-Lampiran 33\. Roadmap Penelitian Program Studi	106  
-Lampiran 34\. Roadmap Pengabdian kepada Masyarakat Program Studi	106  
-Lampiran 35\. Pemetaan Dosen Berdasarkan Bidang Keahlian	106  
-Lampiran 36\. Pemetaan Laboratorium dan Sarana Pendukung Pembelajaran	106  
-Lampiran 37\. Dokumen Sistem Penjaminan Mutu Internal terkait kurikulum	106
+Struktur lampiran mengikuti 38 butir `Template_KPT_2024.docx`. Status mengikuti klasifikasi Dok 038:
+🟢 SIAP · 🟡 RAKIT · 🟠 PENULISAN BARU · 🔴 UPPS (data institusi).
+
+| No | Butir Lampiran (Template KPT 2024) | Status | Sumber / Catatan |
+|:---:|---|:--:|---|
+| 1 | SK Tim Penyusun Kurikulum | 🔴 | Surat Tugas Dekan FSTI No. 025/PTS.030.H9.FSTI/ST/VIII/2026 |
+| 2 | SK Penetapan Kurikulum | 🔴 | SK Rector — menunggu pengesahan |
+| 3 | Berita Acara Penyusunan Kurikulum | 🔴 | Sekretariat Kurikulum |
+| 4 | Notulensi Rapat Kurikulum | 🔴 | `ARSIP/KURIKULUM2025/Notulensi Rapat VMTS & Kurikulum ... 090626.pdf` + rapat lanjutan |
+| 5 | Daftar Hadir Rapat Kurikulum | 🔴 | Arsip sekretariat |
+| 6 | Dokumentasi FGD Stakeholder | 🔴 | Arsip fakultas |
+| 7 | Daftar Hadir FGD Stakeholder | 🔴 | Arsip fakultas |
+| 8 | Hasil Tracer Study | 🟡 | Instrumen Dok 010; data riil dari PMB/UPPS |
+| 9 | Hasil Analisis Kebutuhan Stakeholder | 🟢 | Dok 001 + Dok 010 |
+| 10 | Hasil Benchmarking Kurikulum | 🟢 | Dok 001 |
+| 11 | Profil Lulusan dan Deskripsinya | 🟢 | Dok 002 |
+| 12 | Rumusan CPL | 🟢 | Dok 003 + Dok 009A–009E |
+| 13 | Matriks Profil Lulusan dengan CPL | 🟢 | Dok 003 §6 |
+| 14 | Matriks CPL dengan KKNI/SN-Dikti | 🟢 | Dok 003 |
+| 15 | Matriks CPL dengan Bahan Kajian | 🟢 | Dok 003 §4–§5 |
+| 16 | Matriks Bahan Kajian dengan Mata Kuliah | 🟢 | Dok 004 §6 |
+| 17 | Matriks CPL dengan Mata Kuliah | 🟢 | Dok 004 §3–§4 |
+| 18 | Daftar Mata Kuliah | 🟢 | Dok 005 §3 |
+| 19 | Struktur Kurikulum per Semester | 🟢 | Dok 005 §3 |
+| 20 | Peta Kurikulum | 🟠 | Dok 005 + Dok 012 |
+| 21 | Daftar Mata Kuliah Pilihan/Konsentrasi | 🟢 | Dok 005 §4 + Dok 006 |
+| 22 | RPS seluruh mata kuliah | 🟢 | `PERANGKAT_AJAR/055_1`–`100_1` (46 MK) + `113_1` |
+| 23 | Rencana Tugas Mahasiswa | 🟠 | Dok 007 + Dok 018 |
+| 24 | Rubrik Penilaian | 🟢 | Dok 018 (4 klaster K-1 s.d. K-4) + Dok 008 |
+| 25 | Instrumen Penilaian CPL | 🟡 | Dok 008 + Dok 018 |
+| 26 | Pedoman MBKM Program Studi | 🟢 | Dok 006 + Dok 034 |
+| 27 | SOP Pelaksanaan MBKM | 🟠 | Dok 006 + Dok 034 |
+| 28 | Format Rekognisi/Konversi MBKM | 🟢 | Dok 006 + Dok 034 + Dok 024 |
+| 29 | Daftar Mitra MBKM | 🔴 | Data MoU DUDI/kampus — Bagian Kerjasama/UPPS |
+| 30 | SOP Penyusunan dan Peninjauan RPS | 🟠 | Dok 007 + Dok 032 + Dok 052 |
+| 31 | SOP Evaluasi Kurikulum | 🟡 | Dok 010 + Dok 017 |
+| 32 | SOP Penilaian Pembelajaran | 🟡 | Dok 008 + Dok 018 |
+| 33 | SOP Tugas Akhir/Skripsi | 🟡 | Dok 009 |
+| 34 | Roadmap Penelitian Program Studi | 🔴 | UPPS/LPPM |
+| 35 | Roadmap Pengabdian kepada Masyarakat Program Studi | 🔴 | UPPS/LPPM |
+| 36 | Pemetaan Dosen Berdasarkan Bidang Keahlian | 🔴 | Bagian Kepegawaian/Fakultas |
+| 37 | Pemetaan Laboratorium dan Sarana Pendukung Pembelajaran | 🔴 | Bagian Sarana-Prasarana |
+| 38 | Dokumen Sistem Penjaminan Mutu Internal terkait kurikulum | 🔴 | LPM/UPPS |
+
+**Rekapitulasi status:** 🟢 SIAP 14 · 🟡 RAKIT 5 · 🟠 PENULISAN BARU 4 · 🔴 UPPS 15 = **38 lampiran**.
+Nomor halaman tidak dicantumkan karena pagination dibangkitkan ulang saat ekspor ke DOCX/PDF.
 
 # **DAFTAR SINGKATAN**
 
@@ -262,7 +271,7 @@ Lampiran 37\. Dokumen Sistem Penjaminan Mutu Internal terkait kurikulum	106
 
 # **BAB I** **IDENTITAS PROGRAM STUDI**
 
-1. ## **Identitas Program Studi**
+## **1.1 Identitas Program Studi**
 
 **Tabel 2\.** Identitas Program Studi
 
@@ -490,7 +499,7 @@ Program Studi S1 Sistem dan Teknologi Informasi mengembangkan penyelenggaraan pe
 
 # **BAB V** **PROFIL LULUSAN, PEO, DAN CAPAIAN PEMBELAJARAN LULUSAN**
 
-1. ## **Program Educational Objectives**
+## **5.1 Program Educational Objectives**
 
    **Tabel 7\.** Program Educational Objectives
 
@@ -500,7 +509,7 @@ Program Studi S1 Sistem dan Teknologi Informasi mengembangkan penyelenggaraan pe
 | **PEO-2** | Digital Innovation and Technopreneurship — Dalam 3–5 tahun setelah lulus, alumni mampu menghasilkan inovasi, produk, layanan, perbaikan proses, atau usaha digital yang relevan, etis, berkelanjutan, dan memberikan nilai tambah bagi pengguna, organisasi, industri, atau masyarakat. |
 | **PEO-3** | Advanced Study, Research, and Lifelong Learning — Dalam 3–5 tahun setelah lulus, alumni mampu mengembangkan kompetensi melalui studi lanjut (S2/S3), penelitian terapan, sertifikasi profesional, komunitas keilmuan, atau pembelajaran sepanjang hayat serta menunjukkan kepemimpinan sesuai konteksnya. |
 
-   2. ## **Profil Lulusan**
+## **5.2 Profil Lulusan**
 
 Profil Lulusan dirumuskan dengan mempertimbangkan visi keilmuan Program Studi, arah strategis FSTI, kurikulum sebelumnya, kebutuhan pengguna lulusan, tracer study, perkembangan profesi Informatika, peta okupasi/SKKNI yang relevan, serta rujukan APTIKOM. Empat PL Kurikulum 2026 merepresentasikan jalur profesi utama, pengembangan karier akademik/riset, dan kewirausahaan teknologi. Profil lulusan dirumuskan pada Tabel 8\.
 
@@ -512,7 +521,6 @@ Profil Lulusan dirumuskan dengan mempertimbangkan visi keilmuan Program Studi, a
 | **PL-2** | Cloud Infrastructure, Cybersecurity & Smart Systems Integrator | Sarjana yang mampu merancang dan mengelola infrastruktur cloud (Cloud Native/DevOps), mengintegrasikan IoT dan sistem cerdas, mengamankan aset informasi, serta menegakkan tata kelola dan audit TI. |
 | **PL-3** | UI/UX Designer & Digital Platform Engineer | Sarjana yang mampu merancang pengalaman pengguna berbasis riset (UI/UX), merekayasa antarmuka modern, membangun arsitektur microservices, serta mengintegrasikan platform digital terdistribusi skala besar. |
 | **PL-4** | Digital Technopreneur & IT Product Innovator | Sarjana berjiwa kewirausahaan teknologi yang mampu memvalidasi pasar, merancang model bisnis (Lean Startup), membangun MVP, mengelola proyek Agile/Scrum, serta mendirikan tech startup berbasis sistem cerdas. |
-|  |  |  |
 
 ## **5.3 Rumusan Capaian Pembelajaran Lulusan**
 
@@ -669,7 +677,7 @@ Bahan kajian Program Studi Sistem dan Teknologi Informasi (SISTEKIN) ditetapkan 
 | ----- | ----- | ----- | ----- |
 | BK-IS01..IS21 (Sistem Informasi) | Dasar s.d. Lanjut | Sedang s.d. Luas | Diturunkan menjadi 28 MK Core STI \+ 13 MK FSTI |
 | BK-IT01..IT15 (Teknologi Informasi) | Dasar s.d. Lanjut | Sedang s.d. Luas | Diturunkan menjadi MK Core STI \+ 18 MK peminatan |
-| AI/ML/Data (IS16, IS18, IT02) | Lanjut (C5–C6) | Luas | Pipeline AI 5 tahap: STI-307 → STI-413 → STI-624 → STI-726 |
+| AI/ML/Data (IS16, IS18, IT02) | Lanjut (C5–C6) | Luas | Pipeline AI 5 tahap: `FST-204` (Sem 2) → `STI-307` (Sem 3) → `STI-413`/`STI-414` (Sem 4) → `STI-624` (Sem 6) → `STI-726` (Sem 7) |
 | Cloud/Cyber (IS19, IT05, IT06) | Menengah s.d. Lanjut | Sedang | STI-417 Cloud → STI-418/519 Security → peminatan P2 |
 | Platform/UI-UX (IS17, IT04, IT10) | Menengah s.d. Lanjut | Sedang | STI-308 UI/UX → STI-311/416 Web → peminatan P3 |
 
@@ -687,9 +695,9 @@ Mata kuliah dalam kurikulum Program Studi Sistem dan Teknologi Informasi (SISTEK
 | ----- | ----- | ----- | ----- | ----- | ----- |
 | 1 | 56 MK Kurikulum 2025 | 146 | CPL K2025 | Dievaluasi terhadap 14 CPL K2026 | Ekivalensi 5 kategori  |
 | 2 | 34 MK (E1 \- Penuh) | — | Selaras penuh | Dipertahankan | Alih nilai langsung |
-| 3 | 10 MK (E2 \- Bersyarat) | — | Selaras bersyarat | Direvisi | Uji penyetaraan |
+| 3 | 11 MK (E2 \- Bersyarat) | — | Selaras bersyarat | Direvisi | Uji penyetaraan |
 | 4 | 8 MK (E3 \- Gabungan) | — | Digabung | Digabung | Klaster peleburan G1-G4 |
-| 5 | 1 MK (E4 \- Pecah) \+ 3 MK (E5 \- Tanpa Padanan) | — | Pecah/Hapus | Direkonstruksi/Dihapus | MK pengganti dirumuskan  |
+| 5 | 1 MK (E4 \- Pecah) \+ 2 MK (E5 \- Tanpa Padanan) | — | Pecah/Hapus | Direkonstruksi/Dihapus | Status E5 dipertahankan (Dok 026) |
 
 ## **7.3 Pembentukan Mata Kuliah Baru**
 
@@ -699,7 +707,7 @@ Mata kuliah dalam kurikulum Program Studi Sistem dan Teknologi Informasi (SISTEK
 | ----- | ----- | ----- | ----- | ----- | ----- |
 | 1 | CPL-09 (KK1), CPL-10 (KK2) | BK-IS16/18 | STI-726 Integrasi Layanan Cerdas Berbasis AI | 3 | Penciri AI & smart systems |
 | 2 | CPL-11 (KK3) | BK-IS19/IT05 | STI-417 Komputasi Awan | 3 | Fondasi cloud |
-| 3 | CPL-13 (KK5) | BK-IS17/IT10 | STI-308 UI/UX Design & Prototyping | 3 | Penciri platform |
+| 3 | CPL-13 (KK5) | BK-IS17/IT10 | `STI-308` Desain & Prototyping UI/UX | 3 | Penciri platform |
 | 4 | CPL-14 (KK6) | BK-IS15/IT13 | STI-728 Inovasi Teknologi & Startup Digital | 3 | Penciri technopreneurship |
 | 5 | CPL-09 s.d. CPL-14 | BK peminatan | 18 MK Pilihan Peminatan (STA/STB/STC) | 54 | 3 jalur spesialisasi @18 SKS |
 
@@ -707,63 +715,79 @@ Mata kuliah dalam kurikulum Program Studi Sistem dan Teknologi Informasi (SISTEK
 
 **Tabel 17\.** Daftar Mata Kuliah
 
-| No | Kode MK |  | Nama Mata Kuliah | SKS | Semester | Jenis MK | Prasyarat |
-| :---: | :---: | :---- | ----- | ----- | ----- | ----- | ----- |
-| 1 |  | MKU-101 | Agama I | 2 | 1 | MKWU | \- |
-| 2 |  | MKU-102 | Pancasila | 2 | 1 | MKWU | \- |
-| 3 |  | MKU-103 | Bahasa Indonesia | 2 | 1 | MKWU | \- |
-| 4 |  | FST-101 | Dasar Teknologi Digital | 2 | 1 | FSTI | \- |
-| 5 |  | FST-102 | Algoritma dan Pemrograman | 3 | 1 | FSTI | \- |
-| 6 |  | STI-101 | Pengantar Sistem dan Teknologi Informasi | 2 | 1 | Core STI | \- |
-| 7 |  | STI-102 | Kalkulus | 3 | 1 | Core STI | \- |
-| 8 |  | STI-103 | Arsitektur dan Organisasi Sistem Teknologi Informasi | 3 | 1 | Core STI | \- |
-| 9 |  | MKU-204 | Kewirausahaan I | 2 | 2 | MKWU | MKU-103 |
-| 10 |  | FST-203 | Struktur Data dan Algoritma | 3 | 2 | FSTI | STI-103 |
-| 11 |  | FST-204 | Pengantar Kecerdasan Artifisial & Data | 2 | 2 | FSTI | FST-101 |
-| 12 |  | FST-205 | Basic English for IT | 2 | 2 | FSTI | FST-102 |
-| 13 |  | FST-206 | Etika Profesi & Hukum Digital | 2 | 2 | FSTI | MKU-101 |
-| 14 |  | FST-207 | Sistem Basis Data | 3 | 2 | FSTI | MKU-102 |
-| 15 |  | STI-204 | Matematika Diskrit dan Logika | 3 | 2 | Core STI | STI-101 |
-| 16 |  | STI-205 | Aljabar Linear dan Matriks | 3 | 2 | Core STI | STI-102 |
-| 17 |  | STI-306 | Analisis dan Perancangan Sistem Informasi | 3 | 3 | Core STI | STI-204; FST-207 |
-| 18 |  | STI-307 | Sistem Cerdas | 2 | 3 | Core STI | STI-205; FST-204 |
-| 19 |  | STI-308 | UI/UX Design & Prototyping | 3 | 3 | Core STI | FST-203 |
-| 20 |  | STI-309 | Rekayasa Perangkat Lunak | 3 | 3 | Core STI | FST-204 |
-| 21 |  | STI-310 | Sistem Operasi | 3 | 3 | Core STI | FST-205 |
-| 22 |  | STI-311 | Web Front End Development | 3 | 3 | Core STI | FST-206 |
-| 23 |  | STI-312 | Jaringan Komputer | 3 | 3 | Core STI | FST-207 |
-| 24 |  | STI-413 | Machine Learning | 3 | 4 | Core STI | STI-306; STI-205; STI-307 |
-| 25 |  | STI-414 | Pengantar NLP & Information Retrieval | 2 | 4 | Core STI | STI-307 |
-| 26 |  | STI-415 | Data Warehouse & Business Intelligence | 3 | 4 | Core STI | STI-308; FST-207 |
-| 27 |  | STI-416 | Web Back End Development | 3 | 4 | Core STI | STI-309; STI-311; FST-207 |
-| 28 |  | STI-417 | Komputasi Awan (Cloud Computing) | 3 | 4 | Core STI | STI-310; STI-312 |
-| 29 |  | STI-418 | Dasar Keamanan Informasi | 2 | 4 | Core STI | STI-311; STI-312 |
-| 30 |  | FST-408 | Probabilitas dan Statistika | 3 | 4 | FSTI | STI-312 |
-| 31 |  | MKU-405 | Kewarganegaraan | 2 | 4 | MKWU | MKU-204 |
-| 32 |  | MKU-406 | Agama II | 0 | 4 | MKWU | MKU-101 |
-| 33 |  | STI-519 | Keamanan Informasi Lanjut | 3 | 5 | Core STI | STI-413; STI-418 |
-| 34 |  | STI-520 | Data Mining & Visualisasi Data | 3 | 5 | Core STI | STI-414; STI-413; STI-415 |
-| 35 |  | STI-521 | Internet of Things (IoT) | 3 | 5 | Core STI | STI-415; STI-312; STI-310 |
-| 36 |  | STI-522 | Pemrograman Aplikasi Mobile | 3 | 5 | Core STI | STI-416; STI-311 |
-| 37 |  | STI-523 | Manajemen Proyek TI | 3 | 5 | Core STI | STI-417; STI-306; STI-309 |
-| 38 |  | MKU-507 | Kuliah Pengabdian Kepada Masyarakat (KPM) | 3 | 5 | MKWU | STI-418 |
-| 39 |  | STA-STB-STC | MK Pilihan Peminatan 1 | 3 | 5 | Peminatan | STA-501: STI-307; STB-501: STI-312 dan STI-418; STC-501: STI-308 |
-| 40 |  | MKU-508 | Kewirausahaan II | 0 | 5 | MKWU | FST-408; MKU-204 |
-| 41 |  | STI-624 | Integrasi Layanan Cerdas Berbasis AI | 3 | 6 | Core STI | STI-519; STI-413; STI-416 |
-| 42 |  | STI-625 | Smart City & Pemerintahan Digital | 2 | 6 | Core STI | STI-520; STI-521 |
-| 43 |  | STI-626 | Deep Learning & Neural Networks | 3 | 6 | Core STI | STI-521; STI-413 |
-| 44 |  | STI-627 | Digital Platform Engineering | 3 | 6 | Core STI | STI-522; STI-416 |
-| 45 |  | FST-611 | Metodologi Penelitian | 2 | 6 | FSTI | STI-523 |
-| 46 |  | STA-STB-STC | MK Pilihan Peminatan 2 | 3 | 6 | Peminatan | STA-601: STI-102 dan STI-205; STB-601: STI-417; STC-601: STI-306 |
-| 47 |  | STA-STB-STC | MK Pilihan Peminatan 3 | 3 | 6 | Peminatan | STA-602: STI-307; STB-602: STI-418; STC-602: STI-416 |
-| 48 |  | STI-728 | Inovasi Teknologi dan Startup Digital | 3 | 7 | Core STI | STI-624; STI-627; MKU-204 |
-| 49 |  | FST-610 | Capstone Project FSTI | 3 | 7 | FSTI | STI-625; STI-523 |
-| 50 |  | FST-612 | Praktik Kerja Lapangan (PKL) | 3 | 7 | FSTI | STI-626 |
-| 51 |  | FST-613 | Pra-Skripsi / Seminar Proposal | 2 | 7 | FSTI | STI-627; FST-611 |
-| 52 |  | STA-STB-STC | MK Pilihan Peminatan 4 | 3 | 7 | Peminatan | STA-701: STI-413 dan STI-624; STB-701: STI-101; STC-701: STI-311 |
-| 53 |  | STA-STB-STC | MK Pilihan Peminatan 5 | 3 | 7 | Peminatan | STA-702: STI-413 dan STI-416; STB-702: STI-101; STC-702: STI-416 |
-| 54 |  | STA-STB-STC | MK Pilihan Peminatan 6 | 3 | 7 | Peminatan | STA-703: STI-626 dan STI-521; STB-703: STI-306; STC-703: STI-523 |
-| 55 |  | FST-714 | Skripsi / Tugas Akhir | 6 | 8 | FSTI | FST-613; STI-728 |
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Semester | Tipe | Jenis MK | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|:---:|---|
+| 1 | `FST-101` | Dasar Teknologi Digital | *Fundamentals of Digital Technology* | 2 | 1 | Teori | FSTI | — |
+| 2 | `FST-102` | Algoritma dan Pemrograman | *Algorithms and Programming* | 3 | 1 | +P | FSTI | — |
+| 3 | `STI-101` | Pengantar Sistem dan Teknologi Informasi | *Introduction to Systems and Information Technology* | 2 | 1 | Teori | Core STI | — |
+| 4 | `STI-102` | Kalkulus | *Calculus* | 3 | 1 | Teori | Core STI | — |
+| 5 | `STI-103` | Arsitektur dan Organisasi Sistem Teknologi Informasi | *Information Technology Systems Architecture and Organization* | 3 | 1 | Teori | Core STI | — |
+| 6 | `MKU-101` | Agama I | *Religious Education I* | 2 | 1 | Teori | MKWU | — |
+| 7 | `MKU-102` | Pancasila | *Pancasila Education* | 2 | 1 | Teori | MKWU | — |
+| 8 | `MKU-103` | Bahasa Indonesia | *Indonesian Language* | 2 | 1 | Teori | MKWU | — |
+| 9 | `STI-204` | Matematika Diskrit dan Logika | *Discrete Mathematics and Logic* | 3 | 2 | Teori | Core STI | `STI-103` |
+| 10 | `STI-205` | Aljabar Linear dan Matriks | *Linear Algebra and Matrices* | 3 | 2 | Teori | Core STI | `STI-102` |
+| 11 | `FST-203` | Struktur Data dan Algoritma | *Data Structures and Algorithms* | 3 | 2 | +P | FSTI | `FST-102` |
+| 12 | `FST-204` | Pengantar Kecerdasan Artifisial & Data | *Introduction to Artificial Intelligence and Data* | 2 | 2 | Teori | FSTI | `FST-101` |
+| 13 | `FST-205` | Bahasa Inggris Dasar untuk TI | *Basic English for IT* | 2 | 2 | Teori | FSTI | — |
+| 14 | `FST-206` | Etika Profesi & Hukum Digital | *Professional Ethics & Cyber Law* | 2 | 2 | Teori | FSTI | — |
+| 15 | `FST-207` | Sistem Basis Data | *Database Systems* | 3 | 2 | +P | FSTI | `FST-102` |
+| 16 | `MKU-204` | Kewirausahaan I | *Entrepreneurship I* | 2 | 2 | Teori | MKWU | — |
+| 17 | `STI-306` | Analisis dan Perancangan Sistem Informasi | *Information Systems Analysis and Design* | 3 | 3 | Teori | Core STI | `STI-101`, `FST-207` |
+| 18 | `STI-307` | Sistem Cerdas | *Intelligent Systems* | 2 | 3 | Teori | Core STI | `STI-204`, `FST-204` |
+| 19 | `STI-308` | Desain & Prototyping UI/UX | *UI/UX Design & Prototyping* | 3 | 3 | +P | Core STI | `FST-101` |
+| 20 | `STI-309` | Rekayasa Perangkat Lunak | *Software Engineering* | 3 | 3 | Teori | Core STI | `FST-203` |
+| 21 | `STI-310` | Sistem Operasi | *Operating Systems* | 3 | 3 | Teori | Core STI | `STI-103` |
+| 22 | `STI-311` | Pengembangan Web Front End | *Web Front End Development* | 3 | 3 | +P | Core STI | `FST-102` |
+| 23 | `STI-312` | Jaringan Komputer | *Computer Networks* | 3 | 3 | +P | Core STI | `STI-103` |
+| 24 | `STI-413` | Pembelajaran Mesin | *Machine Learning* | 3 | 4 | +P | Core STI | `STI-205`, `STI-307` |
+| 25 | `STI-414` | Pengantar NLP & Temu Balik Informasi | *Introduction to NLP & Information Retrieval* | 2 | 4 | +P | Core STI | `STI-307` |
+| 26 | `STI-415` | Gudang Data & Kecerdasan Bisnis | *Data Warehouse & Business Intelligence* | 3 | 4 | +P | Core STI | `FST-207` |
+| 27 | `STI-416` | Pengembangan Web Back End | *Web Back End Development* | 3 | 4 | +P | Core STI | `FST-207`, `STI-311` |
+| 28 | `STI-417` | Komputasi Awan | *Cloud Computing* | 3 | 4 | Teori | Core STI | `STI-312`, `STI-310` |
+| 29 | `STI-418` | Dasar Keamanan Informasi | *Fundamentals of Information Security* | 2 | 4 | Teori | Core STI | `STI-312` |
+| 30 | `FST-408` | Probabilitas dan Statistika | *Probability and Statistics* | 3 | 4 | Teori | FSTI | `STI-102` |
+| 31 | `MKU-405` | Kewarganegaraan | *Civic Education* | 2 | 4 | Teori | MKWU | — |
+| 32 | `MKU-406` | Agama II | *Religious Education II* | 0 | 4 | Teori | MKWU | — (Kebijakan UWG, Sem 4) |
+| 33 | `STI-519` | Keamanan Informasi Lanjut | *Advanced Information Security* | 3 | 5 | Teori | Core STI | `STI-418` |
+| 34 | `STI-520` | Penambangan Data & Visualisasi Data | *Data Mining & Data Visualization* | 3 | 5 | +P | Core STI | `STI-413`, `STI-415` |
+| 35 | `STI-521` | Internet untuk Segala (IoT) | *Internet of Things (IoT)* | 3 | 5 | +P | Core STI | `STI-312`, `STI-310` |
+| 36 | `STI-522` | Pemrograman Aplikasi Mobile | *Mobile Application Programming* | 3 | 5 | +P | Core STI | `STI-311`, `STI-416` |
+| 37 | `STI-523` | Manajemen Proyek TI | *IT Project Management* | 3 | 5 | Teori | Core STI | `STI-306`, `STI-309` |
+| 38 | `MKU-507` | Kuliah Pengabdian Kepada Masyarakat (KPM) | *Community Service Program (KPM)* | 3 | 5 | Praktik | MKWU | ≥ 80 SKS |
+| 39 | `STA/B/C-501` | **MK Pilihan Peminatan 1** | *Elective Specialization Course 1* | 3 | 5 | Elektif | Peminatan | Lihat Catatan Peminatan 1 |
+| 40 | `MKU-508` | Kewirausahaan II | *Entrepreneurship II* | 0 | 5 | Teori | MKWU | — (Kebijakan UWG, Sem 5) |
+| 41 | `STI-624` | Pembelajaran Mendalam & Jaringan Saraf | *Deep Learning & Neural Networks* | 3 | 6 | +P | Core STI | `STI-413` |
+| 42 | `STI-625` | Rekayasa Platform Digital | *Digital Platform Engineering* | 3 | 6 | +P | Core STI | `STI-416` |
+| 43 | `FST-611` | Metodologi Penelitian | *Research Methodology* | 2 | 6 | Teori | FSTI | ≥ 76 SKS |
+| 44 | `FST-610` | Capstone Project FSTI | *FSTI Multidisciplinary Capstone Project* | 3 | 6 | Proyek | FSTI | `STI-523`, ≥ 100 SKS |
+| 45 | `FST-612` | Praktik Kerja Lapangan (PKL) | *Field Work Practice / Internship* | 3 | 6 | Magang | FSTI | ≥ 100 SKS |
+| 46 | `FST-613` | Pra-Skripsi / Seminar Proposal | *Pre-Thesis / Proposal Seminar* | 2 | 6 | Seminar | FSTI | `FST-611` (bersamaan), ≥ 100 SKS |
+| 47 | `STA/B/C-601` | **MK Pilihan Peminatan 2** | *Elective Specialization Course 2* | 3 | 6 | Elektif | Peminatan | Lihat Catatan Peminatan 2 |
+| 48 | `STI-726` | Integrasi Layanan Cerdas Berbasis AI | *AI-Based Smart Service Integration* | 3 | 7 | +P | Core STI | `STI-413`, `STI-416` |
+| 49 | `STI-727` | Smart City & Pemerintahan Digital | *Smart City & Digital Governance* | 2 | 7 | Teori | Core STI | `STI-521` |
+| 50 | `STI-728` | Inovasi Teknologi dan Startup Digital | *Technology Innovation and Digital Startup* | 3 | 7 | +P | Core STI | `STI-625`, `MKU-204` |
+| 51 | `STA/B/C-602` | **MK Pilihan Peminatan 3** | *Elective Specialization Course 3* | 3 | 7 | Elektif | Peminatan | Lihat Catatan Peminatan 3 |
+| 52 | `STA/B/C-701` | **MK Pilihan Peminatan 4** | *Elective Specialization Course 4* | 3 | 7 | Elektif | Peminatan | Lihat Catatan Peminatan 4 |
+| 53 | `STA/B/C-702` | **MK Pilihan Peminatan 5** | *Elective Specialization Course 5* | 3 | 7 | Elektif | Peminatan | Lihat Catatan Peminatan 5 |
+| 54 | `STA/B/C-703` | **MK Pilihan Peminatan 6** | *Elective Specialization Course 6* | 3 | 7 | Elektif | Peminatan | Lihat Catatan Peminatan 6 |
+| 55 | `FST-714` | Skripsi / Tugas Akhir | *Undergraduate Thesis / Final Project* | 6 | 8 | Mandiri | FSTI | `FST-613`, ≥ 120 SKS |
+
+> **Catatan Peminatan 1 (Semester 5 — pilih 1 MK / 3 SKS sesuai jalur):**
+> * **P1 Integrated Smart Systems:** `STA-501` Sistem Pendukung Keputusan (+P, 3 SKS, prasyarat `STI-307`)
+> * **P2 Cloud Infrastructure & Cybersecurity:** `STB-501` Keamanan Jaringan dan Forensik Digital (+P, 3 SKS, prasyarat `STI-312`, `STI-418`)
+> * **P3 Digital Platform Engineering:** `STC-501` Riset & Desain Pengalaman Pengguna (UX) (+P, 3 SKS, prasyarat `STI-308`)
+
+> **Catatan Peminatan 2 (Semester 6 — pilih 1 MK / 3 SKS sesuai jalur):**
+> * **P1:** `STA-601` Rekayasa Big Data dan Komputasi Terdistribusi (+P, 3 SKS, prasyarat `FST-207`, `STI-415`)
+> * **P2:** `STB-601` Arsitektur Cloud & DevOps (+P, 3 SKS, prasyarat `STI-417`)
+> * **P3:** `STC-601` Rekayasa & Otomasi Proses Bisnis (BPA) (+P, 3 SKS, prasyarat `STI-306`)
+
+> **Catatan Peminatan 3–6 (Semester 7 — pilih 4 MK / 12 SKS sesuai jalur):**
+> * **P1:** `STA-602` Sistem Agen Cerdas (+P, `STI-307`) · `STA-701` MLOps dan Alur Pipa AI (+P, `STI-413`, `STI-726`) · `STA-702` AI Percakapan dan Asisten Cerdas (+P, `STI-413`, `STI-416`) · `STA-703` Pengawasan Cerdas dan Analitika IoT (+P, `STI-624`, `STI-521`)
+> * **P2:** `STB-602` Manajemen Risiko Keamanan Siber (Teori, `STI-418`) · `STB-701` Tata Kelola & Kepatuhan TI (COBIT 2019) (Teori, `STI-101`) · `STB-702` Manajemen Layanan TI (ITIL 4) (Teori, `STI-101`) · `STB-703` Arsitektur Enterprise (TOGAF) (Teori, `STI-306`)
+> * **P3:** `STC-602` Rekayasa Aplikasi Industri Vertikal (FinTech & EdTech) (+P, `STI-416`) · `STC-701` Media Imersif & Pengembangan XR (+P, `STI-311`) · `STC-702` Arsitektur SaaS & Multi-Tenansi (+P, `STI-416`) · `STC-703` Manajemen Produk Digital & Praktik Agile (Teori, `STI-523`)
+
 
 ## **7.5 Rekapitulasi Mata Kuliah**
 
@@ -787,113 +811,138 @@ Masa tempuh kurikulum Program Studi Sistem dan Teknologi Informasi (SISTEKIN) di
 
 ### **Semester 1**
 
-| No | Kode MK | Mata Kuliah  | SKS | Jenis MK  |
-| :---- | :---- | :---- | :---- | :---- |
-| 1 | FST-101 | Dasar Teknologi Digital | 2 | FSTI |
-| 2 | FST-102 | Algoritma dan Pemrograman | 3 | FSTI |
-| 3 | STI-101 | Pengantar Sistem dan Teknologi Informasi | 2 | Core STI |
-| 4 | STI-102 | Kalkulus | 3 | Core STI |
-| 5 | STI-103 | Arsitektur dan Organisasi Sistem TI | 3 | Core STI |
-| 6 | MKU-101 | Agama I | 2 | MKWU |
-| 7 | MKU-102 | Pancasila | 2 | MKWU |
-| 8 | MKU-103 | Bahasa Indonesia | 2 | MKWU |
-|  |  | **TOTAL SEMESTER 1** | **19** |  |
+*SEMESTER 1 (19 SKS) — Fondasi Sains, Algoritma, Arsitektur STI & MKWU*
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Jenis MK | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 1 | `FST-101` | Dasar Teknologi Digital | *Fundamentals of Digital Technology* | 2 | Teori | FSTI | — |
+| 2 | `FST-102` | Algoritma dan Pemrograman | *Algorithms and Programming* | 3 | +P | FSTI | — |
+| 3 | `STI-101` | Pengantar Sistem dan Teknologi Informasi | *Introduction to Systems and Information Technology* | 2 | Teori | Core STI | — |
+| 4 | `STI-102` | Kalkulus | *Calculus* | 3 | Teori | Core STI | — |
+| 5 | `STI-103` | Arsitektur dan Organisasi Sistem Teknologi Informasi | *Information Technology Systems Architecture and Organization* | 3 | Teori | Core STI | — |
+| 6 | `MKU-101` | Agama I | *Religious Education I* | 2 | Teori | MKWU | — |
+| 7 | `MKU-102` | Pancasila | *Pancasila Education* | 2 | Teori | MKWU | — |
+| 8 | `MKU-103` | Bahasa Indonesia | *Indonesian Language* | 2 | Teori | MKWU | — |
+|  |  | **TOTAL SEMESTER 1 (8 MK)** |  | **19** |  |  |  |
 
 ### **Semester 2**
 
-| No | Kode MK | Mata Kuliah  | SKS  | Jenis MK  |
-| :---- | :---- | :---- | :---- | :---- |
-| 1 | STI-204 | Matematika Diskrit dan Logika | 3 | Core STI |
-| 2 | STI-205 | Aljabar Linear dan Matriks | 3 | Core STI |
-| 3 | FST-203 | Struktur Data dan Algoritma | 3 | FSTI |
-| 4 | FST-204 | Pengantar Kecerdasan Artifisial & Data | 2 | FSTI |
-| 5 | FST-205 | Basic English for IT | 2 | FSTI |
-| 6 | FST-206 | Etika Profesi & Hukum Digital | 2 | FSTI |
-| 7 | FST-207 | Sistem Basis Data | 3 | FSTI |
-| 8 | MKU-204 | Kewirausahaan I | 2 | MKWU |
-|  |  | **TOTAL SEMESTER 2** | **20** |  |
+*SEMESTER 2 (20 SKS) — Fondasi Data, Matematika Diskrit & Logika, Aljabar & Etika*
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Jenis MK | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 9 | `STI-204` | Matematika Diskrit dan Logika | *Discrete Mathematics and Logic* | 3 | Teori | Core STI | `STI-103` |
+| 10 | `STI-205` | Aljabar Linear dan Matriks | *Linear Algebra and Matrices* | 3 | Teori | Core STI | `STI-102` |
+| 11 | `FST-203` | Struktur Data dan Algoritma | *Data Structures and Algorithms* | 3 | +P | FSTI | `FST-102` |
+| 12 | `FST-204` | Pengantar Kecerdasan Artifisial & Data | *Introduction to Artificial Intelligence and Data* | 2 | Teori | FSTI | `FST-101` |
+| 13 | `FST-205` | Bahasa Inggris Dasar untuk TI | *Basic English for IT* | 2 | Teori | FSTI | — |
+| 14 | `FST-206` | Etika Profesi & Hukum Digital | *Professional Ethics & Cyber Law* | 2 | Teori | FSTI | — |
+| 15 | `FST-207` | Sistem Basis Data | *Database Systems* | 3 | +P | FSTI | `FST-102` |
+| 16 | `MKU-204` | Kewirausahaan I | *Entrepreneurship I* | 2 | Teori | MKWU | — |
+|  |  | **TOTAL SEMESTER 2 (8 MK)** |  | **20** |  |  |  |
 
 ### **Semester 3**
 
-| No | Kode MK | Mata Kuliah  | SKS  | Jenis MK  |
-| :---- | :---- | :---- | :---- | :---- |
-| 1 | STI-306 | Analisis dan Perancangan Sistem Informasi | 3 | Core STI |
-| 2 | STI-307 | Sistem Cerdas | 2 | Core STI |
-| 3 | STI-308 | UI/UX Design & Prototyping | 3 | Core STI |
-| 4 | STI-309 | Rekayasa Perangkat Lunak | 3 | Core STI |
-| 5 | STI-310 | Sistem Operasi | 3 | Core STI |
-| 6 | STI-311 | Web Front End Development | 3 | Core STI |
-| 7 | STI-312 | Jaringan Komputer | 3 | Core STI |
-|  |  | **TOTAL SEMESTER 3** | **20** |  |
+*SEMESTER 3 (20 SKS) — Penguatan Core RPL, Sistem Operasi, Jaringan & UI/UX*
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Jenis MK | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 17 | `STI-306` | Analisis dan Perancangan Sistem Informasi | *Information Systems Analysis and Design* | 3 | Teori | Core STI | `STI-101`, `FST-207` |
+| 18 | `STI-307` | Sistem Cerdas | *Intelligent Systems* | 2 | Teori | Core STI | `STI-204`, `FST-204` |
+| 19 | `STI-308` | Desain & Prototyping UI/UX | *UI/UX Design & Prototyping* | 3 | +P | Core STI | `FST-101` |
+| 20 | `STI-309` | Rekayasa Perangkat Lunak | *Software Engineering* | 3 | Teori | Core STI | `FST-203` |
+| 21 | `STI-310` | Sistem Operasi | *Operating Systems* | 3 | Teori | Core STI | `STI-103` |
+| 22 | `STI-311` | Pengembangan Web Front End | *Web Front End Development* | 3 | +P | Core STI | `FST-102` |
+| 23 | `STI-312` | Jaringan Komputer | *Computer Networks* | 3 | +P | Core STI | `STI-103` |
+|  |  | **TOTAL SEMESTER 3 (7 MK)** |  | **20** |  |  |  |
 
 ### **Semester 4**
 
-| No | Kode MK | Mata Kuliah  | SKS  | Jenis MK  |
-| :---- | :---- | :---- | :---- | :---- |
-| 1 | STI-413 | Machine Learning | 3 | Core STI |
-| 2 | STI-414 | Pengantar NLP & Information Retrieval | 2 | Core STI |
-| 3 | STI-415 | Data Warehouse & Business Intelligence | 3 | Core STI |
-| 4 | STI-416 | Web Back End Development | 3 | Core STI |
-| 5 | STI-417 | Komputasi Awan (Cloud Computing) | 3 | Core STI |
-| 6 | STI-418 | Dasar Keamanan Informasi | 2 | Core STI |
-| 7 | FST-408 | Probabilitas dan Statistika | 3 | FSTI |
-| 8 | MKU-405 | Kewarganegaraan | 2 | MKWU |
-|  |  | **TOTAL SEMESTER 4** | **21** |  |
+*SEMESTER 4 (21 SKS) — Penguatan Core AI/ML, NLP, Gudang Data & Cloud*
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Jenis MK | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 24 | `STI-413` | Pembelajaran Mesin | *Machine Learning* | 3 | +P | Core STI | `STI-205`, `STI-307` |
+| 25 | `STI-414` | Pengantar NLP & Temu Balik Informasi | *Introduction to NLP & Information Retrieval* | 2 | +P | Core STI | `STI-307` |
+| 26 | `STI-415` | Gudang Data & Kecerdasan Bisnis | *Data Warehouse & Business Intelligence* | 3 | +P | Core STI | `FST-207` |
+| 27 | `STI-416` | Pengembangan Web Back End | *Web Back End Development* | 3 | +P | Core STI | `FST-207`, `STI-311` |
+| 28 | `STI-417` | Komputasi Awan | *Cloud Computing* | 3 | Teori | Core STI | `STI-312`, `STI-310` |
+| 29 | `STI-418` | Dasar Keamanan Informasi | *Fundamentals of Information Security* | 2 | Teori | Core STI | `STI-312` |
+| 30 | `FST-408` | Probabilitas dan Statistika | *Probability and Statistics* | 3 | Teori | FSTI | `STI-102` |
+| 31 | `MKU-405` | Kewarganegaraan | *Civic Education* | 2 | Teori | MKWU | — |
+| 32 | `MKU-406` | Agama II | *Religious Education II* | 0 | Teori | MKWU | — (Kebijakan UWG, Sem 4) |
+|  |  | **TOTAL SEMESTER 4 (9 MK)** |  | **21** |  |  |  |
 
 ### **Semester 5**
 
-| No | Kode MK | Mata Kuliah  | SKS  | Jenis MK  |
-| :---- | :---- | :---- | :---- | :---- |
-| 1 | STI-519 | Keamanan Informasi Lanjut | 3 | Core STI |
-| 2 | STI-520 | Data Mining & Visualisasi Data | 3 | Core STI |
-| 3 | STI-521 | Internet of Things (IoT) | 3 | Core STI |
-| 4 | STI-522 | Pemrograman Aplikasi Mobile | 3 | Core STI |
-| 5 | STI-523 | Manajemen Proyek TI | 3 | Core STI |
-| 6 | MKU-507 | Kuliah Pengabdian Kepada Masyarakat (KPM) | 3 | MKWU |
-| 7 | PEM-1 | MK Pilihan Peminatan 1 | 3 | Peminatan |
-| 8 | MKU-508 | Kewirausahaan II | 0 | MKWU |
-|  |  | **TOTAL SEMESTER 5** | **21** |  |
+*SEMESTER 5 (21 SKS) — Spesialisasi Keamanan Lanjut, IoT & Peminatan 1*
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Jenis MK | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 33 | `STI-519` | Keamanan Informasi Lanjut | *Advanced Information Security* | 3 | Teori | Core STI | `STI-418` |
+| 34 | `STI-520` | Penambangan Data & Visualisasi Data | *Data Mining & Data Visualization* | 3 | +P | Core STI | `STI-413`, `STI-415` |
+| 35 | `STI-521` | Internet untuk Segala (IoT) | *Internet of Things (IoT)* | 3 | +P | Core STI | `STI-312`, `STI-310` |
+| 36 | `STI-522` | Pemrograman Aplikasi Mobile | *Mobile Application Programming* | 3 | +P | Core STI | `STI-311`, `STI-416` |
+| 37 | `STI-523` | Manajemen Proyek TI | *IT Project Management* | 3 | Teori | Core STI | `STI-306`, `STI-309` |
+| 38 | `MKU-507` | Kuliah Pengabdian Kepada Masyarakat (KPM) | *Community Service Program (KPM)* | 3 | Praktik | MKWU | ≥ 80 SKS |
+| 39 | `STA/B/C-501` | **MK Pilihan Peminatan 1** | *Elective Specialization Course 1* | 3 | Elektif | Peminatan | Lihat Catatan Peminatan 1 |
+| 40 | `MKU-508` | Kewirausahaan II | *Entrepreneurship II* | 0 | Teori | MKWU | — (Kebijakan UWG, Sem 5) |
+|  |  | **TOTAL SEMESTER 5 (8 MK)** |  | **21** |  |  |  |
 
 ### **Semester 6**
 
-| No | Kode MK | Mata Kuliah  | SKS  | Jenis MK  |
-| :---- | :---- | :---- | :---- | :---- |
-| 1 | STI-624 | Integrasi Layanan Cerdas Berbasis AI | 3 | Core STI |
-| 2 | STI-625 | Smart City & Pemerintahan Digital | 2 | Core STI |
-| 3 | STI-626 | Deep Learning & Neural Networks | 3 | Core STI |
-| 4 | STI-627 | Digital Platform Engineering | 3 | Core STI |
-| 5 | FST-611 | Metodologi Penelitian | 2 | FSTI |
-| 6 | PEM-2 | MK Pilihan Peminatan 2 | 3 | Peminatan |
-| 7 | PEM-3 | MK Pilihan Peminatan 3 | 3 | Peminatan |
-|  |  | **TOTAL SEMESTER 6** | **19** |  |
+*SEMESTER 6 (19 SKS) — Deep Learning, Capstone FSTI, PKL, Pra-Skripsi & MBKM*
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Jenis MK | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 41 | `STI-624` | Pembelajaran Mendalam & Jaringan Saraf | *Deep Learning & Neural Networks* | 3 | +P | Core STI | `STI-413` |
+| 42 | `STI-625` | Rekayasa Platform Digital | *Digital Platform Engineering* | 3 | +P | Core STI | `STI-416` |
+| 43 | `FST-611` | Metodologi Penelitian | *Research Methodology* | 2 | Teori | FSTI | ≥ 76 SKS |
+| 44 | `FST-610` | Capstone Project FSTI | *FSTI Multidisciplinary Capstone Project* | 3 | Proyek | FSTI | `STI-523`, ≥ 100 SKS |
+| 45 | `FST-612` | Praktik Kerja Lapangan (PKL) | *Field Work Practice / Internship* | 3 | Magang | FSTI | ≥ 100 SKS |
+| 46 | `FST-613` | Pra-Skripsi / Seminar Proposal | *Pre-Thesis / Proposal Seminar* | 2 | Seminar | FSTI | `FST-611` (bersamaan), ≥ 100 SKS |
+| 47 | `STA/B/C-601` | **MK Pilihan Peminatan 2** | *Elective Specialization Course 2* | 3 | Elektif | Peminatan | Lihat Catatan Peminatan 2 |
+|  |  | **TOTAL SEMESTER 6 (7 MK)** |  | **19** |  |  |  |
 
 ### **Semester 7**
 
-| No | Kode MK | Mata Kuliah  | SKS  | Jenis MK  |
-| :---- | :---- | :---- | :---- | :---- |
-| 1 | STI-728 | Inovasi Teknologi dan Startup Digital | 3 | Core STI |
-| 2 | FST-610 | Capstone Project FSTI | 3 | FSTI |
-| 3 | FST-612 | Praktik Kerja Lapangan (PKL) | 3 | FSTI |
-| 4 | FST-613 | Pra-Skripsi / Seminar Proposal | 2 | FSTI |
-| 5 | PEM-4 | MK Pilihan Peminatan 4 | 3 | Peminatan |
-| 6 | PEM-5 | MK Pilihan Peminatan 5 | 3 | Peminatan |
-| 7 | PEM-6 | MK Pilihan Peminatan 6 | 3 | Peminatan |
-|  |  | **TOTAL SEMESTER 7** | **20** |  |
+*SEMESTER 7 (20 SKS) — Integrasi Layanan Cerdas, Smart City, Startup & Peminatan Lanjutan*
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Jenis MK | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 48 | `STI-726` | Integrasi Layanan Cerdas Berbasis AI | *AI-Based Smart Service Integration* | 3 | +P | Core STI | `STI-413`, `STI-416` |
+| 49 | `STI-727` | Smart City & Pemerintahan Digital | *Smart City & Digital Governance* | 2 | Teori | Core STI | `STI-521` |
+| 50 | `STI-728` | Inovasi Teknologi dan Startup Digital | *Technology Innovation and Digital Startup* | 3 | +P | Core STI | `STI-625`, `MKU-204` |
+| 51 | `STA/B/C-602` | **MK Pilihan Peminatan 3** | *Elective Specialization Course 3* | 3 | Elektif | Peminatan | Lihat Catatan Peminatan 3 |
+| 52 | `STA/B/C-701` | **MK Pilihan Peminatan 4** | *Elective Specialization Course 4* | 3 | Elektif | Peminatan | Lihat Catatan Peminatan 4 |
+| 53 | `STA/B/C-702` | **MK Pilihan Peminatan 5** | *Elective Specialization Course 5* | 3 | Elektif | Peminatan | Lihat Catatan Peminatan 5 |
+| 54 | `STA/B/C-703` | **MK Pilihan Peminatan 6** | *Elective Specialization Course 6* | 3 | Elektif | Peminatan | Lihat Catatan Peminatan 6 |
+|  |  | **TOTAL SEMESTER 7 (7 MK)** |  | **20** |  |  |  |
 
 ### **Semester 8**
 
-| No | Kode MK | Mata Kuliah  | SKS  | Jenis MK  |
-| :---- | :---- | :---- | :---- | :---- |
-| 1 | STI-413 | Machine Learning | 3 | Core STI |
-| 2 | STI-414 | Pengantar NLP & Information Retrieval | 2 | Core STI |
-| 3 | STI-415 | Data Warehouse & Business Intelligence | 3 | Core STI |
-| 4 | STI-416 | Web Back End Development | 3 | Core STI |
-| 5 | STI-417 | Komputasi Awan (Cloud Computing) | 3 | Core STI |
-| 6 | STI-418 | Dasar Keamanan Informasi | 2 | Core STI |
-| 7 | FST-408 | Probabilitas dan Statistika | 3 | FSTI |
-| 8 | MKU-405 | Kewarganegaraan | 2 | MKWU |
-| 9 | MKU-406 | Agama II | 0 | MKWU |
-|  |  | **TOTAL SEMESTER 4** | **21** |  |
+*SEMESTER 8 (6 SKS) — Penyelesaian Skripsi / Tugas Akhir Non-Skripsi*
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Jenis MK | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 55 | `FST-714` | Skripsi / Tugas Akhir | *Undergraduate Thesis / Final Project* | 6 | Mandiri | FSTI | `FST-613`, ≥ 120 SKS |
+|  |  | **TOTAL SEMESTER 8 (1 MK)** |  | **6** |  |  |  |
+
+> **Catatan Peminatan 1 (Semester 5 — pilih 1 MK / 3 SKS sesuai jalur):**
+> * **P1 Integrated Smart Systems:** `STA-501` Sistem Pendukung Keputusan (+P, 3 SKS, prasyarat `STI-307`)
+> * **P2 Cloud Infrastructure & Cybersecurity:** `STB-501` Keamanan Jaringan dan Forensik Digital (+P, 3 SKS, prasyarat `STI-312`, `STI-418`)
+> * **P3 Digital Platform Engineering:** `STC-501` Riset & Desain Pengalaman Pengguna (UX) (+P, 3 SKS, prasyarat `STI-308`)
+
+> **Catatan Peminatan 2 (Semester 6 — pilih 1 MK / 3 SKS sesuai jalur):**
+> * **P1:** `STA-601` Rekayasa Big Data dan Komputasi Terdistribusi (+P, 3 SKS, prasyarat `FST-207`, `STI-415`)
+> * **P2:** `STB-601` Arsitektur Cloud & DevOps (+P, 3 SKS, prasyarat `STI-417`)
+> * **P3:** `STC-601` Rekayasa & Otomasi Proses Bisnis (BPA) (+P, 3 SKS, prasyarat `STI-306`)
+
+> **Catatan Peminatan 3–6 (Semester 7 — pilih 4 MK / 12 SKS sesuai jalur):**
+> * **P1:** `STA-602` Sistem Agen Cerdas (+P, `STI-307`) · `STA-701` MLOps dan Alur Pipa AI (+P, `STI-413`, `STI-726`) · `STA-702` AI Percakapan dan Asisten Cerdas (+P, `STI-413`, `STI-416`) · `STA-703` Pengawasan Cerdas dan Analitika IoT (+P, `STI-624`, `STI-521`)
+> * **P2:** `STB-602` Manajemen Risiko Keamanan Siber (Teori, `STI-418`) · `STB-701` Tata Kelola & Kepatuhan TI (COBIT 2019) (Teori, `STI-101`) · `STB-702` Manajemen Layanan TI (ITIL 4) (Teori, `STI-101`) · `STB-703` Arsitektur Enterprise (TOGAF) (Teori, `STI-306`)
+> * **P3:** `STC-602` Rekayasa Aplikasi Industri Vertikal (FinTech & EdTech) (+P, `STI-416`) · `STC-701` Media Imersif & Pengembangan XR (+P, `STI-311`) · `STC-702` Arsitektur SaaS & Multi-Tenansi (+P, `STI-416`) · `STC-703` Manajemen Produk Digital & Praktik Agile (Teori, `STI-523`)
+
 
 ## **8.3 Rekapitulasi SKS per Semester**
 
@@ -911,16 +960,18 @@ Masa tempuh kurikulum Program Studi Sistem dan Teknologi Informasi (SISTEKIN) di
 
 ## **8.4 Matriks CPL dengan Mata Kuliah**
 
-| Mata Kuliah | CPL-1 | CPL-2 | CPL-3 | CPL-4 | CPL-5 | CPL-6 | CPL-7 | CPL-8 | CPL-9 |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| Pengantar Sistem dan Teknologi Informasi |  |  |  |  | √ | √ |  |  |  |
-| Analisis dan Perancangan Sistem Informasi |  |  |  |  |  | √ |  | √ |  |
-| Machine Learning |  |  |  |  | √ |  |  |  | √ |
-| Komputasi Awan (Cloud Computing) |  |  |  |  |  |  | √ |  |  |
-| Integrasi Layanan Cerdas Berbasis AI |  |  |  |  |  |  |  |  | √ |
-| UI/UX Design & Prototyping |  |  |  |  |  |  |  | √ |  |
-| Inovasi Teknologi dan Startup Digital | √ | √ | √ | √ |  |  |  |  | √ |
-| Capstone Project FSTI | √ | √ | √ | √ | √ | √ | √ | √ | √ |
+Matriks keterlacakan 14 CPL terhadap 55 mata kuliah paket ditempuh disajikan secara lengkap pada **Lampiran 17**. Ringkasan distribusi tahap dan status IRM disajikan berikut.
+
+| Tahap | Semester | Jumlah MK | SKS | Status IRM Dominan |
+|---|:---:|:---:|:---:|:---:|
+| Tahap Fondasi | 1–2 | 16 | 39 | **I** (Introduce, Bloom C2–C3) |
+| Tahap Penguatan Inti Rekayasa | 3–4 | 16 | 41 | **R** (Reinforce, Bloom C3–C4) |
+| Tahap Spesialisasi & Lanjut | 5–6 | 15 | 40 | **R → M** |
+| Tahap Puncak & Karya Akhir | 7–8 | 8 | 26 | **M** (Master, Bloom C5–C6) |
+| **Total** | **1–8** | **55** | **146** | **I → R → M** |
+
+**Keterangan:** `I` = Introduce · `R` = Reinforce · `M` = Master. Matriks penuh 55 × 14 beserta Target PL dan Target PEO tersedia pada Lampiran 17.
+
 
 ## **8.5 Peta Kurikulum**
 
@@ -932,11 +983,43 @@ Gambar 1\. Pemetaan Kurikulum
 
 ## **8.6 Mata Kuliah Pilihan/Konsentrasi**
 
-| Konsentrasi/Peminatan | Mata Kuliah | SKS | Semester  |
-| ----- | ----- | ----- | ----- |
-| P1: Integrated Smart Systems | STA-501..STA-703 (Decision Support, Big Data Engineering, Intelligent Agent, MLOps, Conversational AI, Smart Surveillance) | 18 SKS (6 MK) | Sem 5, 6, 7 |
-| P2: Cloud Infrastructure & Cybersecurity | STB-501..STB-703 (Network Security, Cloud/DevOps, Cyber Risk Mgmt, IT Governance, ITIL, TOGAF) | 18 SKS (6 MK) | Sem 5, 6, 7 |
-| P3: Digital Platform Engineering | STC-501..STC-703 (UX Research, BPA, Vertical App, XR, SaaS, Product Mgmt) | 18 SKS (6 MK) | Sem 5, 6, 7 |
+Mahasiswa memilih **1 paket peminatan penuh**: 1 MK di Semester 5, 1 MK di Semester 6, dan 4 MK di Semester 7 (total 6 MK / 18 SKS). Sumber: Dok 005 §4 dan Dok 006.
+
+#### P1: Integrated Smart Systems — Basis Profil Lulusan PL-1 (6 MK / 18 SKS)
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Semester | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 1 | `STA-501` | Sistem Pendukung Keputusan | *Decision Support Systems* | 3 | +P | Sem 5 | `STI-307` |
+| 2 | `STA-601` | Rekayasa Big Data dan Komputasi Terdistribusi | *Big Data Engineering and Distributed Systems* | 3 | +P | Sem 6 | `FST-207`, `STI-415` |
+| 3 | `STA-602` | Sistem Agen Cerdas | *Intelligent Agent Systems* | 3 | +P | Sem 7 | `STI-307` |
+| 4 | `STA-701` | MLOps dan Alur Pipa AI | *MLOps and AI Pipeline* | 3 | +P | Sem 7 | `STI-413`, `STI-726` |
+| 5 | `STA-702` | AI Percakapan dan Asisten Cerdas | *Conversational AI and Intelligent Assistant* | 3 | +P | Sem 7 | `STI-413`, `STI-416` |
+| 6 | `STA-703` | Pengawasan Cerdas dan Analitika IoT | *Smart Surveillance and IoT Analytics* | 3 | +P | Sem 7 | `STI-624`, `STI-521` |
+
+#### P2: Cloud Infrastructure & Cybersecurity — Basis Profil Lulusan PL-2 (6 MK / 18 SKS)
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Semester | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 1 | `STB-501` | Keamanan Jaringan dan Forensik Digital | *Network Security and Digital Forensics* | 3 | +P | Sem 5 | `STI-312`, `STI-418` |
+| 2 | `STB-601` | Arsitektur Cloud & DevOps | *Cloud Architecture & DevOps* | 3 | +P | Sem 6 | `STI-417` |
+| 3 | `STB-602` | Manajemen Risiko Keamanan Siber | *Cybersecurity Risk Management* | 3 | Teori | Sem 7 | `STI-418` |
+| 4 | `STB-701` | Tata Kelola & Kepatuhan TI (COBIT 2019) | *IT Governance & Compliance (COBIT 2019)* | 3 | Teori | Sem 7 | `STI-101` |
+| 5 | `STB-702` | Manajemen Layanan TI (ITIL 4) | *IT Service Management (ITIL 4)* | 3 | Teori | Sem 7 | `STI-101` |
+| 6 | `STB-703` | Arsitektur Enterprise (TOGAF) | *Enterprise Architecture (TOGAF)* | 3 | Teori | Sem 7 | `STI-306` |
+
+#### P3: Digital Platform Engineering — Basis Profil Lulusan PL-3 & PL-4 (6 MK / 18 SKS)
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Semester | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 1 | `STC-501` | Riset & Desain Pengalaman Pengguna (UX) | *User Experience Research & Design* | 3 | +P | Sem 5 | `STI-308` |
+| 2 | `STC-601` | Rekayasa & Otomasi Proses Bisnis (BPA) | *Business Process Engineering & Automation (BPA)* | 3 | +P | Sem 6 | `STI-306` |
+| 3 | `STC-602` | Rekayasa Aplikasi Industri Vertikal (FinTech & EdTech) | *Vertical Industry Application Engineering (FinTech & EdTech)* | 3 | +P | Sem 7 | `STI-416` |
+| 4 | `STC-701` | Media Imersif & Pengembangan XR | *Immersive Media & XR Development* | 3 | +P | Sem 7 | `STI-311` |
+| 5 | `STC-702` | Arsitektur SaaS & Multi-Tenansi | *SaaS Architecture & Multi-Tenancy* | 3 | +P | Sem 7 | `STI-416` |
+| 6 | `STC-703` | Manajemen Produk Digital & Praktik Agile | *Digital Product Management & Agile Practices* | 3 | Teori | Sem 7 | `STI-523` |
+
+> **Portofolio ditawarkan:** 3 jalur × 6 MK = **18 MK / 54 SKS**. **Paket ditempuh mahasiswa:** 1 jalur = **6 MK / 18 SKS**.
+
 
 # 
 
@@ -1123,19 +1206,19 @@ Rekognisi kegiatan MBKM pada Program Studi Sistem dan Teknologi Informasi dilaks
 
 | Semester  | Bentuk MBKM  | Estimasi SKS  | Keterangan  |
 | ----- | ----- | ----- | ----- |
-| Semester 6 | Magang Bersertifikat (MSIB) / Pertukaran | 19 | Konversi ke PEM-2 (3) \+ STI-624 Integrasi AI (3) \+ STI-625 Smart City (2) \+ STI-626 Deep Learning (3) \+ STI-627 Platform Eng. (3) \+ FST-611 Metopen (2) \+ FST-612 PKL (3) \= 19 SKS |
-| Semester 7 | Magang / Studi Independen / Wirausaha | 20 | Konversi ke PEM-3/4/5/6 (12 SKS) \+ STI-728 Startup Digital (3) \+ FST-610 Capstone (3) \+ FST-613 Pra-Skripsi (2) \= 20 SKS |
+| Semester 6 | Magang Bersertifikat (MSIB) / Pertukaran | 19 | Konversi ke Peminatan 2 (3) \+ STI-624 Pembelajaran Mendalam (3) \+ STI-625 Rekayasa Platform Digital (3) \+ FST-610 Capstone Project (3) \+ FST-611 Metodologi Penelitian (2) \+ FST-612 PKL (3) \+ FST-613 Pra-Skripsi (2) \= 19 SKS |
+| Semester 7 | Magang / Studi Independen / Wirausaha | 20 | Konversi ke Peminatan 3/4/5/6 (12 SKS) \+ STI-726 Integrasi Layanan Cerdas Berbasis AI (3) \+ STI-727 Smart City & Pemerintahan Digital (2) \+ STI-728 Inovasi Teknologi dan Startup Digital (3) \= 20 SKS |
 | Semester 6–7 | KKNT, Asistensi Mengajar, Riset, Kemanusiaan, Bela Negara | 20 | Terstruktur/bebas/hibrida (lihat Bab X) |
 
 ## **10.4 Mekanisme Rekognisi Kredit MBKM**
 
-| BKP MBKM  | Bentuk Rekognisi  | Mata Kuliah Yang Di Rekognisi  | SKS  | Bukti Kegiatan |
-| ----- | ----- | ----- | ----- | ----- |
-| Magang/Praktik Kerja | Terstruktur \+ Hibrida | Peminatan \+ STI-624/627 \+ FST-612 | 20 | Logbook, laporan, nilai mitra |
-| Studi/Proyek Independen | Terstruktur \+ Hibrida | Peminatan \+ FST-610 \+ STI-728 | 20 | Produk/prototipe, laporan |
-| Wirausaha | Terstruktur \+ Hibrida | STI-728 Startup \+ peminatan | 20 | Proposal, laporan, produk/startup |
+| BKP MBKM | Bentuk Rekognisi | Mata Kuliah yang Direkognisi | SKS | Bukti Kegiatan |
+| --- | --- | --- | :---: | --- |
+| Magang / Praktik Kerja | Terstruktur + Hibrida | Peminatan + `STI-624` + `STI-625` + `FST-612` PKL | 20 | Logbook, laporan, nilai mitra |
+| Studi / Proyek Independen | Terstruktur + Hibrida | Peminatan + `FST-610` Capstone + `STI-726` Integrasi AI | 20 | Produk/prototipe, laporan |
+| Kegiatan Wirausaha | Terstruktur + Hibrida | `STI-728` Startup Digital + peminatan | 20 | Proposal, laporan, produk/startup |
 | Pertukaran Mahasiswa | Terstruktur | Transfer kredit MK setara CPL | 20 | Transkrip PT mitra |
-| KKNT/Asistensi/Riset/Kemanusiaan/Bela Negara | Terstruktur \+ Bebas | MKWU \+ soft skills \+ MK pengabdian | 20 | Logbook, laporan, nilai mitra |
+| KKNT / Asistensi Mengajar / Riset / Kemanusiaan / Bela Negara | Terstruktur + Bebas | MKWU + soft skills + MK pengabdian | 20 | Logbook, laporan, nilai mitra |
 
 ## **10.5 Alur Pelaksanaan MBKM**
 
@@ -1547,15 +1630,37 @@ Dokumen ini bersifat dinamis dan dapat ditinjau secara berkala melalui mekanisme
 
 # **LAMPIRAN**
 
-1\. ST Tim Penyusun Kurikulum
+1\. SK Tim Penyusun Kurikulum
+
+> 🔴 **Data UPPS — belum tersedia pada repositori kurikulum.** Salinan SK Tim Penyusun Kurikulum
+> (Surat Tugas Dekan FSTI) dilampirkan oleh Sekretariat Kurikulum/Fakultas. Nomor surat yang tercatat
+> pada dokumen ini: **025/PTS.030.H9.FSTI/ST/VIII/2026** — wajib diverifikasi terhadap arsip asli.
 
 2\. SK Penetapan Kurikulum
 
+> 🔴 **Data UPPS — belum tersedia pada repositori kurikulum.** SK Penetapan Kurikulum diterbitkan
+> oleh Rektor setelah Buku KPT ini disahkan Senat. Butir ini wajib dilengkapi sebelum dokumen diedarkan.
+
 3\. Berita Acara Penyusunan Kurikulum
+
+> 🔴 **Data UPPS — belum tersedia pada repositori kurikulum.** Berita acara rapat-rapat penyusunan
+> kurikulum dilampirkan oleh Sekretariat Kurikulum.
 
 4\. Notulensi Rapat Kurikulum
 
+> 🔴 **Data UPPS — sebagian tersedia.** Notulensi rapat VMTS & Kurikulum 09 Juni 2026 tersedia pada
+> `ARSIP/KURIKULUM2025/Notulensi Rapat VMTS & Kurikulum Program Studi SIST 090626.pdf`. Notulensi rapat
+> lanjutan periode 2026 wajib dilampirkan oleh Sekretariat Kurikulum.
+>
+> ⚠️ Sesuai AGENTS.md, notulensi **bukan** ground truth atribut mata kuliah; ground truth K2025 adalah
+> `KURIKULUM2025/Laporan Daftar Kurikulum Prodi Sistekin.pdf`.
+
 5\. Daftar Hadir Rapat Kurikulum
+
+> 🔴 **Data UPPS — belum tersedia pada repositori kurikulum.** Daftar hadir rapat penyusunan
+> kurikulum dilampirkan oleh Sekretariat Kurikulum.
+
+
 
 6\. Dokumentasi FGD Stakeholder
 
@@ -1570,6 +1675,16 @@ Dokumen ini bersifat dinamis dan dapat ditinjau secara berkala melalui mekanisme
 ![][image6]
 
 8\. Hasil Tracer Study
+
+> 🟡 **Instrumen tersedia, data belum tersedia.** Instrumen tracer study dan evaluasi PEO (siklus PPEPP)
+> telah disusun pada **Dok 010** (*Instrumen Tracer Study dan Evaluasi PEO PPEPP*). Hasil pelaksanaan
+> tracer study — mencakup masa tunggu kerja, kesesuaian bidang kerja dengan profil lulusan, tingkat
+> kepuasan pengguna lulusan, dan ketercapaian PEO-1 s.d. PEO-3 — wajib diisi oleh **PMB/UPPS**.
+>
+> Catatan: SISTEKIN belum memiliki lulusan (kolom "Alumni" pada Lampiran 9: *"Belum ada lulusan"*), sehingga
+> tracer study alumni untuk kohor pertama baru dapat dilaksanakan setelah angkatan pertama lulus.
+
+
 
 9\. Hasil Analisis Kebutuhan Stakeholder
 
@@ -1597,301 +1712,521 @@ Dokumen ini bersifat dinamis dan dapat ditinjau secara berkala melalui mekanisme
 | **PL-2** | Cloud Infrastructure, Cybersecurity & Smart Systems Integrator | Sarjana yang mampu merancang dan mengelola infrastruktur cloud (Cloud Native/DevOps), mengintegrasikan IoT dan sistem cerdas, mengamankan aset informasi, serta menegakkan tata kelola dan audit TI. |
 | **PL-3** | UI/UX Designer & Digital Platform Engineer | Sarjana yang mampu merancang pengalaman pengguna berbasis riset (UI/UX), merekayasa antarmuka modern, membangun arsitektur microservices, serta mengintegrasikan platform digital terdistribusi skala besar. |
 | **PL-4** | Digital Technopreneur & IT Product Innovator | Sarjana berjiwa kewirausahaan teknologi yang mampu memvalidasi pasar, merancang model bisnis (Lean Startup), membangun MVP, mengelola proyek Agile/Scrum, serta mendirikan tech startup berbasis sistem cerdas. |
-|  |  |  |
 
 12\. Rumusan CPL
 
 | Kode CPL | Rumusan CPL |
 | ----- | ----- |
-| **S1** | Bertakwa kepada Tuhan Yang Maha Esa, menginternalisasi nilai, norma, etika digital dan hukum profesi, menjunjung tinggi kejujuran dan integritas, mampu bekerja sama secara produktif dalam tim lintas disiplin, serta menunjukkan sikap tanggung jawab atas pekerjaan di bidang keahliannya secara mandiri. |
-| **KU1** | Mampu menerapkan pemikiran logis, kritis, sistematis, dan inovatif dalam menganalisis permasalahan komputasi serta mengkaji implikasi pengembangan atau implementasi iptek sesuai kaidah, tata cara, dan etika ilmiah. |
-| **KU2** | Mampu mengkomunikasikan gagasan, rancangan arsitektur, dan solusi teknis secara efektif baik lisan maupun tulisan, serta memelihara dan mengembangkan jaringan kerja kolaboratif dengan pemangku kepentingan industri. |
-| **KU3** | Mampu mengambil keputusan yang tepat berdasarkan analisis data dan informasi, bertanggung jawab atas pencapaian hasil kerja kelompok, melakukan evaluasi diri, serta mengelola pembelajaran mandiri sepanjang hayat (lifelong learning). |
-| **P1** | Menguasai konsep dasar sains, matematika terapan (kalkulus, aljabar linear, statistika, matematika diskrit, logika) sebagai fondasi pemecahan masalah rekayasa sistem informasi dan komputasi cerdas yang kompleks. |
-| **P2** | Menguasai konsep teoretis sistem informasi, analisis & perancangan sistem, arsitektur enterprise, metodologi pengembangan perangkat lunak, serta proses bisnis organisasi untuk transformasi digital. |
-| **P3** | Menguasai prinsip dan konsep infrastruktur TI, jaringan komputer, komputasi awan (cloud), keamanan informasi & siber, tata kelola TI, serta manajemen proyek sistem dan teknologi informasi. |
-| **P4** | Menguasai prinsip rekayasa perangkat lunak modern (web, mobile, distributed), manajemen basis data relasional/NoSQL, rekayasa data & visualisasi, serta prinsip desain interaksi pengalaman pengguna (UI/UX). |
-| **KK1** | Mampu menganalisis, merancang, dan mengembangkan sistem informasi cerdas terintegrasi kecerdasan artifisial (AI/ML, NLP, Computer Vision, Smart Sys, DSS) guna memecahkan masalah kompleks organisasi dan industri. |
-| **KK2** | Mampu merekayasa pipeline data skala besar (Data Engineering), membangun model machine learning/deep learning, serta menerapkan MLOps untuk solusi analitik dan visualisasi data bisnis. |
-| **KK3** | Mampu merancang, mengintegrasikan, dan mengelola infrastruktur komputasi awan (Cloud/DevOps), sistem sensor cerdas (IoT), dan ketahanan siber (Cybersecurity) secara andal, terukur, dan aman. |
-| **KK4** | Mampu merancang tata kelola TI (IT Governance), melakukan audit sistem informasi, serta memastikan kepatuhan terhadap standar industri dan manajemen risiko (COBIT, ITIL, ISO 27001). |
-| **KK5** | Mampu merancang pengalaman pengguna berbasis riset (UI/UX) serta merekayasa platform digital modern yang skalabel (Microservices, Web/Mobile, API, SaaS, BPA). |
-| **KK6** | Mampu merancang, memvalidasi model bisnis (Lean Startup/MVP), mengelola proyek agile, serta mendirikan usaha rintisan teknologi (technopreneurship) mandiri berbasis kebutuhan pasar. |
+| **CPL-01 (S1)** | Bertakwa kepada Tuhan Yang Maha Esa, menginternalisasi nilai, norma, etika digital dan hukum profesi, menjunjung tinggi kejujuran dan integritas, mampu bekerja sama secara produktif dalam tim lintas disiplin, serta menunjukkan sikap tanggung jawab atas pekerjaan di bidang keahliannya secara mandiri. |
+| **CPL-02 (KU1)** | Mampu menerapkan pemikiran logis, kritis, sistematis, dan inovatif dalam menganalisis permasalahan komputasi serta mengkaji implikasi pengembangan atau implementasi iptek sesuai kaidah, tata cara, dan etika ilmiah. |
+| **CPL-03 (KU2)** | Mampu mengkomunikasikan gagasan, rancangan arsitektur, dan solusi teknis secara efektif baik lisan maupun tulisan, serta memelihara dan mengembangkan jaringan kerja kolaboratif dengan pemangku kepentingan industri. |
+| **CPL-04 (KU3)** | Mampu mengambil keputusan yang tepat berdasarkan analisis data dan informasi, bertanggung jawab atas pencapaian hasil kerja kelompok, melakukan evaluasi diri, serta mengelola pembelajaran mandiri sepanjang hayat (lifelong learning). |
+| **CPL-05 (P1)** | Menguasai konsep dasar sains, matematika terapan (kalkulus, aljabar linear, statistika, matematika diskrit, logika) sebagai fondasi pemecahan masalah rekayasa sistem informasi dan komputasi cerdas yang kompleks. |
+| **CPL-06 (P2)** | Menguasai konsep teoretis sistem informasi, analisis & perancangan sistem, arsitektur enterprise, metodologi pengembangan perangkat lunak, serta proses bisnis organisasi untuk transformasi digital. |
+| **CPL-07 (P3)** | Menguasai prinsip dan konsep infrastruktur TI, jaringan komputer, komputasi awan (cloud), keamanan informasi & siber, tata kelola TI, serta manajemen proyek sistem dan teknologi informasi. |
+| **CPL-08 (P4)** | Menguasai prinsip rekayasa perangkat lunak modern (web, mobile, distributed), manajemen basis data relasional/NoSQL, rekayasa data & visualisasi, serta prinsip desain interaksi pengalaman pengguna (UI/UX). |
+| **CPL-09 (KK1)** | Mampu menganalisis, merancang, dan mengembangkan sistem informasi cerdas terintegrasi kecerdasan artifisial (AI/ML, NLP, Computer Vision, Smart Sys, DSS) guna memecahkan masalah kompleks organisasi dan industri. |
+| **CPL-10 (KK2)** | Mampu merekayasa pipeline data skala besar (Data Engineering), membangun model machine learning/deep learning, serta menerapkan MLOps untuk solusi analitik dan visualisasi data bisnis. |
+| **CPL-11 (KK3)** | Mampu merancang, mengintegrasikan, dan mengelola infrastruktur komputasi awan (Cloud/DevOps), sistem sensor cerdas (IoT), dan ketahanan siber (Cybersecurity) secara andal, terukur, dan aman. |
+| **CPL-12 (KK4)** | Mampu merancang tata kelola TI (IT Governance), melakukan audit sistem informasi, serta memastikan kepatuhan terhadap standar industri dan manajemen risiko (COBIT, ITIL, ISO 27001). |
+| **CPL-13 (KK5)** | Mampu merancang pengalaman pengguna berbasis riset (UI/UX) serta merekayasa platform digital modern yang skalabel (Microservices, Web/Mobile, API, SaaS, BPA). |
+| **CPL-14 (KK6)** | Mampu merancang, memvalidasi model bisnis (Lean Startup/MVP), mengelola proyek agile, serta mendirikan usaha rintisan teknologi (technopreneurship) mandiri berbasis kebutuhan pasar. |
 
 13\. Matriks Profil Lulusan dengan CPL
 
-| ProfilLulusan | S1 | KU1 | KU2 | KU3 | P1 | P2 | P3 | P4 | KK1 | KK2 | KK3 |  | KK4 | KK5 | KK6 |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **PL-1** |  |  |  |  |  |  |  |  | √ | √ |  |  |  |  |  |
-| **PL-2** |  |  |  |  |  |  |  |  |  |  |  | √ | √ |  |  |
-| **PL-3** |  |  |  |  |  |  |  | √ |  |  |  |  |  | √ |  |
-| **PL-4** | √ | √ | √ | √ |  |  |  |  |  |  |  |  |  |  | √ |
+Matriks berikut memetakan 4 Profil Lulusan terhadap 14 CPL berkode baku `CPL-01` s.d. `CPL-14` (padanan alias kategori lama: S1, KU1–KU3, P1–P4, KK1–KK6 — lihat Dok 004 Bagian 0). Sumber: Dok 003 §6.
+
+| Profil Lulusan | CPL-01 | CPL-02 | CPL-03 | CPL-04 | CPL-05 | CPL-06 | CPL-07 | CPL-08 | CPL-09 | CPL-10 | CPL-11 | CPL-12 | CPL-13 | CPL-14 |
+|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **PL-1** Intelligent Information Systems & Data/AI Engineer | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ |  | ⭐ | ⭐⭐⭐ | ⭐⭐⭐ |  |  | ⭐ |  |
+| **PL-2** Cloud Infrastructure, Cybersecurity & Smart Systems Integrator | ⭐ | ⭐ | ⭐ | ⭐ | ⭐ |  | ⭐ |  |  |  | ⭐⭐⭐ | ⭐⭐⭐ |  |  |
+| **PL-3** UI/UX Designer & Digital Platform Engineer | ⭐ | ⭐ | ⭐ | ⭐ |  | ⭐ |  | ⭐ |  |  |  |  | ⭐⭐⭐ | ⭐⭐ |
+| **PL-4** Digital Technopreneur & IT Product Innovator | ⭐ | ⭐ | ⭐ | ⭐ |  | ⭐ | ⭐ | ⭐ | ⭐ |  |  |  | ⭐⭐ | ⭐⭐⭐ |
+
+**Keterangan:** ⭐ = mendukung (ringan) · ⭐⭐ = mendukung kuat · ⭐⭐⭐ = penciri utama.
+
 
 14\. Matriks CPL dengan KKNI/SN-Dikti
 
 | Kode CPL | Unsur KKNI/SN-Dikti | Keterangan Kesesuaian |
 | ----- | ----- | ----- |
-| **S1** | Sikap & Tata Nilai | SN-Dikti Sikap Butir 1–10; dilebur 1 rumusan terukur |
-| **KU1** | Keterampilan Umum | SN-Dikti KU Butir 1 & 3  |
-| **KU2** | Keterampilan Umum | SN-Dikti KU Butir 4 & 6  |
-| **KU3** | Keterampilan Umum | SN-Dikti KU Butir 2,5,7,8,9  |
-| **P1** | Penguasaan Pengetahuan | IS2020 P05 \+ IT2017 P1 (matematika & sains komputasi) |
-| **P2** | Penguasaan Pengetahuan | IS2020 P01/P04/P09/P16 (SI & proses bisnis) |
-| **P3** | Penguasaan Pengetahuan | IS2020 P03/P06/P07/P08 (infrastruktur, cloud, governance) |
-| **P4** | Penguasaan Pengetahuan | IS2020 P02/P10-P14 (software, data, UI/UX) |
-| **KK1** | Keterampilan Khusus | IS2020 K01/K09/K13/K16 \+ IT2017 KK1 |
-| **KK2** | Keterampilan Khusus | IS2020 K01/K13/K16 \+ IT2017 KK1 |
-| **KK3** | Keterampilan Khusus | IS2020 K02/K05/K06/K17 \+ IT2017 KK2/KK3 |
-| **KK4** | Keterampilan Khusus | IS2020 K05/K06/K07/K14 \+ IT2017 KK3 |
-| **KK5** | Keterampilan Khusus | IS2020 K03/K04/K08/K10/K11/K12 \+ IT2017 KK1 |
-| **KK6** | Keterampilan Khusus | IS2020 K08/K15 \+ IT2017 KK1 |
+| **CPL-01 (S1)** | Sikap & Tata Nilai | SN-Dikti Sikap Butir 1–10; dilebur 1 rumusan terukur |
+| **CPL-02 (KU1)** | Keterampilan Umum | SN-Dikti KU Butir 1 & 3  |
+| **CPL-03 (KU2)** | Keterampilan Umum | SN-Dikti KU Butir 4 & 6  |
+| **CPL-04 (KU3)** | Keterampilan Umum | SN-Dikti KU Butir 2,5,7,8,9  |
+| **CPL-05 (P1)** | Penguasaan Pengetahuan | IS2020 P05 \+ IT2017 P1 (matematika & sains komputasi) |
+| **CPL-06 (P2)** | Penguasaan Pengetahuan | IS2020 P01/P04/P09/P16 (SI & proses bisnis) |
+| **CPL-07 (P3)** | Penguasaan Pengetahuan | IS2020 P03/P06/P07/P08 (infrastruktur, cloud, governance) |
+| **CPL-08 (P4)** | Penguasaan Pengetahuan | IS2020 P02/P10-P14 (software, data, UI/UX) |
+| **CPL-09 (KK1)** | Keterampilan Khusus | IS2020 K01/K09/K13/K16 \+ IT2017 KK1 |
+| **CPL-10 (KK2)** | Keterampilan Khusus | IS2020 K01/K13/K16 \+ IT2017 KK1 |
+| **CPL-11 (KK3)** | Keterampilan Khusus | IS2020 K02/K05/K06/K17 \+ IT2017 KK2/KK3 |
+| **CPL-12 (KK4)** | Keterampilan Khusus | IS2020 K05/K06/K07/K14 \+ IT2017 KK3 |
+| **CPL-13 (KK5)** | Keterampilan Khusus | IS2020 K03/K04/K08/K10/K11/K12 \+ IT2017 KK1 |
+| **CPL-14 (KK6)** | Keterampilan Khusus | IS2020 K08/K15 \+ IT2017 KK1 |
 
-15\. Matriks Bahan Kajian dengan Mata Kuliah
+15\. Matriks CPL dengan Bahan Kajian
 
- 
+Matriks pemetaan 14 CPL berkode baku terhadap 36 Bahan Kajian (21 BK-IS2020 + 15 BK-IT2017). Sumber: Dok 003 §4 dan §5.
 
-| Kode BK | Bahan Kajian | Deskripsi |
-| ----- | ----- | ----- |
-| **BK-IS01** | Foundations of Information Systems | Konsep dasar sistem informasi, peran SI dalam organisasi, jenis-jenis SI, dan dampaknya terhadap proses bisnis. |
-| **BK-IS02** | Data and Information Management | Pemodelan data, perancangan basis data relasional, SQL, NoSQL, integritas dan keamanan data. |
-| **BK-IS03** | IT Infrastructure and Networking | Arsitektur infrastruktur TI, jaringan komputer, perangkat keras, dan komponen pendukung sistem. |
-| **BK-IS04** | Enterprise Architecture | Arsitektur enterprise (TOGAF), penyelarasan strategi bisnis dengan TI, dan blueprint sistem organisasi. |
-| **BK-IS05** | IS Management and Governance | Tata kelola TI (COBIT), manajemen layanan TI (ITIL), dan kepemimpinan sistem informasi. |
-| **BK-IS06** | Information Security and Risk Management | Keamanan informasi, manajemen risiko, CIA Triad, ISO 27001, NIST CSF, dan BCP/DRP. |
-| **BK-IS07** | Systems Analysis and Design | Analisis dan perancangan sistem, SDLC, pemodelan proses, dan desain arsitektur aplikasi. |
-| **BK-IS08** | Project Management | Manajemen proyek TI, PMBOK, Agile/Scrum, perencanaan, eksekusi, dan pengendalian proyek. |
-| **BK-IS09** | Business Process Management | Pemodelan proses bisnis (BPMN), perbaikan proses, otomasi, dan workflow. |
-| **BK-IS10** | Applied Mathematics and Logic | Matematika terapan, logika proposisi, aljabar boolean, dan komputasi saintifik. |
-| **BK-IS11** | Programming Fundamentals & Object-Oriented | Dasar pemrograman, struktur data, algoritma, dan paradigma berorientasi objek. |
-| **BK-IS12** | Web and Mobile Application Development | Pengembangan aplikasi web dan mobile, frontend, backend, dan integrasi layanan. |
-| **BK-IS13** | Data Analytics and Business Intelligence | Analisis data, business intelligence, data warehouse, dan visualisasi data. |
-| **BK-IS14** | IT Audit and Compliance | Audit sistem informasi, kepatuhan regulasi, dan pengendalian internal TI. |
-| **BK-IS15** | Digital Innovation and Entrepreneurship | Inovasi digital, model bisnis, kewirausahaan teknologi, dan transformasi digital. |
-| **BK-IS16** | Artificial Intelligence & Intelligent Systems | Kecerdasan artifisial, sistem cerdas, representasi pengetahuan, dan penalaran. |
-| **BK-IS17** | Human-Computer Interaction & UX | Interaksi manusia-komputer, usability, desain pengalaman pengguna, dan prototyping. |
-| **BK-IS18** | Machine Learning and Data Science | Machine learning, data science, deep learning, dan operasionalisasi model (MLOps). |
-| **BK-IS19** | Cloud Architecture & DevOps | Arsitektur cloud, virtualisasi, kontainerisasi, CI/CD, dan DevOps. |
-| **BK-IS20** | Ethics, Use and Implications for Society | Etika profesi, dampak sosial teknologi, privasi data, dan hukum digital. |
-| **BK-IS21** | Internship and Professional Practice | Pengalaman kerja profesional, magang, dan praktik industri. |
-| **BK-IT01** | Information Technology Fundamentals | Fondasi teknologi informasi, komponen sistem komputer, dan dasar komputasi. |
-| **BK-IT02** | Applied AI & Intelligent Technologies | AI terapan, machine learning, NLP, computer vision, dan intelligent agent. |
-| **BK-IT03** | Networking & Communications | Jaringan komputer, protokol, arsitektur jaringan, dan komunikasi data. |
-| **BK-IT04** | Platform Technologies & Web/Mobile | Teknologi platform, web, mobile, dan arsitektur aplikasi modern. |
-| **BK-IT05** | Cloud Computing & Virtualization | Cloud computing, virtualisasi, orkestrasi, dan manajemen infrastruktur cloud. |
-| **BK-IT06** | Cybersecurity Principles & Defense | Prinsip keamanan siber, pertahanan, forensik, dan kriptografi. |
-| **BK-IT07** | System Integration and Architecture | Integrasi sistem, arsitektur SOA/microservices, dan interoperabilitas. |
-| **BK-IT08** | IT Service Management & Governance | Manajemen layanan TI, tata kelola, dan kepatuhan industri. |
-| **BK-IT09** | Data Analytics & Information Visualization | Analisis data, visualisasi informasi, dan dashboard. |
-| **BK-IT10** | User Experience & Interaction Design | UX, desain interaksi, usability testing, dan aksesibilitas. |
-| **BK-IT11** | Software Development Practices | Praktik pengembangan perangkat lunak, kualitas kode, dan testing. |
-| **BK-IT12** | IT Risk Management and Compliance | Manajemen risiko TI, kepatuhan, dan audit keamanan. |
-| **BK-IT13** | Technology Entrepreneurship | Technopreneurship, startup, dan inovasi produk teknologi. |
-| **BK-IT14** | IoT and Embedded Smart Systems | Internet of Things, sistem embedded, sensor, dan smart systems. |
-| **BK-IT15** | Global Professional Practice | Praktik profesional global, komunikasi teknis, dan etika lintas budaya. |
+| Kode BK | Bahan Kajian | CPL yang Didukung | Jumlah CPL |
+|:---:|---|:---:|:---:|
+| `BK-IS01` | *Foundations of Information Systems* | CPL-06, CPL-09, CPL-13 | 3 |
+| `BK-IS02` | *Data and Information Management* | CPL-08, CPL-09, CPL-10 | 3 |
+| `BK-IS03` | *IT Infrastructure and Networking* | CPL-07, CPL-11 | 2 |
+| `BK-IS04` | *Enterprise Architecture* | CPL-06, CPL-13 | 2 |
+| `BK-IS05` | *IS Management and Governance* | CPL-07, CPL-12 | 2 |
+| `BK-IS06` | *Information Security and Risk Management* | CPL-07, CPL-11, CPL-12 | 3 |
+| `BK-IS07` | *Systems Analysis and Design* | CPL-06, CPL-08, CPL-09, CPL-13 | 4 |
+| `BK-IS08` | *Project Management* | CPL-07, CPL-14 | 2 |
+| `BK-IS09` | *Business Process Management* | CPL-06, CPL-12 | 2 |
+| `BK-IS10` | *Applied Mathematics and Logic* | CPL-05, CPL-09, CPL-10 | 3 |
+| `BK-IS11` | *Programming Fundamentals & Object-Oriented* | CPL-05, CPL-08, CPL-09 | 3 |
+| `BK-IS12` | *Web and Mobile Application Development* | CPL-08, CPL-13 | 2 |
+| `BK-IS13` | *Data Analytics and Business Intelligence* | CPL-08, CPL-09, CPL-10 | 3 |
+| `BK-IS14` | *IT Audit and Compliance* | CPL-07, CPL-12 | 2 |
+| `BK-IS15` | *Digital Innovation and Entrepreneurship* | CPL-14 | 1 |
+| `BK-IS16` | *Artificial Intelligence & Intelligent Systems* | CPL-06, CPL-09, CPL-10 | 3 |
+| `BK-IS17` | *Human-Computer Interaction & UX* | CPL-08, CPL-13 | 2 |
+| `BK-IS18` | *Machine Learning and Data Science* | CPL-05, CPL-09, CPL-10 | 3 |
+| `BK-IS19` | *Cloud Architecture & DevOps* | CPL-07, CPL-11 | 2 |
+| `BK-IS20` | *Ethics, Use and Implications for Society* | CPL-01, CPL-04, CPL-07, CPL-12 | 4 |
+| `BK-IS21` | *Internship and Professional Practice* | CPL-01, CPL-02, CPL-03, CPL-04 | 4 |
+| `BK-IT01` | *Information Technology Fundamentals* | CPL-07, CPL-11 | 2 |
+| `BK-IT02` | *Applied AI & Intelligent Technologies* | CPL-09 | 1 |
+| `BK-IT03` | *Networking & Communications* | CPL-07, CPL-11 | 2 |
+| `BK-IT04` | *Platform Technologies & Web/Mobile* | CPL-08, CPL-13 | 2 |
+| `BK-IT05` | *Cloud Computing & Virtualization* | CPL-07, CPL-11 | 2 |
+| `BK-IT06` | *Cybersecurity Principles & Defense* | CPL-07, CPL-11, CPL-12 | 3 |
+| `BK-IT07` | *System Integration and Architecture* | CPL-07, CPL-11, CPL-13 | 3 |
+| `BK-IT08` | *IT Service Management & Governance* | CPL-07, CPL-12 | 2 |
+| `BK-IT09` | *Data Analytics & Information Visualization* | CPL-08, CPL-10 | 2 |
+| `BK-IT10` | *User Experience & Interaction Design* | CPL-08, CPL-13 | 2 |
+| `BK-IT11` | *Software Development Practices* | CPL-08, CPL-13 | 2 |
+| `BK-IT12` | *IT Risk Management and Compliance* | CPL-12 | 1 |
+| `BK-IT13` | *Technology Entrepreneurship* | CPL-14 | 1 |
+| `BK-IT14` | *IoT and Embedded Smart Systems* | CPL-09, CPL-11 | 2 |
+| `BK-IT15` | *Global Professional Practice* | CPL-01, CPL-02, CPL-03, CPL-04 | 4 |
 
-16\. Matriks CPL dengan Bahan Kajian
+**Rekapitulasi:** 36 Bahan Kajian · 14 CPL · seluruh CPL memiliki minimal satu BK pendukung.
 
-| CPL | BK-1 | BK-2 | BK-3 | BK-4 | BK-5 | BK-6 | BK-7 | BK-8 | BK-9 | BK-10 |
-| :---- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- | ----- |
-| CPL-1 |  | √ |  |  | √ |  |  | √ | √ |  |
-| CPL-2 | √ |  |  | √ |  |  | √ |  |  | √ |
-| CPL-3 |  | √ | √ |  |  | √ |  |  | √ |  |
-| CPL-4 |  | √ | √ |  | √ |  |  | √ |  |  |
-| CPL-5 | √ |  |  | √ |  |  | √ |  |  | √ |
-| CPL-6 |  |  | √ |  | √ | √ |  |  | √ |  |
-| CPL-7 |  | √ |  |  | √ | √ |  | √ |  |  |
-| CPL-8 | √ |  |  | √ |  |  | √ |  |  | √ |
-| CPL-9 |  |  | √ |  |  | √ |  | √ | √ |  |
+
+16\. Matriks Bahan Kajian dengan Mata Kuliah
+
+Pemetaan 36 Bahan Kajian terhadap mata kuliah pembina. **●** = Bahan Kajian Primer (mendominasi ≥ 60% bahan ajar) · **○** = Bahan Kajian Sekunder (pendukung ± 20–40%). Sumber: Dok 004 §6.
+
+| Kode BK | Nomenklatur Bahan Kajian | Mata Kuliah Pembina Primer (●) | Mata Kuliah Pembina Sekunder (○) | Total MK |
+|:---:|---|---|---|:---:|
+| `BK-IS01` | *Foundations of Information Systems* | `STI-101`, `FST-101` | `STI-306` | 3 MK |
+| `BK-IS02` | *Data and Information Management* | `FST-207`, `STI-415`, `STI-520`, `STA-601` | `STA-501`, `STA-701` | 6 MK |
+| `BK-IS03` | *IT Infrastructure and Networking* | `STI-103`, `STI-312`, `STI-417`, `STI-310` | `STB-501`, `STB-601`, `STI-521` | 7 MK |
+| `BK-IS04` | *Enterprise Architecture* | `STB-703` | `STI-306`, `STI-625` | 3 MK |
+| `BK-IS05` | *IS Management and Governance* | `STB-701`, `STB-702` | `STI-523`, `STB-602` | 4 MK |
+| `BK-IS06` | *Information Security and Risk Management* | `STI-418`, `STI-519`, `STB-501`, `STB-602` | `FST-206` | 5 MK |
+| `BK-IS07` | *Systems Analysis and Design* | `STI-306`, `STI-309` | `FST-610`, `STC-601` | 4 MK |
+| `BK-IS08` | *Project Management* | `STI-523`, `STC-703` | `FST-610`, `FST-612` | 4 MK |
+| `BK-IS09` | *Business Process Management* | `STC-601` | `STI-306`, `STI-625` | 3 MK |
+| `BK-IS10` | *Applied Mathematics and Logic* | `STI-102`, `STI-204`, `STI-205`, `FST-408` | — | 4 MK |
+| `BK-IS11` | *Programming Fundamentals & Object-Oriented* | `FST-102`, `FST-203` | `STI-311`, `STI-416` | 4 MK |
+| `BK-IS12` | *Web and Mobile Application Development* | `STI-311`, `STI-416`, `STI-522`, `STI-625` | `STC-602`, `STC-702` | 6 MK |
+| `BK-IS13` | *Data Analytics and Business Intelligence* | `STI-415`, `STI-520`, `STA-501` | `STI-413`, `STA-701` | 5 MK |
+| `BK-IS14` | *IT Audit and Compliance* | `STB-701`, `STB-602` | `FST-206`, `STB-702` | 4 MK |
+| `BK-IS15` | *Digital Innovation and Entrepreneurship* | `MKU-204`, `STI-728`, `FST-610` | `STC-703` | 4 MK |
+| `BK-IS16` | *Artificial Intelligence & Intelligent Systems* | `STI-307`, `STI-414`, `STI-624`, `STA-602`, `STA-702` | `STI-413`, `STA-703` | 7 MK |
+| `BK-IS17` | *Human-Computer Interaction & UX* | `STI-308`, `STC-501` | `STI-311`, `STI-522` | 4 MK |
+| `BK-IS18` | *Machine Learning and Data Science* | `STI-413`, `STI-624`, `STA-701` | `STA-601`, `STA-703` | 5 MK |
+| `BK-IS19` | *Cloud Architecture & DevOps* | `STI-417`, `STB-601` | `STI-625`, `STC-702` | 4 MK |
+| `BK-IS20` | *Ethics, Use and Implications for Society* | `FST-206` | `STI-418`, `STI-727`, `STB-701` | 4 MK |
+| `BK-IS21` | *Internship and Professional Practice* | `FST-612` | `MKU-507`, `FST-610` | 3 MK |
+| `BK-IT01` | *Information Technology Fundamentals* | `FST-101`, `STI-101` | `FST-204` | 3 MK |
+| `BK-IT02` | *Applied AI & Intelligent Technologies* | `STI-307`, `STI-413`, `STI-414`, `STI-624` | `STA-602`, `STA-701`, `STA-702`, `STA-703` | 8 MK |
+| `BK-IT03` | *Networking & Communications* | `STI-312` | `STI-417`, `STI-521`, `STB-501` | 4 MK |
+| `BK-IT04` | *Platform Technologies & Web/Mobile* | `STI-311`, `STI-416`, `STI-522`, `STI-625` | `STC-602`, `STC-701`, `STC-702` | 7 MK |
+| `BK-IT05` | *Cloud Computing & Virtualization* | `STI-417`, `STB-601` | `STI-310`, `STC-702` | 4 MK |
+| `BK-IT06` | *Cybersecurity Principles & Defense* | `STI-418`, `STI-519`, `STB-501` | `STB-602` | 4 MK |
+| `BK-IT07` | *System Integration and Architecture* | `STI-624`, `STI-625`, `FST-610` | `STB-703`, `STC-601` | 5 MK |
+| `BK-IT08` | *IT Service Management & Governance* | `STB-701`, `STB-702` | `STI-523` | 3 MK |
+| `BK-IT09` | *Data Analytics & Information Visualization* | `STI-415`, `STI-520` | `STA-501`, `STA-701` | 4 MK |
+| `BK-IT10` | *User Experience & Interaction Design* | `STI-308`, `STC-501` | `STI-311`, `STC-701` | 4 MK |
+| `BK-IT11` | *Software Development Practices* | `STI-309`, `STI-416`, `STI-625` | `STC-702` | 4 MK |
+| `BK-IT12` | *IT Risk Management and Compliance* | `STB-602`, `STB-701` | `FST-206` | 3 MK |
+| `BK-IT13` | *Technology Entrepreneurship* | `MKU-204`, `STI-728`, `FST-610` | `STC-703` | 4 MK |
+| `BK-IT14` | *IoT and Embedded Smart Systems* | `STI-521`, `STA-703` | `STI-310`, `STI-312` | 4 MK |
+| `BK-IT15` | *Global Professional Practice* | `FST-205`, `FST-612` | `FST-206`, `MKU-507` | 4 MK |
+
+> **Catatan koreksi kode terhadap Dok 004 §6.** Dok 004 §6 disusun pada skema kode pra-pertukaran Semester 6–7 (Dok 050/051). Kode pada tabel di atas telah dikoreksi mengikuti Dok 005: `STI-726` → `STI-624` (Pembelajaran Mendalam & Jaringan Saraf, Sem 6) dan `STI-727` → `STI-625` (Rekayasa Platform Digital, Sem 6). Selain itu, `FST-205` pada baris BK-IS11 dan BK-IT11 dihapus karena menurut Dok 005 `FST-205` adalah *Bahasa Inggris Dasar untuk TI* (bukan *Pemrograman Lanjut (OOP)*); `FST-205` tetap dipetakan pada BK-IT15. Duplikasi kode pada BK-IT02 dihapus dan jumlah MK dihitung ulang. Baris BK-IS20 tetap memuat `STI-727` (Smart City & Pemerintahan Digital, Sem 7) karena konteksnya tata kelola pemerintahan digital. **Pemetaan ulang BK terhadap `STI-726` dan `STI-727` (Sem 7) masih perlu diverifikasi Tim Kurikulum.**
+
 
 17\. Matriks CPL dengan Mata Kuliah
 
-| Mata Kuliah | CPL-1 | CPL-2 | CPL-3 | CPL-4 | CPL-5 | CPL-6 | CPL-7 | CPL-8 | CPL-9 |
-| :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- | :---- |
-| Pengantar Sistem dan Teknologi Informasi |  |  |  |  | √ | √ |  |  |  |
-| Analisis dan Perancangan Sistem Informasi |  |  |  |  |  | √ |  | √ |  |
-| Machine Learning |  |  |  |  | √ |  |  |  | √ |
-| Komputasi Awan (Cloud Computing) |  |  |  |  |  |  | √ |  |  |
-| Integrasi Layanan Cerdas Berbasis AI |  |  |  |  |  |  |  |  | √ |
-| UI/UX Design & Prototyping |  |  |  |  |  |  |  | √ |  |
-| Inovasi Teknologi dan Startup Digital | √ | √ | √ | √ |  |  |  |  | √ |
-| Capstone Project FSTI | √ | √ | √ | √ | √ | √ | √ | √ | √ |
+Matriks keterlacakan 14 CPL berkode baku terhadap 55 mata kuliah paket ditempuh (146 SKS). Sumber: Dok 004 §3 (TABEL 3.1–3.4) dan §4 (TABEL 4.1–4.3), dengan identitas mata kuliah mengikuti Dok 005.
+
+**Keterangan simbol:**
+* **`I` (Introduce)** — pengenalan konsep dasar keilmuan dan teori dasar (Bloom C2–C3).
+* **`R` (Reinforce)** — penguatan, analisis kasus mendalam, dan penerapan sistematis (Bloom C3–C4).
+* **`M` (Master)** — penguasaan tingkat tinggi, sintesis, perancangan arsitektur, dan evaluasi mandiri (Bloom C5–C6).
+* **`*`** — alokasi CPL mengikuti mata kuliah peminatan yang dipilih pada jalur STA/STB/STC (lihat Lampiran 21).
+
+#### Tahap Fondasi (Semester 1 & Semester 2)
+
+| No | Kode MK | Nama Mata Kuliah | SKS | CPL-01 | CPL-02 | CPL-03 | CPL-04 | CPL-05 | CPL-06 | CPL-07 | CPL-08 | CPL-09 | CPL-10 | CPL-11 | CPL-12 | CPL-13 | CPL-14 | Target PL | Target PEO | IRM |
+|:---:|:---:|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---|:---:|:---:|
+| 1 | `FST-101` | Dasar Teknologi Digital | 2 |  | **I** |  |  |  | **I** |  |  |  |  |  |  |  |  | PL-1, PL-2, PL-3 | PEO-1 | **I** |
+| 2 | `FST-102` | Algoritma dan Pemrograman | 3 |  | **I** |  |  |  |  |  | **I** |  |  |  |  |  |  | PL-1, PL-3, PL-4 | PEO-1, PEO-3 | **I** |
+| 3 | `STI-101` | Pengantar Sistem dan Teknologi Informasi | 2 |  |  |  |  |  | **I** |  |  |  |  |  |  |  |  | Seluruh PL | PEO-1, PEO-2 | **I** |
+| 4 | `STI-102` | Kalkulus | 3 |  |  |  |  | **I** |  |  |  |  |  |  |  |  |  | PL-1, PL-2 | PEO-1, PEO-3 | **I** |
+| 5 | `STI-103` | Arsitektur dan Organisasi Sistem Teknologi Informasi | 3 |  | **I** |  |  | **I** |  | **I** |  |  |  |  |  |  |  | PL-1, PL-2 | PEO-1, PEO-3 | **I** |
+| 6 | `MKU-101` | Agama I | 2 | **I** |  |  |  |  |  |  |  |  |  |  |  |  |  | Seluruh PL | PEO-1, PEO-2, PEO-3 | **I** |
+| 7 | `MKU-102` | Pancasila | 2 | **I** |  |  |  |  |  |  |  |  |  |  |  |  |  | Seluruh PL | PEO-1, PEO-2, PEO-3 | **I** |
+| 8 | `MKU-103` | Bahasa Indonesia | 2 |  |  | **I** |  |  |  |  |  |  |  |  |  |  |  | Seluruh PL | PEO-1, PEO-2, PEO-3 | **I** |
+| 9 | `STI-204` | Matematika Diskrit dan Logika | 3 |  | **I** |  |  | **I** |  |  |  |  |  |  |  |  |  | PL-1, PL-2 | PEO-1, PEO-3 | **I** |
+| 10 | `STI-205` | Aljabar Linear dan Matriks | 3 |  |  |  |  | **I** |  |  |  |  |  |  |  |  |  | PL-1, PL-2 | PEO-1, PEO-3 | **I** |
+| 11 | `FST-203` | Struktur Data dan Algoritma | 3 |  |  |  |  |  |  |  | **I** |  |  |  |  |  |  | PL-1, PL-3 | PEO-1, PEO-3 | **I** |
+| 12 | `FST-204` | Pengantar Kecerdasan Artifisial & Data | 2 |  |  |  |  |  |  | **I** |  |  |  |  |  |  |  | PL-2 | PEO-1 | **I** |
+| 13 | `FST-205` | Bahasa Inggris Dasar untuk TI | 2 |  |  |  |  |  |  |  | **I** |  |  |  |  |  |  | PL-1, PL-3 | PEO-1 | **I** |
+| 14 | `FST-206` | Etika Profesi & Hukum Digital | 2 | **I** |  |  | **I** |  |  |  |  |  |  |  |  |  |  | Seluruh PL | PEO-1, PEO-2 | **I** |
+| 15 | `FST-207` | Sistem Basis Data | 3 |  |  |  |  |  | **I** |  | **I** |  |  |  |  |  |  | PL-1, PL-3 | PEO-1 | **I** |
+| 16 | `MKU-204` | Kewirausahaan I | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | **I** | PL-4 | PEO-2 | **I** |
+
+#### Tahap Penguatan Inti Rekayasa (Semester 3 & Semester 4)
+
+| No | Kode MK | Nama Mata Kuliah | SKS | CPL-01 | CPL-02 | CPL-03 | CPL-04 | CPL-05 | CPL-06 | CPL-07 | CPL-08 | CPL-09 | CPL-10 | CPL-11 | CPL-12 | CPL-13 | CPL-14 | Target PL | Target PEO | IRM |
+|:---:|:---:|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---|:---:|:---:|
+| 17 | `STI-306` | Analisis dan Perancangan Sistem Informasi | 3 |  | **R** |  |  |  | **R** |  |  |  |  |  |  |  |  | PL-1, PL-3 | PEO-1 | **R** |
+| 18 | `STI-307` | Sistem Cerdas | 2 |  |  |  |  |  | **R** |  |  | **R** |  |  |  |  |  | PL-1 | PEO-1, PEO-3 | **R** |
+| 19 | `STI-308` | Desain & Prototyping UI/UX | 3 |  |  |  |  |  |  |  |  |  |  |  |  | **R** |  | PL-3 | PEO-1, PEO-2 | **R** |
+| 20 | `STI-309` | Rekayasa Perangkat Lunak | 3 |  |  |  |  |  |  |  | **R** |  |  |  |  | **R** |  | PL-1, PL-3 | PEO-1 | **R** |
+| 21 | `STI-310` | Sistem Operasi | 3 |  |  |  |  |  |  | **R** |  |  |  | **R** |  |  |  | PL-2 | PEO-1 | **R** |
+| 22 | `STI-311` | Pengembangan Web Front End | 3 |  |  |  |  |  |  |  | **R** |  |  |  |  | **R** |  | PL-3 | PEO-1, PEO-2 | **R** |
+| 23 | `STI-312` | Jaringan Komputer | 3 |  |  |  |  |  |  | **R** |  |  |  | **R** |  |  |  | PL-2 | PEO-1 | **R** |
+| 24 | `STI-413` | Pembelajaran Mesin | 3 |  |  |  |  |  | **R** |  |  | **R** |  |  |  |  |  | PL-1 | PEO-1, PEO-3 | **R** |
+| 25 | `STI-414` | Pengantar NLP & Temu Balik Informasi | 2 |  |  |  |  |  | **R** |  |  | **R** |  |  |  |  |  | PL-1 | PEO-1, PEO-3 | **R** |
+| 26 | `STI-415` | Gudang Data & Kecerdasan Bisnis | 3 |  |  |  |  |  | **R** |  |  |  | **R** |  |  |  |  | PL-1 | PEO-1 | **R** |
+| 27 | `STI-416` | Pengembangan Web Back End | 3 |  |  |  |  |  |  |  | **R** |  |  |  |  | **R** |  | PL-3 | PEO-1, PEO-2 | **R** |
+| 28 | `STI-417` | Komputasi Awan | 3 |  |  |  |  |  |  | **R** |  |  |  | **R** |  |  |  | PL-2 | PEO-1 | **R** |
+| 29 | `STI-418` | Dasar Keamanan Informasi | 2 |  |  |  |  |  |  | **R** |  |  |  | **R** |  |  |  | PL-2 | PEO-1 | **R** |
+| 30 | `FST-408` | Probabilitas dan Statistika | 3 |  |  |  |  | **R** |  |  |  |  |  |  |  |  |  | PL-1, PL-2 | PEO-1, PEO-3 | **R** |
+| 31 | `MKU-405` | Kewarganegaraan | 2 | **I** |  |  |  |  |  |  |  |  |  |  |  |  |  | Seluruh PL | PEO-1, PEO-2, PEO-3 | **I** |
+| 32 | `MKU-406` | Agama II | 0 | **I** |  |  |  |  |  |  |  |  |  |  |  |  |  | Seluruh PL | PEO-1, PEO-2, PEO-3 | **I** |
+
+#### Tahap Spesialisasi & Lanjut (Semester 5 & Semester 6)
+
+| No | Kode MK | Nama Mata Kuliah | SKS | CPL-01 | CPL-02 | CPL-03 | CPL-04 | CPL-05 | CPL-06 | CPL-07 | CPL-08 | CPL-09 | CPL-10 | CPL-11 | CPL-12 | CPL-13 | CPL-14 | Target PL | Target PEO | IRM |
+|:---:|:---:|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---|:---:|:---:|
+| 33 | `STI-519` | Keamanan Informasi Lanjut | 3 |  |  |  |  |  |  | **M** |  |  |  | **M** | **M** |  |  | PL-2 | PEO-1 | **M** |
+| 34 | `STI-520` | Penambangan Data & Visualisasi Data | 3 |  |  |  |  |  | **R** |  |  |  | **R** |  |  |  |  | PL-1 | PEO-1 | **R** |
+| 35 | `STI-521` | Internet untuk Segala (IoT) | 3 |  |  |  |  |  |  | **R** |  |  |  | **R** |  |  |  | PL-2 | PEO-1 | **R** |
+| 36 | `STI-522` | Pemrograman Aplikasi Mobile | 3 |  |  |  |  |  |  |  | **R** |  |  |  |  | **R** |  | PL-3 | PEO-1, PEO-2 | **R** |
+| 37 | `STI-523` | Manajemen Proyek TI | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | **R** | PL-4 | PEO-1, PEO-2 | **R** |
+| 38 | `MKU-507` | Kuliah Pengabdian Kepada Masyarakat (KPM) | 3 | **M** |  |  | **M** |  |  |  |  |  |  |  |  |  |  | Seluruh PL | PEO-1, PEO-2, PEO-3 | **M** |
+| 39 | `STA/B/C-501` | **MK Pilihan Peminatan 1** | 3 |  |  |  |  |  |  |  |  | * | * | * | * | * | * | PL-1, PL-2, PL-3 | PEO-1, PEO-2, PEO-3 | **R** |
+| 40 | `MKU-508` | Kewirausahaan II | 0 |  |  |  |  |  |  |  |  |  |  |  |  |  | **R** | PL-4 | PEO-2 | **R** |
+| 41 | `STI-624` | Pembelajaran Mendalam & Jaringan Saraf | 3 |  |  |  |  |  |  |  |  | **R** | **R** |  |  |  |  | PL-1 | PEO-1, PEO-3 | **R** |
+| 42 | `STI-625` | Rekayasa Platform Digital | 3 |  |  |  |  |  |  |  | **M** |  |  |  |  | **M** |  | PL-3 | PEO-1, PEO-2 | **M** |
+| 43 | `FST-611` | Metodologi Penelitian | 2 |  | **M** | **M** |  |  |  |  |  |  |  |  |  |  |  | Seluruh PL | PEO-3 | **M** |
+| 44 | `FST-610` | Capstone Project FSTI | 3 | **M** | **M** | **M** | **M** |  |  |  |  | **M** | **M** | **M** | **M** | **M** | **M** | Seluruh PL | PEO-1, PEO-2 | **M** |
+| 45 | `FST-612` | Praktik Kerja Lapangan (PKL) | 3 | **M** | **M** | **M** | **M** |  |  |  |  | **M** | **M** | **M** | **M** | **M** | **M** | Seluruh PL | PEO-1, PEO-2 | **M** |
+| 46 | `FST-613` | Pra-Skripsi / Seminar Proposal | 2 |  | **M** | **M** |  |  |  |  |  |  |  |  |  |  |  | Seluruh PL | PEO-1, PEO-3 | **M** |
+| 47 | `STA/B/C-601` | **MK Pilihan Peminatan 2** | 3 |  |  |  |  |  |  |  |  | * | * | * | * | * | * | PL-1, PL-2, PL-3 | PEO-1, PEO-2, PEO-3 | **M** |
+
+#### Tahap Puncak & Karya Akhir (Semester 7 & Semester 8)
+
+| No | Kode MK | Nama Mata Kuliah | SKS | CPL-01 | CPL-02 | CPL-03 | CPL-04 | CPL-05 | CPL-06 | CPL-07 | CPL-08 | CPL-09 | CPL-10 | CPL-11 | CPL-12 | CPL-13 | CPL-14 | Target PL | Target PEO | IRM |
+|:---:|:---:|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---|:---:|:---:|
+| 48 | `STI-726` | Integrasi Layanan Cerdas Berbasis AI | 3 |  |  |  |  |  | **M** |  |  | **M** |  |  |  |  |  | PL-1 | PEO-1, PEO-3 | **M** |
+| 49 | `STI-727` | Smart City & Pemerintahan Digital | 2 |  |  |  |  |  |  | **M** |  |  |  | **M** |  |  |  | PL-2 | PEO-1 | **M** |
+| 50 | `STI-728` | Inovasi Teknologi dan Startup Digital | 3 |  |  |  |  |  |  |  |  |  |  |  |  |  | **M** | PL-4 | PEO-2 | **M** |
+| 51 | `STA/B/C-602` | **MK Pilihan Peminatan 3** | 3 |  |  |  |  |  |  |  |  | * | * | * | * | * | * | PL-1, PL-2, PL-3 | PEO-1, PEO-2, PEO-3 | **M** |
+| 52 | `STA/B/C-701` | **MK Pilihan Peminatan 4** | 3 |  |  |  |  |  |  |  |  | * | * | * | * | * | * | PL-1, PL-2, PL-3 | PEO-1, PEO-2, PEO-3 | **M** |
+| 53 | `STA/B/C-702` | **MK Pilihan Peminatan 5** | 3 |  |  |  |  |  |  |  |  | * | * | * | * | * | * | PL-1, PL-2, PL-3 | PEO-1, PEO-2, PEO-3 | **M** |
+| 54 | `STA/B/C-703` | **MK Pilihan Peminatan 6** | 3 |  |  |  |  |  |  |  |  | * | * | * | * | * | * | PL-1, PL-2, PL-3, PL-4 | PEO-1, PEO-2, PEO-3 | **M** |
+| 55 | `FST-714` | Skripsi / Tugas Akhir | 6 | **M** | **M** | **M** | **M** | **M** | **M** | **M** | **M** | **M** | **M** | **M** | **M** | **M** | **M** | Seluruh PL | PEO-1, PEO-2, PEO-3 | **M** |
+
+> **Catatan koreksi identitas terhadap Dok 004 §3.** Kode dan nama mata kuliah pada tabel di atas mengikuti Dok 005. Dua baris pada TABEL 3.1 Dok 004 memakai nama yang tidak lagi berlaku: `FST-204` (tertulis *Organisasi & Arsitektur Kom* — menurut Dok 005 adalah *Pengantar Kecerdasan Artifisial & Data*) dan `FST-205` (tertulis *Pemrograman Lanjut (OOP)* — menurut Dok 005 adalah *Bahasa Inggris Dasar untuk TI*). Alokasi CPL kedua baris tersebut **dipertahankan apa adanya dari Dok 004 dan perlu diverifikasi ulang oleh Tim Kurikulum**. Kode `STI-726`/`STI-727` pada TABEL 3.3 Dok 004 (yang memuat *Deep Learning* dan *Digital Platform Engineering*) telah dikoreksi menjadi `STI-624`/`STI-625`; TABEL 3.4 Dok 004 sudah memakai kode pasca-pertukaran yang benar.
+
 
 18\. Daftar Mata Kuliah
 
-| No | Kode MK |  | Nama Mata Kuliah | SKS | Semester | Jenis MK | Prasyarat |
-| :---: | :---: | :---- | ----- | ----- | ----- | ----- | ----- |
-| 1 |  | MKU-101 | Agama I | 2 | 1 | MKWU | \- |
-| 2 |  | MKU-102 | Pancasila | 2 | 1 | MKWU | \- |
-| 3 |  | MKU-103 | Bahasa Indonesia | 2 | 1 | MKWU | \- |
-| 4 |  | FST-101 | Dasar Teknologi Digital | 2 | 1 | FSTI | \- |
-| 5 |  | FST-102 | Algoritma dan Pemrograman | 3 | 1 | FSTI | \- |
-| 6 |  | STI-101 | Pengantar Sistem dan Teknologi Informasi | 2 | 1 | Core STI | \- |
-| 7 |  | STI-102 | Kalkulus | 3 | 1 | Core STI | \- |
-| 8 |  | STI-103 | Arsitektur dan Organisasi Sistem Teknologi Informasi | 3 | 1 | Core STI | \- |
-| 9 |  | MKU-204 | Kewirausahaan I | 2 | 2 | MKWU | MKU-103 |
-| 10 |  | FST-203 | Struktur Data dan Algoritma | 3 | 2 | FSTI | STI-103 |
-| 11 |  | FST-204 | Pengantar Kecerdasan Artifisial & Data | 2 | 2 | FSTI | FST-101 |
-| 12 |  | FST-205 | Basic English for IT | 2 | 2 | FSTI | FST-102 |
-| 13 |  | FST-206 | Etika Profesi & Hukum Digital | 2 | 2 | FSTI | MKU-101 |
-| 14 |  | FST-207 | Sistem Basis Data | 3 | 2 | FSTI | MKU-102 |
-| 15 |  | STI-204 | Matematika Diskrit dan Logika | 3 | 2 | Core STI | STI-101 |
-| 16 |  | STI-205 | Aljabar Linear dan Matriks | 3 | 2 | Core STI | STI-102 |
-| 17 |  | STI-306 | Analisis dan Perancangan Sistem Informasi | 3 | 3 | Core STI | STI-204; FST-207 |
-| 18 |  | STI-307 | Sistem Cerdas | 2 | 3 | Core STI | STI-205; FST-204 |
-| 19 |  | STI-308 | UI/UX Design & Prototyping | 3 | 3 | Core STI | FST-203 |
-| 20 |  | STI-309 | Rekayasa Perangkat Lunak | 3 | 3 | Core STI | FST-204 |
-| 21 |  | STI-310 | Sistem Operasi | 3 | 3 | Core STI | FST-205 |
-| 22 |  | STI-311 | Web Front End Development | 3 | 3 | Core STI | FST-206 |
-| 23 |  | STI-312 | Jaringan Komputer | 3 | 3 | Core STI | FST-207 |
-| 24 |  | STI-413 | Machine Learning | 3 | 4 | Core STI | STI-306; STI-205; STI-307 |
-| 25 |  | STI-414 | Pengantar NLP & Information Retrieval | 2 | 4 | Core STI | STI-307 |
-| 26 |  | STI-415 | Data Warehouse & Business Intelligence | 3 | 4 | Core STI | STI-308; FST-207 |
-| 27 |  | STI-416 | Web Back End Development | 3 | 4 | Core STI | STI-309; STI-311; FST-207 |
-| 28 |  | STI-417 | Komputasi Awan (Cloud Computing) | 3 | 4 | Core STI | STI-310; STI-312 |
-| 29 |  | STI-418 | Dasar Keamanan Informasi | 2 | 4 | Core STI | STI-311; STI-312 |
-| 30 |  | FST-408 | Probabilitas dan Statistika | 3 | 4 | FSTI | STI-312 |
-| 31 |  | MKU-405 | Kewarganegaraan | 2 | 4 | MKWU | MKU-204 |
-| 32 |  | MKU-406 | Agama II | 0 | 4 | MKWU | MKU-101 |
-| 33 |  | STI-519 | Keamanan Informasi Lanjut | 3 | 5 | Core STI | STI-413; STI-418 |
-| 34 |  | STI-520 | Data Mining & Visualisasi Data | 3 | 5 | Core STI | STI-414; STI-413; STI-415 |
-| 35 |  | STI-521 | Internet of Things (IoT) | 3 | 5 | Core STI | STI-415; STI-312; STI-310 |
-| 36 |  | STI-522 | Pemrograman Aplikasi Mobile | 3 | 5 | Core STI | STI-416; STI-311 |
-| 37 |  | STI-523 | Manajemen Proyek TI | 3 | 5 | Core STI | STI-417; STI-306; STI-309 |
-| 38 |  | MKU-507 | Kuliah Pengabdian Kepada Masyarakat (KPM) | 3 | 5 | MKWU | STI-418 |
-| 39 |  | STA-STB-STC | MK Pilihan Peminatan 1 | 3 | 5 | Peminatan | STA-501: STI-307; STB-501: STI-312 dan STI-418; STC-501: STI-308 |
-| 40 |  | MKU-508 | Kewirausahaan II | 0 | 5 | MKWU | FST-408; MKU-204 |
-| 41 |  | STI-624 | Integrasi Layanan Cerdas Berbasis AI | 3 | 6 | Core STI | STI-519; STI-413; STI-416 |
-| 42 |  | STI-625 | Smart City & Pemerintahan Digital | 2 | 6 | Core STI | STI-520; STI-521 |
-| 43 |  | STI-626 | Deep Learning & Neural Networks | 3 | 6 | Core STI | STI-521; STI-413 |
-| 44 |  | STI-627 | Digital Platform Engineering | 3 | 6 | Core STI | STI-522; STI-416 |
-| 45 |  | FST-611 | Metodologi Penelitian | 2 | 6 | FSTI | STI-523 |
-| 46 |  | STA-STB-STC | MK Pilihan Peminatan 2 | 3 | 6 | Peminatan | STA-601: STI-102 dan STI-205; STB-601: STI-417; STC-601: STI-306 |
-| 47 |  | STA-STB-STC | MK Pilihan Peminatan 3 | 3 | 6 | Peminatan | STA-602: STI-307; STB-602: STI-418; STC-602: STI-416 |
-| 48 |  | STI-728 | Inovasi Teknologi dan Startup Digital | 3 | 7 | Core STI | STI-624; STI-627; MKU-204 |
-| 49 |  | FST-610 | Capstone Project FSTI | 3 | 7 | FSTI | STI-625; STI-523 |
-| 50 |  | FST-612 | Praktik Kerja Lapangan (PKL) | 3 | 7 | FSTI | STI-626 |
-| 51 |  | FST-613 | Pra-Skripsi / Seminar Proposal | 2 | 7 | FSTI | STI-627; FST-611 |
-| 52 |  | STA-STB-STC | MK Pilihan Peminatan 4 | 3 | 7 | Peminatan | STA-701: STI-413 dan STI-624; STB-701: STI-101; STC-701: STI-311 |
-| 53 |  | STA-STB-STC | MK Pilihan Peminatan 5 | 3 | 7 | Peminatan | STA-702: STI-413 dan STI-416; STB-702: STI-101; STC-702: STI-416 |
-| 54 |  | STA-STB-STC | MK Pilihan Peminatan 6 | 3 | 7 | Peminatan | STA-703: STI-626 dan STI-521; STB-703: STI-306; STC-703: STI-523 |
-| 55 |  | FST-714 | Skripsi / Tugas Akhir | 6 | 8 | FSTI | FST-613; STI-728 |
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Semester | Tipe | Jenis MK | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|:---:|---|
+| 1 | `FST-101` | Dasar Teknologi Digital | *Fundamentals of Digital Technology* | 2 | 1 | Teori | FSTI | — |
+| 2 | `FST-102` | Algoritma dan Pemrograman | *Algorithms and Programming* | 3 | 1 | +P | FSTI | — |
+| 3 | `STI-101` | Pengantar Sistem dan Teknologi Informasi | *Introduction to Systems and Information Technology* | 2 | 1 | Teori | Core STI | — |
+| 4 | `STI-102` | Kalkulus | *Calculus* | 3 | 1 | Teori | Core STI | — |
+| 5 | `STI-103` | Arsitektur dan Organisasi Sistem Teknologi Informasi | *Information Technology Systems Architecture and Organization* | 3 | 1 | Teori | Core STI | — |
+| 6 | `MKU-101` | Agama I | *Religious Education I* | 2 | 1 | Teori | MKWU | — |
+| 7 | `MKU-102` | Pancasila | *Pancasila Education* | 2 | 1 | Teori | MKWU | — |
+| 8 | `MKU-103` | Bahasa Indonesia | *Indonesian Language* | 2 | 1 | Teori | MKWU | — |
+| 9 | `STI-204` | Matematika Diskrit dan Logika | *Discrete Mathematics and Logic* | 3 | 2 | Teori | Core STI | `STI-103` |
+| 10 | `STI-205` | Aljabar Linear dan Matriks | *Linear Algebra and Matrices* | 3 | 2 | Teori | Core STI | `STI-102` |
+| 11 | `FST-203` | Struktur Data dan Algoritma | *Data Structures and Algorithms* | 3 | 2 | +P | FSTI | `FST-102` |
+| 12 | `FST-204` | Pengantar Kecerdasan Artifisial & Data | *Introduction to Artificial Intelligence and Data* | 2 | 2 | Teori | FSTI | `FST-101` |
+| 13 | `FST-205` | Bahasa Inggris Dasar untuk TI | *Basic English for IT* | 2 | 2 | Teori | FSTI | — |
+| 14 | `FST-206` | Etika Profesi & Hukum Digital | *Professional Ethics & Cyber Law* | 2 | 2 | Teori | FSTI | — |
+| 15 | `FST-207` | Sistem Basis Data | *Database Systems* | 3 | 2 | +P | FSTI | `FST-102` |
+| 16 | `MKU-204` | Kewirausahaan I | *Entrepreneurship I* | 2 | 2 | Teori | MKWU | — |
+| 17 | `STI-306` | Analisis dan Perancangan Sistem Informasi | *Information Systems Analysis and Design* | 3 | 3 | Teori | Core STI | `STI-101`, `FST-207` |
+| 18 | `STI-307` | Sistem Cerdas | *Intelligent Systems* | 2 | 3 | Teori | Core STI | `STI-204`, `FST-204` |
+| 19 | `STI-308` | Desain & Prototyping UI/UX | *UI/UX Design & Prototyping* | 3 | 3 | +P | Core STI | `FST-101` |
+| 20 | `STI-309` | Rekayasa Perangkat Lunak | *Software Engineering* | 3 | 3 | Teori | Core STI | `FST-203` |
+| 21 | `STI-310` | Sistem Operasi | *Operating Systems* | 3 | 3 | Teori | Core STI | `STI-103` |
+| 22 | `STI-311` | Pengembangan Web Front End | *Web Front End Development* | 3 | 3 | +P | Core STI | `FST-102` |
+| 23 | `STI-312` | Jaringan Komputer | *Computer Networks* | 3 | 3 | +P | Core STI | `STI-103` |
+| 24 | `STI-413` | Pembelajaran Mesin | *Machine Learning* | 3 | 4 | +P | Core STI | `STI-205`, `STI-307` |
+| 25 | `STI-414` | Pengantar NLP & Temu Balik Informasi | *Introduction to NLP & Information Retrieval* | 2 | 4 | +P | Core STI | `STI-307` |
+| 26 | `STI-415` | Gudang Data & Kecerdasan Bisnis | *Data Warehouse & Business Intelligence* | 3 | 4 | +P | Core STI | `FST-207` |
+| 27 | `STI-416` | Pengembangan Web Back End | *Web Back End Development* | 3 | 4 | +P | Core STI | `FST-207`, `STI-311` |
+| 28 | `STI-417` | Komputasi Awan | *Cloud Computing* | 3 | 4 | Teori | Core STI | `STI-312`, `STI-310` |
+| 29 | `STI-418` | Dasar Keamanan Informasi | *Fundamentals of Information Security* | 2 | 4 | Teori | Core STI | `STI-312` |
+| 30 | `FST-408` | Probabilitas dan Statistika | *Probability and Statistics* | 3 | 4 | Teori | FSTI | `STI-102` |
+| 31 | `MKU-405` | Kewarganegaraan | *Civic Education* | 2 | 4 | Teori | MKWU | — |
+| 32 | `MKU-406` | Agama II | *Religious Education II* | 0 | 4 | Teori | MKWU | — (Kebijakan UWG, Sem 4) |
+| 33 | `STI-519` | Keamanan Informasi Lanjut | *Advanced Information Security* | 3 | 5 | Teori | Core STI | `STI-418` |
+| 34 | `STI-520` | Penambangan Data & Visualisasi Data | *Data Mining & Data Visualization* | 3 | 5 | +P | Core STI | `STI-413`, `STI-415` |
+| 35 | `STI-521` | Internet untuk Segala (IoT) | *Internet of Things (IoT)* | 3 | 5 | +P | Core STI | `STI-312`, `STI-310` |
+| 36 | `STI-522` | Pemrograman Aplikasi Mobile | *Mobile Application Programming* | 3 | 5 | +P | Core STI | `STI-311`, `STI-416` |
+| 37 | `STI-523` | Manajemen Proyek TI | *IT Project Management* | 3 | 5 | Teori | Core STI | `STI-306`, `STI-309` |
+| 38 | `MKU-507` | Kuliah Pengabdian Kepada Masyarakat (KPM) | *Community Service Program (KPM)* | 3 | 5 | Praktik | MKWU | ≥ 80 SKS |
+| 39 | `STA/B/C-501` | **MK Pilihan Peminatan 1** | *Elective Specialization Course 1* | 3 | 5 | Elektif | Peminatan | Lihat Catatan Peminatan 1 |
+| 40 | `MKU-508` | Kewirausahaan II | *Entrepreneurship II* | 0 | 5 | Teori | MKWU | — (Kebijakan UWG, Sem 5) |
+| 41 | `STI-624` | Pembelajaran Mendalam & Jaringan Saraf | *Deep Learning & Neural Networks* | 3 | 6 | +P | Core STI | `STI-413` |
+| 42 | `STI-625` | Rekayasa Platform Digital | *Digital Platform Engineering* | 3 | 6 | +P | Core STI | `STI-416` |
+| 43 | `FST-611` | Metodologi Penelitian | *Research Methodology* | 2 | 6 | Teori | FSTI | ≥ 76 SKS |
+| 44 | `FST-610` | Capstone Project FSTI | *FSTI Multidisciplinary Capstone Project* | 3 | 6 | Proyek | FSTI | `STI-523`, ≥ 100 SKS |
+| 45 | `FST-612` | Praktik Kerja Lapangan (PKL) | *Field Work Practice / Internship* | 3 | 6 | Magang | FSTI | ≥ 100 SKS |
+| 46 | `FST-613` | Pra-Skripsi / Seminar Proposal | *Pre-Thesis / Proposal Seminar* | 2 | 6 | Seminar | FSTI | `FST-611` (bersamaan), ≥ 100 SKS |
+| 47 | `STA/B/C-601` | **MK Pilihan Peminatan 2** | *Elective Specialization Course 2* | 3 | 6 | Elektif | Peminatan | Lihat Catatan Peminatan 2 |
+| 48 | `STI-726` | Integrasi Layanan Cerdas Berbasis AI | *AI-Based Smart Service Integration* | 3 | 7 | +P | Core STI | `STI-413`, `STI-416` |
+| 49 | `STI-727` | Smart City & Pemerintahan Digital | *Smart City & Digital Governance* | 2 | 7 | Teori | Core STI | `STI-521` |
+| 50 | `STI-728` | Inovasi Teknologi dan Startup Digital | *Technology Innovation and Digital Startup* | 3 | 7 | +P | Core STI | `STI-625`, `MKU-204` |
+| 51 | `STA/B/C-602` | **MK Pilihan Peminatan 3** | *Elective Specialization Course 3* | 3 | 7 | Elektif | Peminatan | Lihat Catatan Peminatan 3 |
+| 52 | `STA/B/C-701` | **MK Pilihan Peminatan 4** | *Elective Specialization Course 4* | 3 | 7 | Elektif | Peminatan | Lihat Catatan Peminatan 4 |
+| 53 | `STA/B/C-702` | **MK Pilihan Peminatan 5** | *Elective Specialization Course 5* | 3 | 7 | Elektif | Peminatan | Lihat Catatan Peminatan 5 |
+| 54 | `STA/B/C-703` | **MK Pilihan Peminatan 6** | *Elective Specialization Course 6* | 3 | 7 | Elektif | Peminatan | Lihat Catatan Peminatan 6 |
+| 55 | `FST-714` | Skripsi / Tugas Akhir | *Undergraduate Thesis / Final Project* | 6 | 8 | Mandiri | FSTI | `FST-613`, ≥ 120 SKS |
+
+> **Catatan Peminatan 1 (Semester 5 — pilih 1 MK / 3 SKS sesuai jalur):**
+> * **P1 Integrated Smart Systems:** `STA-501` Sistem Pendukung Keputusan (+P, 3 SKS, prasyarat `STI-307`)
+> * **P2 Cloud Infrastructure & Cybersecurity:** `STB-501` Keamanan Jaringan dan Forensik Digital (+P, 3 SKS, prasyarat `STI-312`, `STI-418`)
+> * **P3 Digital Platform Engineering:** `STC-501` Riset & Desain Pengalaman Pengguna (UX) (+P, 3 SKS, prasyarat `STI-308`)
+
+> **Catatan Peminatan 2 (Semester 6 — pilih 1 MK / 3 SKS sesuai jalur):**
+> * **P1:** `STA-601` Rekayasa Big Data dan Komputasi Terdistribusi (+P, 3 SKS, prasyarat `FST-207`, `STI-415`)
+> * **P2:** `STB-601` Arsitektur Cloud & DevOps (+P, 3 SKS, prasyarat `STI-417`)
+> * **P3:** `STC-601` Rekayasa & Otomasi Proses Bisnis (BPA) (+P, 3 SKS, prasyarat `STI-306`)
+
+> **Catatan Peminatan 3–6 (Semester 7 — pilih 4 MK / 12 SKS sesuai jalur):**
+> * **P1:** `STA-602` Sistem Agen Cerdas (+P, `STI-307`) · `STA-701` MLOps dan Alur Pipa AI (+P, `STI-413`, `STI-726`) · `STA-702` AI Percakapan dan Asisten Cerdas (+P, `STI-413`, `STI-416`) · `STA-703` Pengawasan Cerdas dan Analitika IoT (+P, `STI-624`, `STI-521`)
+> * **P2:** `STB-602` Manajemen Risiko Keamanan Siber (Teori, `STI-418`) · `STB-701` Tata Kelola & Kepatuhan TI (COBIT 2019) (Teori, `STI-101`) · `STB-702` Manajemen Layanan TI (ITIL 4) (Teori, `STI-101`) · `STB-703` Arsitektur Enterprise (TOGAF) (Teori, `STI-306`)
+> * **P3:** `STC-602` Rekayasa Aplikasi Industri Vertikal (FinTech & EdTech) (+P, `STI-416`) · `STC-701` Media Imersif & Pengembangan XR (+P, `STI-311`) · `STC-702` Arsitektur SaaS & Multi-Tenansi (+P, `STI-416`) · `STC-703` Manajemen Produk Digital & Praktik Agile (Teori, `STI-523`)
+
 
 19\. Struktur Kurikulum per Semester
 
 ### **Semester 1**
 
-| No | Kode MK | Mata Kuliah  | SKS | Jenis MK  |
-| :---- | :---- | :---- | :---- | :---- |
-| 1 | FST-101 | Dasar Teknologi Digital | 2 | FSTI |
-| 2 | FST-102 | Algoritma dan Pemrograman | 3 | FSTI |
-| 3 | STI-101 | Pengantar Sistem dan Teknologi Informasi | 2 | Core STI |
-| 4 | STI-102 | Kalkulus | 3 | Core STI |
-| 5 | STI-103 | Arsitektur dan Organisasi Sistem TI | 3 | Core STI |
-| 6 | MKU-101 | Agama I | 2 | MKWU |
-| 7 | MKU-102 | Pancasila | 2 | MKWU |
-| 8 | MKU-103 | Bahasa Indonesia | 2 | MKWU |
-|  |  | **TOTAL SEMESTER 1** | **19** |  |
+*SEMESTER 1 (19 SKS) — Fondasi Sains, Algoritma, Arsitektur STI & MKWU*
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Jenis MK | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 1 | `FST-101` | Dasar Teknologi Digital | *Fundamentals of Digital Technology* | 2 | Teori | FSTI | — |
+| 2 | `FST-102` | Algoritma dan Pemrograman | *Algorithms and Programming* | 3 | +P | FSTI | — |
+| 3 | `STI-101` | Pengantar Sistem dan Teknologi Informasi | *Introduction to Systems and Information Technology* | 2 | Teori | Core STI | — |
+| 4 | `STI-102` | Kalkulus | *Calculus* | 3 | Teori | Core STI | — |
+| 5 | `STI-103` | Arsitektur dan Organisasi Sistem Teknologi Informasi | *Information Technology Systems Architecture and Organization* | 3 | Teori | Core STI | — |
+| 6 | `MKU-101` | Agama I | *Religious Education I* | 2 | Teori | MKWU | — |
+| 7 | `MKU-102` | Pancasila | *Pancasila Education* | 2 | Teori | MKWU | — |
+| 8 | `MKU-103` | Bahasa Indonesia | *Indonesian Language* | 2 | Teori | MKWU | — |
+|  |  | **TOTAL SEMESTER 1 (8 MK)** |  | **19** |  |  |  |
 
 ### **Semester 2**
 
-| No | Kode MK | Mata Kuliah  | SKS  | Jenis MK  |
-| :---- | :---- | :---- | :---- | :---- |
-| 1 | STI-204 | Matematika Diskrit dan Logika | 3 | Core STI |
-| 2 | STI-205 | Aljabar Linear dan Matriks | 3 | Core STI |
-| 3 | FST-203 | Struktur Data dan Algoritma | 3 | FSTI |
-| 4 | FST-204 | Pengantar Kecerdasan Artifisial & Data | 2 | FSTI |
-| 5 | FST-205 | Basic English for IT | 2 | FSTI |
-| 6 | FST-206 | Etika Profesi & Hukum Digital | 2 | FSTI |
-| 7 | FST-207 | Sistem Basis Data | 3 | FSTI |
-| 8 | MKU-204 | Kewirausahaan I | 2 | MKWU |
-|  |  | **TOTAL SEMESTER 2** | **20** |  |
+*SEMESTER 2 (20 SKS) — Fondasi Data, Matematika Diskrit & Logika, Aljabar & Etika*
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Jenis MK | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 9 | `STI-204` | Matematika Diskrit dan Logika | *Discrete Mathematics and Logic* | 3 | Teori | Core STI | `STI-103` |
+| 10 | `STI-205` | Aljabar Linear dan Matriks | *Linear Algebra and Matrices* | 3 | Teori | Core STI | `STI-102` |
+| 11 | `FST-203` | Struktur Data dan Algoritma | *Data Structures and Algorithms* | 3 | +P | FSTI | `FST-102` |
+| 12 | `FST-204` | Pengantar Kecerdasan Artifisial & Data | *Introduction to Artificial Intelligence and Data* | 2 | Teori | FSTI | `FST-101` |
+| 13 | `FST-205` | Bahasa Inggris Dasar untuk TI | *Basic English for IT* | 2 | Teori | FSTI | — |
+| 14 | `FST-206` | Etika Profesi & Hukum Digital | *Professional Ethics & Cyber Law* | 2 | Teori | FSTI | — |
+| 15 | `FST-207` | Sistem Basis Data | *Database Systems* | 3 | +P | FSTI | `FST-102` |
+| 16 | `MKU-204` | Kewirausahaan I | *Entrepreneurship I* | 2 | Teori | MKWU | — |
+|  |  | **TOTAL SEMESTER 2 (8 MK)** |  | **20** |  |  |  |
 
 ### **Semester 3**
 
-| No | Kode MK | Mata Kuliah  | SKS  | Jenis MK  |
-| :---- | :---- | :---- | :---- | :---- |
-| 1 | STI-306 | Analisis dan Perancangan Sistem Informasi | 3 | Core STI |
-| 2 | STI-307 | Sistem Cerdas | 2 | Core STI |
-| 3 | STI-308 | UI/UX Design & Prototyping | 3 | Core STI |
-| 4 | STI-309 | Rekayasa Perangkat Lunak | 3 | Core STI |
-| 5 | STI-310 | Sistem Operasi | 3 | Core STI |
-| 6 | STI-311 | Web Front End Development | 3 | Core STI |
-| 7 | STI-312 | Jaringan Komputer | 3 | Core STI |
-|  |  | **TOTAL SEMESTER 3** | **20** |  |
+*SEMESTER 3 (20 SKS) — Penguatan Core RPL, Sistem Operasi, Jaringan & UI/UX*
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Jenis MK | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 17 | `STI-306` | Analisis dan Perancangan Sistem Informasi | *Information Systems Analysis and Design* | 3 | Teori | Core STI | `STI-101`, `FST-207` |
+| 18 | `STI-307` | Sistem Cerdas | *Intelligent Systems* | 2 | Teori | Core STI | `STI-204`, `FST-204` |
+| 19 | `STI-308` | Desain & Prototyping UI/UX | *UI/UX Design & Prototyping* | 3 | +P | Core STI | `FST-101` |
+| 20 | `STI-309` | Rekayasa Perangkat Lunak | *Software Engineering* | 3 | Teori | Core STI | `FST-203` |
+| 21 | `STI-310` | Sistem Operasi | *Operating Systems* | 3 | Teori | Core STI | `STI-103` |
+| 22 | `STI-311` | Pengembangan Web Front End | *Web Front End Development* | 3 | +P | Core STI | `FST-102` |
+| 23 | `STI-312` | Jaringan Komputer | *Computer Networks* | 3 | +P | Core STI | `STI-103` |
+|  |  | **TOTAL SEMESTER 3 (7 MK)** |  | **20** |  |  |  |
 
 ### **Semester 4**
 
-| No | Kode MK | Mata Kuliah  | SKS  | Jenis MK  |
-| :---- | :---- | :---- | :---- | :---- |
-| 1 | STI-413 | Machine Learning | 3 | Core STI |
-| 2 | STI-414 | Pengantar NLP & Information Retrieval | 2 | Core STI |
-| 3 | STI-415 | Data Warehouse & Business Intelligence | 3 | Core STI |
-| 4 | STI-416 | Web Back End Development | 3 | Core STI |
-| 5 | STI-417 | Komputasi Awan (Cloud Computing) | 3 | Core STI |
-| 6 | STI-418 | Dasar Keamanan Informasi | 2 | Core STI |
-| 7 | FST-408 | Probabilitas dan Statistika | 3 | FSTI |
-| 8 | MKU-405 | Kewarganegaraan | 2 | MKWU |
-|  |  | **TOTAL SEMESTER 4** | **21** |  |
+*SEMESTER 4 (21 SKS) — Penguatan Core AI/ML, NLP, Gudang Data & Cloud*
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Jenis MK | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 24 | `STI-413` | Pembelajaran Mesin | *Machine Learning* | 3 | +P | Core STI | `STI-205`, `STI-307` |
+| 25 | `STI-414` | Pengantar NLP & Temu Balik Informasi | *Introduction to NLP & Information Retrieval* | 2 | +P | Core STI | `STI-307` |
+| 26 | `STI-415` | Gudang Data & Kecerdasan Bisnis | *Data Warehouse & Business Intelligence* | 3 | +P | Core STI | `FST-207` |
+| 27 | `STI-416` | Pengembangan Web Back End | *Web Back End Development* | 3 | +P | Core STI | `FST-207`, `STI-311` |
+| 28 | `STI-417` | Komputasi Awan | *Cloud Computing* | 3 | Teori | Core STI | `STI-312`, `STI-310` |
+| 29 | `STI-418` | Dasar Keamanan Informasi | *Fundamentals of Information Security* | 2 | Teori | Core STI | `STI-312` |
+| 30 | `FST-408` | Probabilitas dan Statistika | *Probability and Statistics* | 3 | Teori | FSTI | `STI-102` |
+| 31 | `MKU-405` | Kewarganegaraan | *Civic Education* | 2 | Teori | MKWU | — |
+| 32 | `MKU-406` | Agama II | *Religious Education II* | 0 | Teori | MKWU | — (Kebijakan UWG, Sem 4) |
+|  |  | **TOTAL SEMESTER 4 (9 MK)** |  | **21** |  |  |  |
 
 ### **Semester 5**
 
-| No | Kode MK | Mata Kuliah  | SKS  | Jenis MK  |
-| :---- | :---- | :---- | :---- | :---- |
-| 1 | STI-519 | Keamanan Informasi Lanjut | 3 | Core STI |
-| 2 | STI-520 | Data Mining & Visualisasi Data | 3 | Core STI |
-| 3 | STI-521 | Internet of Things (IoT) | 3 | Core STI |
-| 4 | STI-522 | Pemrograman Aplikasi Mobile | 3 | Core STI |
-| 5 | STI-523 | Manajemen Proyek TI | 3 | Core STI |
-| 6 | MKU-507 | Kuliah Pengabdian Kepada Masyarakat (KPM) | 3 | MKWU |
-| 7 | PEM-1 | MK Pilihan Peminatan 1 | 3 | Peminatan |
-|  |  | **TOTAL SEMESTER 5** | **21** |  |
+*SEMESTER 5 (21 SKS) — Spesialisasi Keamanan Lanjut, IoT & Peminatan 1*
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Jenis MK | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 33 | `STI-519` | Keamanan Informasi Lanjut | *Advanced Information Security* | 3 | Teori | Core STI | `STI-418` |
+| 34 | `STI-520` | Penambangan Data & Visualisasi Data | *Data Mining & Data Visualization* | 3 | +P | Core STI | `STI-413`, `STI-415` |
+| 35 | `STI-521` | Internet untuk Segala (IoT) | *Internet of Things (IoT)* | 3 | +P | Core STI | `STI-312`, `STI-310` |
+| 36 | `STI-522` | Pemrograman Aplikasi Mobile | *Mobile Application Programming* | 3 | +P | Core STI | `STI-311`, `STI-416` |
+| 37 | `STI-523` | Manajemen Proyek TI | *IT Project Management* | 3 | Teori | Core STI | `STI-306`, `STI-309` |
+| 38 | `MKU-507` | Kuliah Pengabdian Kepada Masyarakat (KPM) | *Community Service Program (KPM)* | 3 | Praktik | MKWU | ≥ 80 SKS |
+| 39 | `STA/B/C-501` | **MK Pilihan Peminatan 1** | *Elective Specialization Course 1* | 3 | Elektif | Peminatan | Lihat Catatan Peminatan 1 |
+| 40 | `MKU-508` | Kewirausahaan II | *Entrepreneurship II* | 0 | Teori | MKWU | — (Kebijakan UWG, Sem 5) |
+|  |  | **TOTAL SEMESTER 5 (8 MK)** |  | **21** |  |  |  |
 
 ### **Semester 6**
 
-| No | Kode MK | Mata Kuliah  | SKS  | Jenis MK  |
-| :---- | :---- | :---- | :---- | :---- |
-| 1 | STI-624 | Integrasi Layanan Cerdas Berbasis AI | 3 | Core STI |
-| 2 | STI-625 | Smart City & Pemerintahan Digital | 2 | Core STI |
-| 3 | STI-626 | Deep Learning & Neural Networks | 3 | Core STI |
-| 4 | STI-627 | Digital Platform Engineering | 3 | Core STI |
-| 5 | FST-611 | Metodologi Penelitian | 2 | FSTI |
-| 6 | PEM-2 | MK Pilihan Peminatan 2 | 3 | Peminatan |
-| 7 | PEM-3 | MK Pilihan Peminatan 3 | 3 | Peminatan |
-|  |  | **TOTAL SEMESTER 6** | **19** |  |
+*SEMESTER 6 (19 SKS) — Deep Learning, Capstone FSTI, PKL, Pra-Skripsi & MBKM*
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Jenis MK | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 41 | `STI-624` | Pembelajaran Mendalam & Jaringan Saraf | *Deep Learning & Neural Networks* | 3 | +P | Core STI | `STI-413` |
+| 42 | `STI-625` | Rekayasa Platform Digital | *Digital Platform Engineering* | 3 | +P | Core STI | `STI-416` |
+| 43 | `FST-611` | Metodologi Penelitian | *Research Methodology* | 2 | Teori | FSTI | ≥ 76 SKS |
+| 44 | `FST-610` | Capstone Project FSTI | *FSTI Multidisciplinary Capstone Project* | 3 | Proyek | FSTI | `STI-523`, ≥ 100 SKS |
+| 45 | `FST-612` | Praktik Kerja Lapangan (PKL) | *Field Work Practice / Internship* | 3 | Magang | FSTI | ≥ 100 SKS |
+| 46 | `FST-613` | Pra-Skripsi / Seminar Proposal | *Pre-Thesis / Proposal Seminar* | 2 | Seminar | FSTI | `FST-611` (bersamaan), ≥ 100 SKS |
+| 47 | `STA/B/C-601` | **MK Pilihan Peminatan 2** | *Elective Specialization Course 2* | 3 | Elektif | Peminatan | Lihat Catatan Peminatan 2 |
+|  |  | **TOTAL SEMESTER 6 (7 MK)** |  | **19** |  |  |  |
 
 ### **Semester 7**
 
-| No | Kode MK | Mata Kuliah  | SKS  | Jenis MK  |
-| :---- | :---- | :---- | :---- | :---- |
-| 1 | STI-728 | Inovasi Teknologi dan Startup Digital | 3 | Core STI |
-| 2 | FST-610 | Capstone Project FSTI | 3 | FSTI |
-| 3 | FST-612 | Praktik Kerja Lapangan (PKL) | 3 | FSTI |
-| 4 | FST-613 | Pra-Skripsi / Seminar Proposal | 2 | FSTI |
-| 5 | PEM-4 | MK Pilihan Peminatan 4 | 3 | Peminatan |
-| 6 | PEM-5 | MK Pilihan Peminatan 5 | 3 | Peminatan |
-| 7 | PEM-6 | MK Pilihan Peminatan 6 | 3 | Peminatan |
-|  |  | **TOTAL SEMESTER 7** | **20** |  |
+*SEMESTER 7 (20 SKS) — Integrasi Layanan Cerdas, Smart City, Startup & Peminatan Lanjutan*
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Jenis MK | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 48 | `STI-726` | Integrasi Layanan Cerdas Berbasis AI | *AI-Based Smart Service Integration* | 3 | +P | Core STI | `STI-413`, `STI-416` |
+| 49 | `STI-727` | Smart City & Pemerintahan Digital | *Smart City & Digital Governance* | 2 | Teori | Core STI | `STI-521` |
+| 50 | `STI-728` | Inovasi Teknologi dan Startup Digital | *Technology Innovation and Digital Startup* | 3 | +P | Core STI | `STI-625`, `MKU-204` |
+| 51 | `STA/B/C-602` | **MK Pilihan Peminatan 3** | *Elective Specialization Course 3* | 3 | Elektif | Peminatan | Lihat Catatan Peminatan 3 |
+| 52 | `STA/B/C-701` | **MK Pilihan Peminatan 4** | *Elective Specialization Course 4* | 3 | Elektif | Peminatan | Lihat Catatan Peminatan 4 |
+| 53 | `STA/B/C-702` | **MK Pilihan Peminatan 5** | *Elective Specialization Course 5* | 3 | Elektif | Peminatan | Lihat Catatan Peminatan 5 |
+| 54 | `STA/B/C-703` | **MK Pilihan Peminatan 6** | *Elective Specialization Course 6* | 3 | Elektif | Peminatan | Lihat Catatan Peminatan 6 |
+|  |  | **TOTAL SEMESTER 7 (7 MK)** |  | **20** |  |  |  |
 
 ### **Semester 8**
 
-| No | Kode MK | Mata Kuliah  | SKS  | Jenis MK  |
-| :---- | :---- | :---- | :---- | :---- |
-| 1 | FST-714 | Skripsi / Tugas Akhir | 6 | FSTI |
-|  |  | **TOTAL SEMESTER 8** | **6** |  |
+*SEMESTER 8 (6 SKS) — Penyelesaian Skripsi / Tugas Akhir Non-Skripsi*
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Jenis MK | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 55 | `FST-714` | Skripsi / Tugas Akhir | *Undergraduate Thesis / Final Project* | 6 | Mandiri | FSTI | `FST-613`, ≥ 120 SKS |
+|  |  | **TOTAL SEMESTER 8 (1 MK)** |  | **6** |  |  |  |
+
+> **Catatan Peminatan 1 (Semester 5 — pilih 1 MK / 3 SKS sesuai jalur):**
+> * **P1 Integrated Smart Systems:** `STA-501` Sistem Pendukung Keputusan (+P, 3 SKS, prasyarat `STI-307`)
+> * **P2 Cloud Infrastructure & Cybersecurity:** `STB-501` Keamanan Jaringan dan Forensik Digital (+P, 3 SKS, prasyarat `STI-312`, `STI-418`)
+> * **P3 Digital Platform Engineering:** `STC-501` Riset & Desain Pengalaman Pengguna (UX) (+P, 3 SKS, prasyarat `STI-308`)
+
+> **Catatan Peminatan 2 (Semester 6 — pilih 1 MK / 3 SKS sesuai jalur):**
+> * **P1:** `STA-601` Rekayasa Big Data dan Komputasi Terdistribusi (+P, 3 SKS, prasyarat `FST-207`, `STI-415`)
+> * **P2:** `STB-601` Arsitektur Cloud & DevOps (+P, 3 SKS, prasyarat `STI-417`)
+> * **P3:** `STC-601` Rekayasa & Otomasi Proses Bisnis (BPA) (+P, 3 SKS, prasyarat `STI-306`)
+
+> **Catatan Peminatan 3–6 (Semester 7 — pilih 4 MK / 12 SKS sesuai jalur):**
+> * **P1:** `STA-602` Sistem Agen Cerdas (+P, `STI-307`) · `STA-701` MLOps dan Alur Pipa AI (+P, `STI-413`, `STI-726`) · `STA-702` AI Percakapan dan Asisten Cerdas (+P, `STI-413`, `STI-416`) · `STA-703` Pengawasan Cerdas dan Analitika IoT (+P, `STI-624`, `STI-521`)
+> * **P2:** `STB-602` Manajemen Risiko Keamanan Siber (Teori, `STI-418`) · `STB-701` Tata Kelola & Kepatuhan TI (COBIT 2019) (Teori, `STI-101`) · `STB-702` Manajemen Layanan TI (ITIL 4) (Teori, `STI-101`) · `STB-703` Arsitektur Enterprise (TOGAF) (Teori, `STI-306`)
+> * **P3:** `STC-602` Rekayasa Aplikasi Industri Vertikal (FinTech & EdTech) (+P, `STI-416`) · `STC-701` Media Imersif & Pengembangan XR (+P, `STI-311`) · `STC-702` Arsitektur SaaS & Multi-Tenansi (+P, `STI-416`) · `STC-703` Manajemen Produk Digital & Praktik Agile (Teori, `STI-523`)
+
 
 20\. Peta Kurikulum
 
 ![][image7]
 
+> **Sumber gambar:** Peta Kurikulum disusun dari Dok 005 (struktur 8 semester) dan Dok 012 (analisis
+> jalur pondasi & tree prasyarat). Gambar wajib dibangkitkan ulang apabila terjadi perubahan struktur.
+
 21\. Daftar Mata Kuliah Pilihan/Konsentrasi
 
-| Konsentrasi/Peminatan | Mata Kuliah | SKS | Semester  |
-| ----- | ----- | ----- | ----- |
-| P1: Integrated Smart Systems | STA-01..STA-06 (Decision Support, Computational Methods, Intelligent Agent, MLOps, Conversational AI, Smart Surveillance) | 18 SKS (6 MK) | Sem 5, 6, 7 |
-| P2: Cloud Infrastructure & Cybersecurity | STB-01..STB-06 (Network Security, Cloud/DevOps, Cyber Risk Mgmt, IT Governance, ITIL, TOGAF) | 18 SKS (6 MK) | Sem 5, 6, 7 |
-| P3: Digital Platform Engineering | STC-01..STC-06 (UX Research, BPA, Vertical App, XR, SaaS, Product Mgmt) | 18 SKS (6 MK) | Sem 5, 6, 7 |
+Mahasiswa memilih **1 paket peminatan penuh**: 1 MK di Semester 5, 1 MK di Semester 6, dan 4 MK di Semester 7 (total 6 MK / 18 SKS). Sumber: Dok 005 §4 dan Dok 006.
+
+#### P1: Integrated Smart Systems — Basis Profil Lulusan PL-1 (6 MK / 18 SKS)
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Semester | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 1 | `STA-501` | Sistem Pendukung Keputusan | *Decision Support Systems* | 3 | +P | Sem 5 | `STI-307` |
+| 2 | `STA-601` | Rekayasa Big Data dan Komputasi Terdistribusi | *Big Data Engineering and Distributed Systems* | 3 | +P | Sem 6 | `FST-207`, `STI-415` |
+| 3 | `STA-602` | Sistem Agen Cerdas | *Intelligent Agent Systems* | 3 | +P | Sem 7 | `STI-307` |
+| 4 | `STA-701` | MLOps dan Alur Pipa AI | *MLOps and AI Pipeline* | 3 | +P | Sem 7 | `STI-413`, `STI-726` |
+| 5 | `STA-702` | AI Percakapan dan Asisten Cerdas | *Conversational AI and Intelligent Assistant* | 3 | +P | Sem 7 | `STI-413`, `STI-416` |
+| 6 | `STA-703` | Pengawasan Cerdas dan Analitika IoT | *Smart Surveillance and IoT Analytics* | 3 | +P | Sem 7 | `STI-624`, `STI-521` |
+
+#### P2: Cloud Infrastructure & Cybersecurity — Basis Profil Lulusan PL-2 (6 MK / 18 SKS)
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Semester | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 1 | `STB-501` | Keamanan Jaringan dan Forensik Digital | *Network Security and Digital Forensics* | 3 | +P | Sem 5 | `STI-312`, `STI-418` |
+| 2 | `STB-601` | Arsitektur Cloud & DevOps | *Cloud Architecture & DevOps* | 3 | +P | Sem 6 | `STI-417` |
+| 3 | `STB-602` | Manajemen Risiko Keamanan Siber | *Cybersecurity Risk Management* | 3 | Teori | Sem 7 | `STI-418` |
+| 4 | `STB-701` | Tata Kelola & Kepatuhan TI (COBIT 2019) | *IT Governance & Compliance (COBIT 2019)* | 3 | Teori | Sem 7 | `STI-101` |
+| 5 | `STB-702` | Manajemen Layanan TI (ITIL 4) | *IT Service Management (ITIL 4)* | 3 | Teori | Sem 7 | `STI-101` |
+| 6 | `STB-703` | Arsitektur Enterprise (TOGAF) | *Enterprise Architecture (TOGAF)* | 3 | Teori | Sem 7 | `STI-306` |
+
+#### P3: Digital Platform Engineering — Basis Profil Lulusan PL-3 & PL-4 (6 MK / 18 SKS)
+
+| No | Kode MK | Nama Mata Kuliah (Indonesia) | Course Name (English) | SKS | Tipe | Semester | Prasyarat |
+|:---:|:---:|---|---|:---:|:---:|:---:|---|
+| 1 | `STC-501` | Riset & Desain Pengalaman Pengguna (UX) | *User Experience Research & Design* | 3 | +P | Sem 5 | `STI-308` |
+| 2 | `STC-601` | Rekayasa & Otomasi Proses Bisnis (BPA) | *Business Process Engineering & Automation (BPA)* | 3 | +P | Sem 6 | `STI-306` |
+| 3 | `STC-602` | Rekayasa Aplikasi Industri Vertikal (FinTech & EdTech) | *Vertical Industry Application Engineering (FinTech & EdTech)* | 3 | +P | Sem 7 | `STI-416` |
+| 4 | `STC-701` | Media Imersif & Pengembangan XR | *Immersive Media & XR Development* | 3 | +P | Sem 7 | `STI-311` |
+| 5 | `STC-702` | Arsitektur SaaS & Multi-Tenansi | *SaaS Architecture & Multi-Tenancy* | 3 | +P | Sem 7 | `STI-416` |
+| 6 | `STC-703` | Manajemen Produk Digital & Praktik Agile | *Digital Product Management & Agile Practices* | 3 | Teori | Sem 7 | `STI-523` |
+
+> **Portofolio ditawarkan:** 3 jalur × 6 MK = **18 MK / 54 SKS**. **Paket ditempuh mahasiswa:** 1 jalur = **6 MK / 18 SKS**.
+
 
 22\. RPS seluruh mata kuliah
+
+RPS disusun untuk **seluruh mata kuliah** mengikuti format 3 tabel + modalitas (Dok 052 & Dok 053).
+Paket perangkat ajar OBE 5 dokumen per mata kuliah tersedia pada
+`KURIKULUM2026_REVISI/PERANGKAT_AJAR/`.
+
+| Dokumen | Isi | Sumber |
+| :---- | :---- | :---- |
+| `_1_RPS` | Rencana Pembelajaran Semester (3 tabel + modalitas) | Dok 007, Dok 052, Dok 053 |
+| `_2_SAP` | Satuan Acara Perkuliahan 16 pekan | Dok 007 |
+| `_3_OUTLINE_MODUL` | Outline modul ajar | Dok 007 |
+| `_4_RENCANA_EVALUASI_ASESMEN` | Rencana evaluasi & asesmen 4 titik baku | Dok 008, Dok 018 |
+| `_5_RUBRIK_PENILAIAN` | Rubrik penilaian sesuai klaster K-1 s.d. K-4 | Dok 018 |
+
+**Cakupan:** penomoran `055` s.d. `100` = **46 MK** (28 MK Core STI + 18 MK Peminatan) × 5 dokumen =
+**230 berkas**, ditambah `113` (FST-714 Skripsi / Tugas Akhir). Manifest penomoran dan SOP generator
+terdapat pada `PERANGKAT_AJAR/README.md`.
+
+> ⚠️ **Status mutu:** berkas tersedia, tetapi **validasi akademik dan pengesahan oleh dosen pengampu /
+> koordinator MK masih terbuka**. RPS wajib direkonsiliasi dengan Dok 005 (identitas MK) dan Dok 007
+> (CPMK, Sub-CPMK, 4 titik asesmen) sebelum disahkan. Lihat juga
+> `LAPORAN_AUDIT_DAMPAK_STI-311.md` untuk revisi rancangan `STI-311` yang belum disahkan.
 
 23\. Rencana Tugas Mahasiswa (RTM)
 
@@ -1908,12 +2243,18 @@ Format Standar Rencana Tugas Mahasiswa (RTM) Program Studi Sistem dan Teknologi 
 **Format Baku RTM 4 Titik Asesmen (Mata Kuliah Teori / Praktikum)**  
 Setiap mata kuliah wajib menerapkan 4 titik asesmen terstruktur yang terintegrasi dalam RTM untuk menjamin keterukuran Capaian Pembelajaran Mata Kuliah (CPMK) dan Sub-CPMK:
 
-| Titik Asesmen | Waktu Pelaksanaan | Bentuk & Objek Tugas | Sub-CPMK & Indikator Utama | Bobot (%) |
-| ----- | ----- | ----- | ----- | :---: |
-| **Tugas 1** | Pekan 4 – 5 | Tugas Mandiri/Terstruktur (Kajian Pustaka / Analisis Kasus Awal / Problem Set) | Sub-CPMK 1 & 2: Pemahaman konsep dasar dan analisis masalah mendasar | 15% – 20% |
-| **UTS** | Pekan 8 | Ujian Evaluasi Tengah Semester (Tes Tertulis / Unjuk Kerja / Evaluasi Progress Proyek 1\) | Sub-CPMK 1–4: Penguasaan komprehensif paruh pertama semester | 25% – 30% |
-| **Tugas 2** | Pekan 12 – 13 | Tugas Kelompok / Studi Kasus Kompleks / Desain Sistem / Prototype Awal | Sub-CPMK 5 & 6: Penerapan, sintesis, dan perancangan solusi teknis | 20% – 25% |
-| **UAS** | Pekan 16 | Evaluasi Akhir Semester (Pengujian Final Proyek, Presentasi, Produk & Laporan Akhir) | Seluruh Sub-CPMK: Integrasi capaian kompetensi tingkat tinggi (C4–C6) | 30% – 35% |
+| Titik Asesmen | Waktu Pelaksanaan | Bentuk & Objek Tugas | Sub-CPMK & Indikator Utama | Bobot Teori | Bobot +P |
+| :---- | :----: | :---- | :---- | :---: | :---: |
+| **Tugas 1** | Pekan 4 | Tugas Mandiri/Terstruktur (Kajian Pustaka / Analisis Kasus Awal / Problem Set) | Sub-CPMK 1 & 2: Pemahaman konsep dasar dan analisis masalah mendasar (C2–C3) | 20% | 20% |
+| **UTS** | Pekan 8 | Ujian Evaluasi Tengah Semester (Tes Tertulis / Unjuk Kerja / Evaluasi Progress Proyek 1\) | Sub-CPMK 1–4: Penguasaan komprehensif paruh pertama semester (C3–C4) | 30% | 25% |
+| **Tugas 2** | Pekan 12 | Tugas Kelompok / Studi Kasus Kompleks / Desain Sistem / Prototype Awal | Sub-CPMK 5 & 6: Penerapan, sintesis, dan perancangan solusi teknis (C4–C5) | 20% | 25% |
+| **UAS** | Pekan 16 | Evaluasi Akhir Semester (Pengujian Final Proyek, Presentasi, Produk & Laporan Akhir) | Seluruh Sub-CPMK: Integrasi capaian kompetensi tingkat tinggi (C5–C6) | 30% | 30% |
+| **TOTAL** | | | | **100%** | **100%** |
+
+> **Skema 4 titik asesmen baku** (Dok 008 & Dok 018 §2): bobot dan pekan bersifat **tetap**, bukan rentang.
+> Variasi hanya pada bobot UTS dan Tugas 2 antara mata kuliah Teori dan mata kuliah berpraktikum (+P).
+> Skema ini memenuhi **IKU 7 ≥ 50%** karena Tugas 1, Tugas 2, dan UAS berbentuk *Case Method* /
+> *Team-Based Project*.
 
 **Skema Rencana Tugas Mahasiswa (RTM) Proyek Mandiri / Kelompok (3 SKS)**  
 Untuk mata kuliah berbasis proyek (Project-Based Learning / PjBL) dengan beban 3 SKS, RTM dirancang secara bertahap selama 16 pekan pengerjaan kelompok (3–4 mahasiswa) atau mandiri:
@@ -1928,48 +2269,159 @@ Untuk mata kuliah berbasis proyek (Project-Based Learning / PjBL) dengan beban 3
 
 24\. Rubrik Penilaian
 
-Klaster Rubrik Penilaian Pembelajaran Berbasis OBE:
+Rubrik penilaian pembelajaran berbasis OBE disusun dalam **4 klaster mata kuliah**. Dosen pengampu
+menentukan klaster MK yang diampu, lalu menerapkan rubrik evaluasi yang bersesuaian. Sumber: Dok 018 §3
+(*Panduan Rubrik Klaster dan Model Asesmen OBE Dosen*).
 
-| Klaster Rubrik | Jenis Rubrik | Dimensi & Indikator Penilaian Utama |
-| ----- | ----- | ----- |
-| Rubrik Sikap & Etika | Holistik / Skala Persepsi | Integritas akademik, tanggung jawab, etika profesi digital, kerja sama tim |
-| Rubrik Unjuk Kerja & Presentasi | Analitik | Struktur penyajian, penguasaan materi, media visual, artikulasi, ketepatan menjawab pertanyaan |
-| Rubrik Proyek, Produk & Praktikum | Analitik | Analisis kebutuhan, kualitas arsitektur/kode/sistem, fungsionalitas, pengujian, kelengkapan dokumentasi |
-| Rubrik Laporan & Portofolio | Analitik / Holistik | Sistematika penulisan, ketajaman analisis/pembahasan, penggunaan referensi, keberlanjutan artefak |
+**24.1 Daftar Klaster dan Bobot Asesmen**
+
+| Klaster | Nama Klaster | Bobot Tugas 1 | Bobot UTS | Bobot Tugas 2 | Bobot UAS | Total |
+| :----: | --- | :---: | :---: | :---: | :---: | :---: |
+| **K-1** | Sains Dasar & Teori Formal | 20% | 30% | 20% | 30% | 100% |
+| **K-2** | Rekayasa Perangkat Lunak & Data | 20% | 25% | 25% | 30% | 100% |
+| **K-3** | Kecerdasan Artifisial, Cloud & Cybersecurity | 20% | 25% | 25% | 30% | 100% |
+| **K-4** | Sintesis, Manajemen, Startup & Capstone | 20% | 30% | 20% | 30% | 100% |
+
+**24.2 Cakupan Mata Kuliah per Klaster**
+
+| Klaster | Mata Kuliah |
+| :----: | --- |
+| **K-1** | `STI-102` Kalkulus · `STI-103` Arsitektur dan Organisasi Sistem Teknologi Informasi · `STI-204` Matematika Diskrit dan Logika · `STI-205` Aljabar Linear dan Matriks · `STI-418` Dasar Keamanan Informasi · `FST-408` Probabilitas dan Statistika · `FST-611` Metodologi Penelitian |
+| **K-2** | `FST-102` Algoritma dan Pemrograman · `FST-203` Struktur Data dan Algoritma · `FST-207` Sistem Basis Data · `STI-311` Pengembangan Web Front End · `STI-416` Pengembangan Web Back End · `STI-522` Pemrograman Aplikasi Mobile · `STI-415` Gudang Data & Kecerdasan Bisnis · `STI-625` Rekayasa Platform Digital |
+| **K-3** | `STI-307` Sistem Cerdas · `STI-413` Pembelajaran Mesin · `STI-414` Pengantar NLP & Temu Balik Informasi · `STI-624` Pembelajaran Mendalam & Jaringan Saraf · `STI-521` Internet untuk Segala (IoT) · `STI-417` Komputasi Awan · `STI-519` Keamanan Informasi Lanjut · `STI-726` Integrasi Layanan Cerdas Berbasis AI · seluruh MK Pilihan `STA` dan `STB` |
+| **K-4** | `STI-306` Analisis dan Perancangan Sistem Informasi · `STI-309` Rekayasa Perangkat Lunak · `STI-523` Manajemen Proyek TI · `STI-727` Smart City & Pemerintahan Digital · `STI-728` Inovasi Teknologi dan Startup Digital · `FST-610` Capstone Project FSTI · `FST-612` Praktik Kerja Lapangan (PKL) · `FST-613` Pra-Skripsi / Seminar Proposal · `FST-714` Skripsi / Tugas Akhir |
+
+> 🟠 **Butir terbuka — MK belum terpetakan ke klaster.** Dok 018 §3 hanya mendaftarkan sebagian mata
+> kuliah. MK berikut **belum memiliki klaster rubrik** dan wajib ditetapkan oleh Tim Kurikulum/GPM:
+> seluruh 8 MKWU (`MKU-101`, `MKU-102`, `MKU-103`, `MKU-204`, `MKU-405`, `MKU-507`, …) ·
+> `FST-101` Dasar Teknologi Digital · `FST-204` Pengantar Kecerdasan Artifisial & Data ·
+> `FST-205` Bahasa Inggris Dasar untuk TI · `FST-206` Etika Profesi & Hukum Digital ·
+> `STI-101` Pengantar Sistem dan Teknologi Informasi · `STI-308` Desain & Prototyping UI/UX ·
+> `STI-310` Sistem Operasi · `STI-312` Jaringan Komputer · `STI-520` Penambangan Data & Visualisasi Data ·
+> seluruh 6 MK Pilihan `STC`.
+
+**24.3 Bentuk Asesmen per Klaster**
+
+| Klaster | Bentuk Asesmen |
+| :----: | --- |
+| **K-1** | Kuis Analitik · Ujian Tertulis Uraian · Paper Analisis Teorema · Ujian Akhir Komprehensif |
+| **K-2** | Coding Challenge / Schema Design · Lab Hands-on Exam · Team Mini-Project (Sprint 1) · Final App Showcase & Repositori Git |
+| **K-3** | Data Pipeline Prep & Environment · Model Training / Security Audit · Hyperparameter Tuning & Penetration Testing · End-to-End Smart Service Showcase |
+| **K-4** | Problem Discovery & SRS Document · Architecture Design & Interactive Prototype · MVP Testing & UAT · Final Product Pitching & Defense |
+
+**24.4 Kriteria Penilaian per Klaster**
+
+| Klaster | Kriteria | Bobot Kriteria |
+| :----: | --- | :---: |
+| **K-1** | 1. Penguasaan Konsep & Formula | 40% |
+| | 2. Keruntutan Alur Logika | 40% |
+| | 3. Akurasi Hasil Akhir | 20% |
+| **K-2** | 1. Fungsionalitas & Bebas Bug | 40% |
+| | 2. Arsitektur & Clean Code | 30% |
+| | 3. Basis Data & API Integrity | 20% |
+| | 4. Repositori & Versi Git | 10% |
+| **K-3** | 1. Metodologi Pipeline & Konfigurasi | 35% |
+| | 2. Kinerja & Optimasi Metrik | 35% |
+| | 3. Analisis Hasil & Rekomendasi | 20% |
+| | 4. Reproducibility & Dokumentasi | 10% |
+| **K-4** | 1. Relevansi Masalah & Solusi Nyata | 30% |
+| | 2. Kelengkapan Produk & Rekayasa | 30% |
+| | 3. Manajemen Proyek & Kerja Sama Tim | 20% |
+| | 4. Presentasi & Naskah Laporan | 20% |
+
+**24.5 Level Kinerja (Berlaku untuk Semua Klaster)**
+
+| Level | Rentang Nilai | Deskripsi |
+| --- | :---: | --- |
+| **Sangat Baik** | 80 – 100 | Seluruh kriteria terpenuhi tanpa kekeliruan berarti |
+| **Baik** | 68 – 79 | Kriteria utama terpenuhi, terdapat kekeliruan minor |
+| **Cukup** | 56 – 67 | Kriteria dasar terpenuhi sebagian |
+| **Kurang** | < 56 | Kriteria dasar tidak terpenuhi |
+
+> **Catatan koreksi kode terhadap Dok 018 §3.** Dok 018 masih memakai kode pra-pertukaran Semester 6–7:
+> `STI-727 Platform Engineering` ( seharusnya `STI-625` Rekayasa Platform Digital) dan
+> `STI-726 Deep Learning` (seharusnya `STI-624` Pembelajaran Mendalam & Jaringan Saraf), serta memakai
+> `STI-726` untuk dua MK berbeda. Daftar di atas telah diselaraskan dengan **Dok 005**; koreksi pada
+> Dok 018 sendiri masih menunggu pengesahan Tim Kurikulum.
 
 25\. Instrumen Penilaian CPL
 
-Matriks Pemetaan dan Target Penilaian CPL Program Studi SISTEKIN:
+Matriks pemetaan instrumen dan target penilaian CPL Program Studi SISTEKIN. Sumber: Dok 008
+(*Sistem Asesmen OBE, Formula CPL, dan Rubrik Master*) dan Dok 018.
 
-| CPL | Mata Kuliah Pendukung | Instrumen Penilaian | Target Capaian | Waktu Evaluasi |
-| ----- | ----- | ----- | ----- | ----- |
-| CPL-01 (S1) | MKWU \+ FST-206 Etika | Rubrik sikap, observasi | ≥ 80% mhs capai ≥ 65,0 | Setiap semester |
-| CPL-02..04 (KU) | Seluruh MK \+ PKL | Presentasi, laporan, portofolio | ≥ 80% mhs capai ≥ 65,0 | Setiap semester |
-| CPL-05..08 (P) | 28 MK Core STI \+ 13 MK FSTI | Tes, proyek, praktikum | ≥ 80% mhs capai ≥ 65,0 | Setiap semester |
-| CPL-09..14 (KK) | MK peminatan \+ Capstone | Rubrik analitik \+ holistik | ≥ 80% mhs capai ≥ 65,0 | Sem 5-8 |
-| Kohor CPL-01..14 | Seluruh 55 MK Kurikulum | Formula Ketercapaian CPL | ≥ 80% kohor capai ≥ 65,0 | Tiap semester & akhir siklus |
+| Kode CPL | Mata Kuliah Pendukung | Instrumen Penilaian | Target Capaian | Waktu Evaluasi |
+| :---- | :---- | :---- | :---- | :---- |
+| **CPL-01** (S1) | MKWU + `FST-206` Etika Profesi & Hukum Digital | Rubrik sikap, observasi | ≥ 80% mhs capai ≥ 65,0 | Setiap semester |
+| **CPL-02** (KU1) | Seluruh MK + `FST-612` PKL | Presentasi, laporan, portofolio | ≥ 80% mhs capai ≥ 65,0 | Setiap semester |
+| **CPL-03** (KU2) | Seluruh MK + `FST-612` PKL | Presentasi, laporan, portofolio | ≥ 80% mhs capai ≥ 65,0 | Setiap semester |
+| **CPL-04** (KU3) | Seluruh MK + `FST-612` PKL | Presentasi, laporan, portofolio | ≥ 80% mhs capai ≥ 65,0 | Setiap semester |
+| **CPL-05** (P1) | MK Sains Dasar (`STI-102`, `STI-204`, `STI-205`, `FST-408`) | Tes tertulis, problem set | ≥ 80% mhs capai ≥ 65,0 | Setiap semester |
+| **CPL-06** (P2) | MK Core STI rumpun Sistem Informasi | Tes, proyek, praktikum | ≥ 80% mhs capai ≥ 65,0 | Setiap semester |
+| **CPL-07** (P3) | MK Core STI rumpun Infrastruktur & Keamanan | Tes, praktikum, audit | ≥ 80% mhs capai ≥ 65,0 | Setiap semester |
+| **CPL-08** (P4) | MK Core STI rumpun Rekayasa Perangkat Lunak & Data | Tes, proyek, praktikum | ≥ 80% mhs capai ≥ 65,0 | Setiap semester |
+| **CPL-09** (KK1) | MK Core STI + peminatan P1 | Rubrik analitik + holistik | ≥ 80% mhs capai ≥ 65,0 | Sem 3 – 8 |
+| **CPL-10** (KK2) | MK Core STI + peminatan P1 | Rubrik analitik + holistik | ≥ 80% mhs capai ≥ 65,0 | Sem 4 – 8 |
+| **CPL-11** (KK3) | MK Core STI + peminatan P2 | Rubrik analitik + holistik | ≥ 80% mhs capai ≥ 65,0 | Sem 4 – 8 |
+| **CPL-12** (KK4) | MK Core STI + peminatan P2 | Rubrik analitik + holistik | ≥ 80% mhs capai ≥ 65,0 | Sem 5 – 8 |
+| **CPL-13** (KK5) | MK Core STI + peminatan P3 | Rubrik analitik + holistik | ≥ 80% mhs capai ≥ 65,0 | Sem 3 – 8 |
+| **CPL-14** (KK6) | MK Kewirausahaan + peminatan P3 + `FST-610` | Rubrik analitik + holistik | ≥ 80% mhs capai ≥ 65,0 | Sem 5 – 8 |
 
-| CPL | Mata Kuliah Pendukung | Instrumen Penilaian | Target Capaian | Waktu Evaluasi |
-| ----- | ----- | ----- | ----- | ----- |
-| S1 | MKWU \+ FST-206 Etika | Rubrik sikap, observasi | 100% lulus | Setiap semester |
-| P1-P4 | 28 MK Core STI \+ 13 MK FSTI | Tes, proyek, praktikum | Capaian CPL ≥ 70% | Setiap semester |
-| KK1-KK6 | MK peminatan \+ Capstone | Rubrik analitik \+ holistik | Capaian CPL ≥ 70% | Sem 5-8 |
-| KU1-KU3 | Seluruh MK \+ PKL | Presentasi, laporan, portofolio | Capaian CPL ≥ 70% | Setiap semester |
-| 14 CPL (Kohor) | Seluruh MK pembina | Formula ketercapaian CPL | ≥ 50% mahasiswa lulus CPL | Tiap semester (LAM K9) |
+**25.1 Ambang Baku yang Berlaku Seragam**
+
+| Ukuran | Ambang Baku | Sumber |
+| --- | :----: | --- |
+| Nilai akhir mata kuliah minimum | ≥ 65,0 (C) | Dok 008 |
+| Target ketercapaian per CPL | ≥ 80% mahasiswa mencapai ≥ 65,0 | Dok 008, Dok 010 |
+| Target kohor 14 CPL | ≥ 80% kohor mencapai ≥ 65,0 | Dok 008 |
+| Target provisional PEO-1 s.d. PEO-3 | ≥ 75% | Dok 010 |
+
+> **Ambang di atas adalah satu-satunya versi yang berlaku.** Versi sebelumnya pada lampiran ini memuat
+> dua tabel yang saling bertentangan (`≥ 80% mhs capai ≥ 65,0` vs `100% lulus` / `Capaian CPL ≥ 70%` /
+> `≥ 50% mahasiswa lulus CPL`); tabel kedua telah dihapus.
 
 26\. Pedoman MBKM Program Studi
 
-| BKP MBKM  | Bentuk Rekognisi  | Mata Kuliah Yang Di Rekognisi  | SKS  | Bukti Kegiatan |
-| ----- | ----- | ----- | ----- | ----- |
-| Magang/Praktik Kerja | Terstruktur \+ Hibrida | Peminatan \+ STI-624/627 \+ FST-612 | 20 | Logbook, laporan, nilai mitra |
-| Studi/Proyek Independen | Terstruktur \+ Hibrida | Peminatan \+ FST-610 \+ STI-728 | 20 | Produk/prototipe, laporan |
-| Wirausaha | Terstruktur \+ Hibrida | STI-728 Startup \+ peminatan | 20 | Proposal, laporan, produk/startup |
-| Pertukaran Mahasiswa | Terstruktur | Transfer kredit MK setara CPL | 20 | Transkrip PT mitra |
-| KKNT/Asistensi/Riset/Kemanusiaan/Bela Negara | Terstruktur \+ Bebas | MKWU \+ soft skills \+ MK pengabdian | 20 | Logbook, laporan, nilai mitra |
+Pedoman ini mengatur pelaksanaan Merdeka Belajar–Kampus Merdeka (MBKM) pada Program Studi S1 Sistem dan
+Teknologi Informasi. Sumber: Dok 006 (Panduan Konversi MBKM) dan Dok 034 (9 BKP MBKM).
+
+**26.1 Prinsip Dasar**
+
+* Rekognisi kegiatan MBKM didasarkan pada **kesetaraan capaian** (*outcome equivalence*), bukan pada jenis
+  kegiatan atau lamanya mahasiswa berada di luar kampus.
+* Setiap kegiatan wajib dipetakan terhadap CPL, CPMK, substansi kegiatan, durasi, beban belajar, luaran,
+  dan bukti asesmen sebelum direkognisi.
+* Batas beban: maksimal **20 SKS per semester** di luar program studi dan maksimal **40 SKS (2 semester)**
+  di luar perguruan tinggi.
+
+**26.2 Sembilan Bentuk Kegiatan Pembelajaran (BKP)**
+
+| No | Bentuk Kegiatan Pembelajaran | Keterangan |
+|:---:|---|---|
+| 1 | Magang / Praktik Kerja | Mitra DUDI, logbook wajib |
+| 2 | Studi / Proyek Independen | Proyek terstruktur individu/kelompok |
+| 3 | Kegiatan Wirausaha | Inkubasi startup / MVP |
+| 4 | KKN Tematik (Membangun Desa / KPM) | Direkognisi ke `MKU-507` dan MK pengabdian |
+| 5 | Asistensi Mengajar di Satuan Pendidikan | |
+| 6 | Penelitian / Riset | Bermitra dengan dosen/LPPM |
+| 7 | Proyek Kemanusiaan | |
+| 8 | Pertukaran Mahasiswa | PT mitra dalam/luar negeri |
+| 9 | BKP lain sesuai kebijakan | Kampus Mengajar / Praktisi Mengajar / Bela Negara |
+
+**26.3 Tiga Skema Rekognisi**
+
+| Skema | Uraian | Persyaratan |
+|---|---|---|
+| **Free Form** (Bebas) | Dicatat sebagai mata kuliah pilihan bebas di luar paket kurikulum | Kesesuaian CPL dan beban belajar |
+| **Structured Form** (Terstruktur) | Disetarakan langsung dengan paket mata kuliah kurikulum | Pemetaan CPL–CPMK 1-to-1 dan bukti asesmen |
+| **Hybrid Form** (Hibrida) | Gabungan keduanya | Pemetaan sebagian CPL dengan MK kurikulum |
+
+**26.4 Penempatan MBKM dalam Struktur Kurikulum**
+
+MBKM ditempatkan pada **Semester 6 dan Semester 7**, dikonversikan ke paket mata kuliah peminatan,
+Capstone Project FSTI, PKL, serta mata kuliah tingkat akhir. Rincian konversi per BKP disajikan pada
+**Lampiran 28**.
 
 27\. SOP Pelaksanaan MBKM
-
-#### **LAMPIRAN 27 — SOP PELAKSANAAN MBKM**
 
 **27.1 Ruang Lingkup & Dasar Hukum**
 
@@ -2002,29 +2454,62 @@ Mengacu pada Permendikbudristek No. 53 Tahun 2023 Pasal 17–18, Dok 006, dan Do
 
 28\. Format Rekognisi/Konversi MBKM
 
-| BKP MBKM  | Bentuk Rekognisi  | Mata Kuliah Yang Di Rekognisi  | SKS  | Bukti Kegiatan |
-| ----- | ----- | ----- | ----- | ----- |
-| Magang/Praktik Kerja | Terstruktur \+ Hibrida | Peminatan \+ STI-624/627 \+ FST-612 | 20 | Logbook, laporan, nilai mitra |
-| Studi/Proyek Independen | Terstruktur \+ Hibrida | Peminatan \+ FST-610 \+ STI-728 | 20 | Produk/prototipe, laporan |
-| Wirausaha | Terstruktur \+ Hibrida | STI-728 Startup \+ peminatan | 20 | Proposal, laporan, produk/startup |
+Format baku konversi kegiatan MBKM menjadi beban SKS mata kuliah. Sumber: Dok 006, Dok 034, dan Dok 024
+(matrik ekivalensi).
+
+| BKP MBKM | Bentuk Rekognisi | Mata Kuliah yang Direkognisi | SKS | Bukti Kegiatan |
+| --- | --- | --- | :---: | --- |
+| Magang / Praktik Kerja | Terstruktur + Hibrida | Peminatan + `STI-624` + `STI-625` + `FST-612` PKL | 20 | Logbook, laporan, nilai mitra |
+| Studi / Proyek Independen | Terstruktur + Hibrida | Peminatan + `FST-610` Capstone + `STI-726` Integrasi AI | 20 | Produk/prototipe, laporan |
+| Kegiatan Wirausaha | Terstruktur + Hibrida | `STI-728` Startup Digital + peminatan | 20 | Proposal, laporan, produk/startup |
 | Pertukaran Mahasiswa | Terstruktur | Transfer kredit MK setara CPL | 20 | Transkrip PT mitra |
-| KKNT/Asistensi/Riset/Kemanusiaan/Bela Negara | Terstruktur \+ Bebas | MKWU \+ soft skills \+ MK pengabdian | 20 | Logbook, laporan, nilai mitra |
+| KKNT / Asistensi Mengajar / Riset / Kemanusiaan / Bela Negara | Terstruktur + Bebas | MKWU + soft skills + MK pengabdian | 20 | Logbook, laporan, nilai mitra |
 
-29\. SOP Penyusunan dan Peninjauan RPS
+**28.1 Dokumen Wajib Konversi**
 
-#### **LAMPIRAN 29 — SOP PENYUSUNAN DAN PENINJAUAN RPS**
+| No | Dokumen | Penanggung Jawab |
+|:---:|---|---|
+| 1 | Proposal BKP beserta rancangan luaran dan usulan konversi SKS | Mahasiswa |
+| 2 | Keputusan kelayakan (relevansi CPL/CPMK dan kecukupan jam aktivitas) | DPA & Tim Kurikulum |
+| 3 | Rencana Pembelajaran Kegiatan MBKM | Dosen Pembimbing MBKM |
+| 4 | Surat Pengesahan & SK pembimbing | Kaprodi / Dekan |
+| 5 | Logbook, laporan, dan bukti luaran | Mahasiswa & Mitra |
+| 6 | Nilai konversi & Berita Acara | Dosen Pembimbing & Mitra |
+| 7 | Laporan pengakuan SKS ke SIAKAD, SKPI, dan PDDikti | Administrasi Prodi |
 
-**29.1 Dasar & Tujuan**
+**28.2 Batas Rekognisi**
 
-Mengacu pada Panduan KPT 2024 Bagian IX–X, Dok 007, dan Dok 032, SOP ini mengatur mekanisme penyusunan dan peninjauan Rencana Pembelajaran Semester (RPS) agar seluruh mata kuliah konsisten dengan CPL, CPMK, Sub-CPMK, skema 4 titik asesmen, serta penerapan pembelajaran berpusat pada mahasiswa (*Student-Centered Learning* / SCL).
+| Semester | Beban Maksimum | Mata Kuliah yang Direkognisi |
+|:---:|:---:|---|
+| Semester 6 | 19 SKS | Peminatan 2 + `STI-624` + `STI-625` + `FST-610` + `FST-611` + `FST-612` + `FST-613` |
+| Semester 7 | 20 SKS | Peminatan 3/4/5/6 + `STI-726` + `STI-727` + `STI-728` |
 
-**29.2 Komponen Wajib RPS (Format 3 Tabel \+ Modalitas)**
+29\. Daftar Mitra MBKM
 
-* **Tabel A — Identitas & Pemetaan Makro:** Kode MK, nama MK, bobot SKS, tipe (Teori/Praktikum), estimasi jam, semester, rumpun MK, prasyarat, CPL yang dibebankan, Profil Lulusan (PL), dan PEO.  
-* **Tabel B — Formulasi CPMK (ABCD & Taksonomi Bloom):** Rumusan 3–4 CPMK berformat *Audience, Behavior, Condition, Degree* (level C2–C6) beserta pemetaannya ke CPL.  
-* **Tabel C — Matriks Rencana Pembelajaran 16 Pekan:** Rincian Sub-CPMK per pekan, topik, metode SCL (*PjBL, Case Method/PBL/CBL, Collaborative Learning, Flipped/Blended*), alokasi waktu, dan 4 titik evaluasi baku (Tugas 1 Pekan 4/5, UTS Pekan 8, Tugas 2 Pekan 12/13, UAS Pekan 16\) dengan bobot partisipatif/kolaboratif minimal 50% (IKU 7).
+> 🔴 **Data UPPS — belum tersedia pada repositori kurikulum.** Daftar mitra MBKM (MoU DUDI, PT mitra pertukaran, lembaga riset) disediakan oleh Bagian Kerjasama/UPPS. Format: nama mitra, jenis BKP, ruang lingkup MoU, masa berlaku, dan bukti kesepahaman.
+> Butir ini tidak dapat disusun dari dokumen `KURIKULUM2026_REVISI/` dan wajib dilengkapi oleh unit yang berwenang sebelum Buku KPT disahkan.
 
-**29.3 Alur Penyusunan RPS**
+30\. SOP Penyusunan dan Peninjauan RPS
+
+**30.1 Dasar & Tujuan**
+
+Mengacu pada Panduan KPT 2024 Bagian IX–X, Dok 007, dan Dok 032, SOP ini mengatur mekanisme penyusunan
+dan peninjauan Rencana Pembelajaran Semester (RPS) agar seluruh mata kuliah konsisten dengan CPL, CPMK,
+Sub-CPMK, skema 4 titik asesmen, serta penerapan pembelajaran berpusat pada mahasiswa
+(*Student-Centered Learning* / SCL).
+
+**30.2 Komponen Wajib RPS (Format 3 Tabel + Modalitas)**
+
+* **Tabel A — Identitas & Pemetaan Makro:** Kode MK, nama MK, bobot SKS, tipe (Teori/Praktikum), estimasi
+  jam, semester, rumpun MK, prasyarat, CPL yang dibebankan, Profil Lulusan (PL), dan PEO.
+* **Tabel B — Formulasi CPMK (ABCD & Taksonomi Bloom):** Rumusan 3–4 CPMK berformat *Audience, Behavior,
+  Condition, Degree* (level C2–C6) beserta pemetaannya ke CPL.
+* **Tabel C — Matriks Rencana Pembelajaran 16 Pekan:** Rincian Sub-CPMK per pekan, topik, metode SCL
+  (*PjBL, Case Method/PBL/CBL, Collaborative Learning, Flipped/Blended*), alokasi waktu, dan 4 titik
+  evaluasi baku (Tugas 1 Pekan 4, UTS Pekan 8, Tugas 2 Pekan 12, UAS Pekan 16) dengan bobot
+  partisipatif/kolaboratif minimal 50% (IKU 7).
+
+**30.3 Alur Penyusunan RPS**
 
 | No | Tahap | Uraian Kegiatan | Penanggung Jawab | Output |
 | :---- | :---- | :---- | :---- | :---- |
@@ -2034,35 +2519,34 @@ Mengacu pada Panduan KPT 2024 Bagian IX–X, Dok 007, dan Dok 032, SOP ini menga
 | 4 | **Pengesahan** | Verifikasi akhir dan pengesahan dokumen RPS oleh Ketua Program Studi | Kaprodi | RPS Berlaku |
 | 5 | **Sosialisasi** | Penyampaian RPS dan kontrak perkuliahan kepada mahasiswa pada pertemuan Minggu ke-1 | Dosen Pengampu | RPS Terbagi & Kontrak Kuliah |
 
-**29.4 Mekanisme Peninjauan RPS**
+**30.4 Mekanisme Peninjauan RPS**
 
-1. **Peninjauan Rutin (Setiap Awal Semester):** Evaluasi minor berdasarkan umpan balik mahasiswa dan tingkat ketercapaian CPMK semester sebelumnya.  
-2. **Peninjauan Berkala (Setiap 1–2 Tahun):** Pemutakhiran substantif referensi, studi kasus, dan teknologi mengikuti siklus evaluasi kurikulum PPEPP serta masukan industri; perubahan material (CPMK atau bobot evaluasi) ditetapkan melalui Rapat Program Studi.  
-1. 
+1. **Peninjauan Rutin (Setiap Awal Semester):** Evaluasi minor berdasarkan umpan balik mahasiswa dan
+   tingkat ketercapaian CPMK semester sebelumnya.
+2. **Peninjauan Berkala (Setiap 1–2 Tahun):** Pemutakhiran substantif referensi, studi kasus, dan
+   teknologi mengikuti siklus evaluasi kurikulum PPEPP serta masukan industri; perubahan material
+   (CPMK atau bobot evaluasi) ditetapkan melalui Rapat Program Studi.
 
-30\. SOP Evaluasi Kurikulum
+31\. SOP Evaluasi Kurikulum
 
 **Alur Prosedur SOP Evaluasi Kurikulum:**
 
 **![][image9]**
 
 1. Pengumpulan data Ketercapaian CPL/CPMK, Rekap Nilai, dan Umpan Balik Stakeholder (Survei/Tracer Study).
-
 2. Analisis Evaluasi Formatif Semesteran oleh Tim Kurikulum dan GPM/BPM.
-
 3. Pelaksanaan Rapat Tinjauan Manajemen (RTM) dan Audit Mutu Internal (AMI) Kurikulum.
-
 4. Pelaksanaan FGD Evaluasi Sumatif 4-5 Tahunan bersama Pakar, Asosiasi (APTIKOM), DUDI, dan Alumni.
-
 5. Penyusunan Rekomendasi Perbaikan & Penetapan Kurikulum Terupdate oleh Senat/Dekan.
 
-#### **LAMPIRAN 30 — SOP EVALUASI KURIKULUM**
+**31.1 Tujuan & Ruang Lingkup**
 
-**30.1 Tujuan & Ruang Lingkup**
+Mengacu pada Dok 010 (§9) dan Dok 017, SOP ini menetapkan mekanisme evaluasi kurikulum secara berkala
+berbasis siklus penjaminan mutu **PPEPP** (*Penetapan, Pelaksanaan, Evaluasi, Pengendalian, Peningkatan*),
+mencakup evaluasi ketercapaian PEO dan CPL, keselarasan *zero gap & zero redundancy*, serta umpan balik
+pemangku kepentingan.
 
-Mengacu pada Dok 010 (§9) dan Dok 017, SOP ini menetapkan mekanisme evaluasi kurikulum secara berkala berbasis siklus penjaminan mutu **PPEPP** (*Penetapan, Pelaksanaan, Evaluasi, Pengendalian, Peningkatan*), mencakup evaluasi ketercapaian PEO dan CPL, keselarasan *zero gap & zero redundancy*, serta umpan balik pemangku kepentingan.
-
-**30.2 Diagram Konsep Siklus Penjaminan Mutu PPEPP Kurikulum**
+**31.2 Diagram Konsep Siklus Penjaminan Mutu PPEPP Kurikulum**
 
 | Tahap | Kegiatan | Sumber Data / Luaran |
 | :---- | :---- | :---- |
@@ -2072,83 +2556,122 @@ Mengacu pada Dok 010 (§9) dan Dok 017, SOP ini menetapkan mekanisme evaluasi ku
 | **4\. Pengendalian (P)** | Melaksanakan *Root Cause Analysis* (RCA) atas CPL/MK di bawah target dan membahas *skills gap* industri dalam Rapat Tinjauan Manajemen (RTM) | Notulen RTM, Laporan RCA, Rencana Tindak Lanjut (RTL) |
 | **5\. Peningkatan (P)** | Melaksanakan perbaikan berkelanjutan (*Continuous Quality Improvement* / CQI) pada RPS, modul praktikum, fasilitas lab, atau pemutakhiran kurikulum 4–5 tahunan | Revisi RPS/Silabus, Dokumen Pengembangan Kurikulum |
 
-*Berikut adalah penyajian **diagram konsep (Mermaid)** beserta **peta matriks operasional** untuk **Lampiran 30 — SOP Evaluasi Kurikulum** (berbasis siklus penjaminan mutu **PPEPP** & Continuous Quality Improvement / CQI) yang selaras dengan dokumen Buku KPT SISTEKIN 2026:*
-
 ### ***1\. Diagram Konsep Siklus Evaluasi Kurikulum (PPEPP & CQI)***
 
 ### ***![][image10]***
 
-### ***2\. Matriks Konsep Operasional Lampiran 30 (SOP Evaluasi Kurikulum)***
+### ***2\. Matriks Konsep Operasional Lampiran 31 (SOP Evaluasi Kurikulum)***
 
 | *Tahap Siklus PPEPP* | *Fokus Evaluasi & Aktivitas Inti* | *Instrumen / Sumber Data* | *Penanggung Jawab* | *Output & Bukti Sahih* |
 | :---- | :---- | :---- | :---- | :---- |
-| ***1\. Penetapan (P)*** | *Menetapkan standar kurikulum OBE, target provisional PEO-1 s.d. PEO-3 (*≥ 75%*), serta ambang lulus CPL (*≥ 65,0*, target kohor* ≥ 80%*).* | *Buku KPT 2026, Dok* 004*,* 008*,* 010 | *Pimpinan PT, Dekan FSTI, Kaprodi* | *SK Penetapan Kurikulum, Dokumen Standar Mutu* |
+| ***1\. Penetapan (P)*** | *Menetapkan standar kurikulum OBE, target provisional PEO-1 s.d. PEO-3 (≥ 75%), serta ambang lulus CPL (≥ 65,0, target kohor ≥ 80%).* | *Buku KPT 2026, Dok 004, 008, 010* | *Pimpinan PT, Dekan FSTI, Kaprodi* | *SK Penetapan Kurikulum, Dokumen Standar Mutu* |
 | ***2\. Pelaksanaan (P)*** | *Menyelenggarakan perkuliahan berbasis RPS, praktikum, MBKM, serta pemutakhiran studi kasus industri.* | *SIAKAD, LMS, Jurnal Mengajar, Logbook MBKM* | *Dosen Pengampu, DPA, Pembimbing* | *Berita Acara Perkuliahan, Portofolio MK* |
-| ***3\. Evaluasi (E)*** | *Mengukur ketercapaian CPMK/CPL tiap semester (formatif), serta melaksanakan tracer study, survei DUDI, dan Audit Mutu Internal (sumatif).* | *Rekap Nilai CPMK/CPL, EDOM, Kuesioner DUDI, Audit* 017 | *Tim Kurikulum, Gugus Mutu (GPM), BPM* | *Laporan Attainment CPL, Laporan AMI, Rekap Survei* |
+| ***3\. Evaluasi (E)*** | *Mengukur ketercapaian CPMK/CPL tiap semester (formatif), serta melaksanakan tracer study, survei DUDI, dan Audit Mutu Internal (sumatif).* | *Rekap Nilai CPMK/CPL, EDOM, Kuesioner DUDI, Audit 017* | *Tim Kurikulum, Gugus Mutu (GPM), BPM* | *Laporan Attainment CPL, Laporan AMI, Rekap Survei* |
 | ***4\. Pengendalian (P)*** | *Melakukan Root Cause Analysis (RCA) atas CPL/MK di bawah target serta membahas skills gap industri dalam Rapat Tinjauan Manajemen (RTM).* | *Hasil Evaluasi Formatif & Sumatif, Laporan RCA* | *Kaprodi, GPM, Dekan FSTI* | *Notulen RTM, Rencana Tindak Lanjut (RTL)* |
 | ***5\. Peningkatan (P)*** | *Menjalankan Continuous Quality Improvement (CQI) melalui revisi RPS, modul praktikum, sarana lab, pelatihan dosen, atau pembaruan kurikulum 4–5 tahunan.* | *Dokumen RTL, Masukan FGD Pakar & APTIKOM* | *Kaprodi, Tim Kurikulum, Dosen* | *RPS Revisi, Kurikulum Terupdate* |
 
-**30.3 Instruksi Kerja Evaluasi Kurikulum**
+**31.3 Instruksi Kerja Evaluasi Kurikulum**
 
-2. **Penjadwalan Evaluasi:** Evaluasi CPL dan CPMK dilaksanakan setiap akhir semester (evaluasi formatif), sedangkan evaluasi PEO dan struktur kurikulum menyeluruh dilakukan secara berkala 3–5 tahun sekali (evaluasi sumatif).  
-3. **Pengumpulan Data:** Menghimpun rekap nilai CPMK/CPL dari SIAKAD, kuesioner evaluasi dosen oleh mahasiswa, *tracer study* alumni, survei kepuasan DUDI, serta hasil Audit Mutu Internal (AMI).  
-4. **Analisis & *Root Cause Analysis* (RCA):** Mengidentifikasi kesenjangan antara realisasi capaian dan standar mutu, kemudian membedah akar masalahnya (metode ajar, prasyarat, instrumen ujian, atau sarana laboratorium) dalam forum RTM.  
-5. **Penetapan Rencana Tindak Lanjut (RTL):** Merumuskan program perbaikan terukur pada tingkat mata kuliah, program studi, maupun fakultas/UPPS.  
-6. **Implementasi & Monitoring CQI:** Menerapkan RTL pada siklus semester berikutnya dan memantau efektivitas perbaikannya sebagai umpan balik ke tahap Penetapan.
+1. **Penjadwalan Evaluasi:** Evaluasi CPL dan CPMK dilaksanakan setiap akhir semester (evaluasi formatif),
+   sedangkan evaluasi PEO dan struktur kurikulum menyeluruh dilakukan secara berkala 3–5 tahun sekali
+   (evaluasi sumatif).
+2. **Pengumpulan Data:** Menghimpun rekap nilai CPMK/CPL dari SIAKAD, kuesioner evaluasi dosen oleh
+   mahasiswa, *tracer study* alumni, survei kepuasan DUDI, serta hasil Audit Mutu Internal (AMI).
+3. **Analisis & *Root Cause Analysis* (RCA):** Mengidentifikasi kesenjangan antara realisasi capaian dan
+   standar mutu, kemudian membedah akar masalahnya (metode ajar, prasyarat, instrumen ujian, atau sarana
+   laboratorium) dalam forum RTM.
+4. **Penetapan Rencana Tindak Lanjut (RTL):** Merumuskan program perbaikan terukur pada tingkat mata
+   kuliah, program studi, maupun fakultas/UPPS.
+5. **Implementasi & Monitoring CQI:** Menerapkan RTL pada siklus semester berikutnya dan memantau
+   efektivitas perbaikannya sebagai umpan balik ke tahap Penetapan.
 
-31\. SOP Penilaian Pembelajaran
+32\. SOP Penilaian Pembelajaran
 
 **Alur Prosedur SOP Penilaian Pembelajaran Berbasis OBE:**
 
 1. Penyusunan kisi-kisi dan instrumen asesmen diselaraskan dengan CPMK/Sub-CPMK pada RPS.
-
 2. Sosialisasi kriteria, teknik, dan rubrik penilaian kepada mahasiswa melalui Kontrak Kuliah.
-
-3. Pelaksanaan Asesmen Formatif dan Sumatif (Tugas, Praktikum, UTS, UAS, Proyek).
-
+3. Pelaksanaan Asesmen Formatif dan Sumatif (Tugas 1, UTS, Tugas 2, UAS, Proyek).
 4. Pemberian Umpan Balik (Feedback) hasil asesmen kepada mahasiswa.
-
 5. Pengolahan Nilai CPMK/CPL dan Input Nilai Akhir pada Sistem Informasi Akademik (SIAKAD).
 
-32\. SOP Tugas Akhir/Skripsi
+**32.1 Arsitektur 4 Titik Asesmen Baku (= 100%)**
+
+| Titik Asesmen | Pekan | CPMK | Ranah Bloom | Bobot (Teori) | Bobot (+P) |
+| :---- | :----: | :---- | :---- | :----: | :----: |
+| **Tugas 1** | 4 | CPMK-1 (fondasi dasar) | C2–C3 | 20% | 20% |
+| **UTS** | 8 | CPMK-2 (aplikasi kasus) | C3–C4 | 30% | 25% |
+| **Tugas 2** | 12 | CPMK-3 (desain solusi) | C4–C5 | 20% | 25% |
+| **UAS** | 16 | CPMK-4 (integrasi) | C5–C6 | 30% | 30% |
+| **Total** | | | | **100%** | **100%** |
+
+Sumber: Dok 008 (Sistem Asesmen OBE) dan Dok 018 §2. Skema ini memenuhi **IKU 7 ≥ 50%** karena Tugas 1,
+Tugas 2, dan UAS berbentuk *Case Method* / *Team-Based Project*.
+
+**32.2 Ambang Kelulusan**
+
+| Ukuran | Ambang |
+| --- | :----: |
+| Nilai akhir mata kuliah minimum | ≥ 65,0 (C) |
+| Target kohor ketercapaian CPL | ≥ 80% mahasiswa mencapai ≥ 65,0 |
+| Target provisional PEO-1 s.d. PEO-3 | ≥ 75% |
+
+33\. SOP Tugas Akhir/Skripsi
 
 **Alur Prosedur SOP Tugas Akhir/Skripsi:**
 
 **![][image11]**
 
-1. Pengajuan Topik/Opsi Tugas Akhir (Skripsi, Capstone Project, Prototype/Startup, Publikasi Ilmiah) & Verifikasi Prasyarat SKS.
-
+1. Pengajuan Topik/Opsi Tugas Akhir (Skripsi, Capstone Project, Prototype/Startup, Publikasi Ilmiah) &
+   Verifikasi Prasyarat SKS.
 2. Penetapan Dosen Pembimbing melalui Surat Keputusan (SK) Dekan.
-
-3. Penyusunan Proposal & Pelaksanaan Seminar Proposal (Pra-Skripsi FST-613).
-
+3. Penyusunan Proposal & Pelaksanaan Seminar Proposal (Pra-Skripsi `FST-613`).
 4. Pelaksanaan Penelitian/Pengembangan & Bimbingan Terstruktur (Logbook Terdaftar).
-
 5. Pelaksanaan Ujian Sidang Skripsi/Tugas Akhir & Pengesahan Revisi Laporan/Artefak.
 
-### **2\. Konsep Operasional & Matriks Prosedur (Lampiran 32\)**
+**33.1 Empat Jalur Tugas Akhir (Setara 6 SKS)**
+
+| Jalur | Uraian | Luaran Wajib |
+| :----: | --- | --- |
+| 1 | **Skripsi Riset** | Naskah skripsi + artikel ilmiah |
+| 2 | **Proyek Produk Industri** | Produk berfungsi + dokumentasi + laporan |
+| 3 | **Tech Startup / MVP** | MVP teruji + model bisnis + laporan |
+| 4 | **Publikasi Jurnal** | Artikel diterima pada jurnal terakreditasi |
+
+Sumber: Dok 009 (Pedoman Capstone Project dan Tugas Akhir Non-Skripsi).
+
+**33.2 Konsep Operasional & Matriks Prosedur**
 
 | Tahap | Aktivitas Utama | Aktor / Penanggung Jawab | Dokumen & Luaran Terukur |
 | :---- | :---- | :---- | :---- |
-| **1\. Pengajuan Topik & Verifikasi SKS** | Mahasiswa memilih 1 dari 4 jalur TA setara 6 SKS (*Skripsi Riset, Proyek Produk Industri, Tech Startup/MVP, atau Publikasi Jurnal*) dan diverifikasi kecukupan SKS-nya. | Mahasiswa, DPA, Koordinator TA / Kaprodi | Formulir Pengajuan Topik, Transkrip Sementara (≥ 120 SKS), Persetujuan Jalur TA |
+| **1\. Pengajuan Topik & Verifikasi SKS** | Mahasiswa memilih 1 dari 4 jalur TA setara 6 SKS dan diverifikasi kecukupan SKS-nya. | Mahasiswa, DPA, Koordinator TA / Kaprodi | Formulir Pengajuan Topik, Transkrip Sementara (≥ 120 SKS), Persetujuan Jalur TA |
 | **2\. Penetapan Dosen Pembimbing** | Penunjukan dosen pembimbing sesuai bidang keahlian (AI/Data, Cloud/Cyber, atau Platform/Technopreneur) dan pengesahan formal oleh pimpinan fakultas. | Kaprodi SISTEKIN, Dekan FSTI | Surat Keputusan (SK) Dekan tentang Pembimbing Tugas Akhir |
-| **3\. Proposal & Seminar Proposal** | Penyusunan rancangan riset/rekayasa dan pengujian kelayakan akademik dalam forum Seminar Proposal (FST-613 Pra-Skripsi). | Mahasiswa, Dosen Pembimbing, Tim Penguji Sempro | Naskah Proposal TA, Berita Acara Seminar Proposal, Lembar Revisi |
-| **4\. Pelaksanaan & Bimbingan Terstruktur** | Pelaksanaan riset, pengembangan perangkat lunak/sistem, atau penulisan artikel ilmiah dengan pemantauan berkala melalui logbook bimbingan. | Mahasiswa, Dosen Pembimbing, Mitra Industri *(jika Jalur 2\)* | Logbook Bimbingan Terdaftar, Repositori Kode/Prototipe, Draf Akhir |
-| **5\. Ujian Sidang & Pengesahan** | Evaluasi komprehensif hasil akhir menggunakan pembobotan OBE (Holistik 40%, Analitik 40%, Portofolio 20%), dilanjutkan perbaikan dan pengesahan akhir. | Tim Penguji Sidang, Pembimbing, Kaprodi, Dekan | Berita Acara Sidang, Lembar Pengesahan, Laporan Final, Artefak/Luaran Wajib |
+| **3\. Proposal & Seminar Proposal** | Penyusunan rancangan riset/rekayasa dan pengujian kelayakan akademik dalam forum Seminar Proposal (`FST-613` Pra-Skripsi). | Mahasiswa, Dosen Pembimbing, Tim Penguji Sempro | Naskah Proposal TA, Berita Acara Seminar Proposal, Lembar Revisi |
+| **4\. Pelaksanaan & Bimbingan Terstruktur** | Pelaksanaan riset, pengembangan perangkat lunak/sistem, atau penulisan artikel ilmiah dengan pemantauan berkala melalui logbook bimbingan. | Mahasiswa, Dosen Pembimbing, Mitra Industri *(jika Jalur 2)* | Logbook Bimbingan Terdaftar, Repositori Kode/Prototipe, Draf Akhir |
+| **5\. Ujian Sidang & Pengesahan** | Evaluasi komprehensif hasil akhir menggunakan rubrik analitik 5 komponen (Dok 009 §3), dilanjutkan perbaikan dan pengesahan akhir. | Tim Penguji Sidang, Pembimbing, Kaprodi, Dekan | Berita Acara Sidang, Lembar Pengesahan, Laporan Final, Artefak/Luaran Wajib |
 
-Jika Anda memerlukan gambar bitmap (.jpg/.png) dari diagram SOP Tugas Akhir/Skripsi ini seperti pada Lampiran 30 sebelumnya (untuk langsung disematkan ke dalam dokumen Word/Google Docs), silakan beri tahu agar saya buatkan visualnya.
+**33.3 Rubrik Asesmen Sidang Tugas Akhir (6 SKS)**
 
-**33\. Roadmap Penelitian Program Studi**
+| No | Komponen Penilaian | Bobot | CPL yang Diukur |
+|:---:|---|:---:|---|
+| 1 | Orisinalitas Gagasan & Relevansi Visi SISTEKIN | 15% | CPL-02, CPL-06 |
+| 2 | Kedalaman Metodologi & Kebenaran Analisis Teknis | 25% | CPL-05, CPL-07, CPL-08 |
+| 3 | Kualitas Produk / Luaran | 30% | CPL-09, CPL-10, CPL-11, CPL-13, CPL-14 |
+| 4 | Sistematika Penulisan & Kualitas Dokumentasi | 15% | CPL-01, CPL-03 |
+| 5 | Performa Presentasi & Kemampuan Mempertahankan | 15% | CPL-03, CPL-04 |
+| | **TOTAL** | **100%** | |
+
+**Kelulusan:** nilai akhir ≥ 65,0 (C). Sumber: Dok 009 §3.
+
+34\. Roadmap Penelitian Program Studi
 
 Peta Jalan (Roadmap) Penelitian Program Studi SISTEKIN (2026-2030):
-
-Berikut adalah penyajian konsep dan diagram alir (Mermaid) untuk **Lampiran 33\. Roadmap Penelitian Program Studi SISTEKIN (2026–2030)** yang telah diselaraskan dengan 3 Profil Lulusan utama, 3 jalur peminatan (STA, STB, STC), dan Visi Keilmuan 2045:
 
 ### **1\. Diagram Alir Peta Jalan (Roadmap) Penelitian (2026–2030)**
 
 ### **![][image12]**
 
-### **2\. Matriks Konsep Operasional Roadmap Penelitian (Lampiran 33\)**
+### **2\. Matriks Konsep Operasional Roadmap Penelitian (Lampiran 34)**
 
 | Fase & Periode | Tema Strategis Penelitian | Fokus Topik & Sub-Bidang Keilmuan | Keterkaitan Peminatan & MK Kunci | Target Luaran & Indikator |
 | :---- | :---- | :---- | :---- | :---- |
@@ -2156,17 +2679,12 @@ Berikut adalah penyajian konsep dan diagram alir (Mermaid) untuk **Lampiran 33\.
 | **Fase 2**  *(2027–2028)*  | **Smart Infrastructure, Cloud & Cyber Resilience** | • Integrasi *IoT-Edge Computing* & analitik sensor waktu nyata • Rekayasa keamanan infrastruktur komputasi awan (*Cloud/DevOps*) • Operasionalisasi model (*MLOps*) & tata kelola ketahanan siber (COBIT/ISO 27001\)  | **P2: Cloud Infra & Cybersecurity**  (STI-417, STI-418, STI-519, STI-521, STB-501..703, STA-701, STA-703)  | • Sistem infrastruktur cerdas & *pipeline* MLOps teruji mitra (TRL 6\) • Pendaftaran HKI / Hak Cipta perangkat lunak • Publikasi jurnal SINTA 1–2 / Scopus  |
 | **Fase 3**  *(2029–2030)*  | **Autonomous Digital Platform & Smart Governance Innovation** | • Rekayasa platform digital otonom terdistribusi skala besar (*Microservices* & *SaaS*) • Ekosistem *Smart City* & tata kelola pemerintahan digital (SPBE) • Hilirisasi inovasi platform *technopreneurship* & inkubasi *startup* digital  | **P3: Digital Platform Eng. & Lintas Peminatan**  (STI-625, STI-726, STI-727, STI-728, STC-501..703, FST-610)  | • Produk digital siap pakai / komersialisasi industri (TRL ≥ 7\) • Perusahaan rintisan (*tech startup*) & mitra DUDI berkelanjutan • Publikasi jurnal internasional bereputasi (Scopus/WoS)  |
 
-1. **Fase 1 (2026-2027) \- Applied AI & Intelligent System Architecture:** Fokus pada pengembangan model ML/DL terapan, algoritma NLP Bahasa Indonesia, dan arsitektur basis data/sistem cerdas enterprise.
+35\. Roadmap Pengabdian kepada Masyarakat Program Studi
 
-2. **Fase 2 (2027-2028) \- Smart Infrastructure, Cloud & Cyber Resilience:** Fokus pada integrasi IoT-Edge Computing, rekayasa keamanan komputasi awan, MLOps, dan tata kelola ketahanan siber.
+> 🔴 **Data UPPS — belum tersedia pada repositori kurikulum.** Roadmap PkM program studi (tema, mitra sasaran, target luaran, dan periode) disediakan oleh UPPS/LPPM. Roadmap PkM agar diselaraskan dengan tema AI/smart systems dan 3 peminatan.
+> Butir ini tidak dapat disusun dari dokumen `KURIKULUM2026_REVISI/` dan wajib dilengkapi oleh unit yang berwenang sebelum Buku KPT disahkan.
 
-3. **Fase 3 (2029-2030) \- Autonomous Digital Platform & Smart Governance Innovation:** Fokus pada platform digital terdistribusi skala besar, ekosistem Smart City, dan inovasi platform technopreneurship unggulan.
-
-34\. Roadmap Pengabdian kepada Masyarakat Program Studi
-
-35\. Pemetaan Dosen Berdasarkan Bidang Keahlian
-
-36\. Pemetaan Dosen Tetap Perguruan Tinggi (DTPR) FSTI
+36\. Pemetaan Dosen Berdasarkan Bidang Keahlian
 
 Tabel Pemetaan Dosen Tetap Perguruan Tinggi (DTPR) Fakultas Sains dan Teknologi Informasi:
 
@@ -2175,10 +2693,26 @@ Tabel Pemetaan Dosen Tetap Perguruan Tinggi (DTPR) Fakultas Sains dan Teknologi 
 | 1 | Ir. Fitri Marisa, S.Kom., M.Pd., Ph.D. | Dekan FSTI | System Information & Data Science |
 | 2 | Aviv Yuniar Rahman, S.T., M.T., Ph.D. | Ketua Tim Kurikulum / Kaprodi Teknik Informatika | Intelligent Systems & Software Engineering |
 | 3 | Mamba'us Sa'adah, S.ST., M.T. | Sekretaris Tim Kurikulum | Network, Cloud Computing & Cybersecurity |
-| 4 | Ahmad Fairuzabadi, S.Kom., M.Kom. | Anggota / Kaprodi SISTEKIN | IT Governance, Enterprise Architecture & ERP |
-| 5 | Syahroni Wahyu Iriananda, S.Kom., M.T. | Anggota Tim / Sekprodi Teknik Informatika | UI/UX Design & Digital Platform Engineering |
+| 4 | Ahmad Fairuzabadi, S.Kom., M.Kom. | Anggota Tim Kurikulum | IT Governance, Enterprise Architecture & ERP |
+| 5 | Syahroni Wahyu Iriananda, S.Kom., M.T. | Ketua Program Studi SISTEKIN | UI/UX Design & Digital Platform Engineering |
 
-37\. Dokumen Sistem Penjaminan Mutu Internal terkait kurikulum
+> ⚠️ **Data UPPS — wajib diverifikasi sebelum pengesahan.** Tabel di atas hanya memuat 5 dosen dan
+> berstatus data institusi. Peran struktural **telah diselaraskan dengan Lembar Pengesahan dan Kata
+> Pengantar** dokumen ini, yang keduanya menetapkan **Syahroni Wahyu Iriananda, S.Kom., M.T. sebagai
+> Ketua Program Studi Sistem dan Teknologi Informasi**. Versi tabel sebelumnya menugaskan peran
+> tersebut kepada Ahmad Fairuzabadi, S.Kom., M.Kom. dan menempatkan Syahroni Wahyu Iriananda sebagai
+> Sekprodi Teknik Informatika — kontradiksi ini telah dihapus. Kelengkapan daftar dosen, pendidikan,
+> bidang keahlian, dan homebase tetap menjadi tanggung jawab Bagian Kepegawaian/Fakultas.
+
+37\. Pemetaan Laboratorium dan Sarana Pendukung Pembelajaran
+
+> 🔴 **Data UPPS — belum tersedia pada repositori kurikulum.** Inventaris laboratorium (nama lab, kapasitas, perangkat keras/perangkat lunak, dan pemetaan MK–lab) disediakan oleh Bagian Sarana-Prasarana/UPPS.
+> Butir ini tidak dapat disusun dari dokumen `KURIKULUM2026_REVISI/` dan wajib dilengkapi oleh unit yang berwenang sebelum Buku KPT disahkan.
+
+38\. Dokumen Sistem Penjaminan Mutu Internal terkait kurikulum
+
+> 🔴 **Data UPPS — belum tersedia pada repositori kurikulum.** Dokumen SPMI UWG (manual, standar, dan prosedur yang berkaitan dengan kurikulum) disediakan oleh LPM/UPPS.
+> Butir ini tidak dapat disusun dari dokumen `KURIKULUM2026_REVISI/` dan wajib dilengkapi oleh unit yang berwenang sebelum Buku KPT disahkan.
 
 [image1]: <data:image/png;base64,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e61bDBjMeiQ+ft6AAQOokxNOOEEnvNQABWeaTOXoWwasSQUnnXQSlsWVUww++uijK664QiewMPxJV97Y9rJ+Hy7JnHBdv+N79e1652P3/+P9026+Y155pt/Tzy1w3Xml1cuNufm5N07tfdcBF117dt/7v6s0Z15/yz/HjS81ZuiYqUd06M0ctu2ZV19x733EfP+7acde1A1X6bxb71/kmC59b8fulBj3kv79Xxr79RFX9zn86r49/zJ06proKVdfe2znq4/pfO3JPfoO+XbGKdfffvBVt7W5sNfkitwtTz5/Uqeux13WdehXU465tt9ZPXGn3H9+NvK3V/Zrd82dVz34Z/jGu4XgxAe/9e4BF/Zqe/UfOt/3lwXV2csGPnx6jxvP6NypRpbgo4ls3wceXSVaHd3l6kOvuf64626ClteUlyYSMXsfSB0XLrDRGXnThIIq2meffajSdu3a4d9Qz5dffrl2M4w+3VKdTq1k3V22aNEinTkxQ+rRowchFfIyG64JfO211+CJNm3apPwbMwMHDiSJES585JFHSGWknyMW7+S9995TMrDDASrybHp5OaR19dVXw3a6IY3Avn37TpgwgSwWLlw4fPjwU0891fhnUsTkzQufffaZvtDIiCvmytI3GemGRpwYaKN///6vv/76V199xV+6g07/pQvpksPFF1+sewKbNGly3HHHkS8kfe655/LvXnvt9fXXX5OK6SPlUq34/nzM6J439Uw68dJMcnHW/O66mw/rcu0RXa4qcE2/hx5ue92TvR4dckCfv17S/+7Oj75w3FW9T+3a66YH/kC1ntnx4pXJZGE00fv+pxbHTL/Hn7r7hRcnLV29qMYcf1FfSOJv73zw9cJV7XvdWWTMWb1uOfaKa6965NUpUfO7y7uVydrXdbf9nj55ZJdrD75i4CndBhZlzajpBSd36d2+193HdOq1Jmee+ud7R3a58cirb7303r/QDJfc+uBv2w+44Pq/dOj19O8uuv2DiSVU3zld72t7xR3Hdbt1QWlNeUVVdTzx53c/PrhLn8N6PHTitXcsjSa/nbfo4A7XnN3jrnMuvipRVVMRTazKmSM6dnl/2oLTut14ZJfrej3zUhGOl7f85jHQ2vlF/l2/zQZbFAPl5Exluwqn80pG1zfffKOB/KtdX6HTLjUTDOxu3brtscce+p4bI7M2XAT1h5Jy/OWPOW0RYAat6yoReStPQ3mLKOxy7LHH6moMcQ488EBqrGnTppgDtY8Qldo7uwrn3aF1vd1CwyfMfuuH1T8Y85vOt7Trduuw75fNM2Z0SWJZzvR58tnvY7Ezrrz2u9U1j702bDVTPMfMLI8x4z3x6t4LM2ZSWerEa+/pct+QWVkzpijb6fePzMnmjrjsmhk15oeUObnXHUXGzK+MFzmmfa8+cx3z5sxFB113+77d7jzkxke+q8m9PXn2rKSZUmMOu6rv19XmN5ff1LbHQ/td88jIEnPitf0Wpsz8NBbh4bmU6MJOsMjE1ZU7Xdpvnx4PH9ztjiWyWFcZrZlTEjvyuofaXPtku673frkiff+7X88XR6oymWaKH01m+j/0BJbl8M7dpyTN5Iw5sectZd4kxrsrbgJb3fRYBOYxOC4N5YVDEXnY9qijjiLOMccco31JH6DRlSi7CqcXv/71r6lenfQQGRrQzdOKiRMn9uzZc+zYsSTcddddmUJl5bbTDTfcYFdNSXX99dcnZf/CM888M336dAKPP/54lXvw31cAAIAASURBVH/66aczP9MVPCKgoZ5HkJMNCBHxjYxQBa7P8uXLdUO2kVcF6hJcVE6DtUXWC9L26dMH3tId8NSDUs748eO50N3Y55xzjt5AJS993laH5FNPPUVIx44dE/6rfSLCWDo27SpcrCZqnGw2GYs62cWxzFm9B0yrSL87Yd4HM6rWZEzba+4uzsV27zxwRc5c9vDwuTjBGP1uvarEv8FBefWzr6qdHA4uIQvTuTNuvvez1eac+9+hB55xbZ8lxpzR554xy9LPjvx+WiL3+JjCL0pMoTFd7n+cLoezjrROf3p1z8sH7nfRgC+WZo+8rMcP1dlZaXN6n9/j+gyfs+TwHvfs0bHf3l1um4o7eHHPH6qjF99623wnNcdJ3vDMk9/HK7s+9tBvbnz8qN4PTVzsrQrWJDMfzV3R9prb23R9dr+LHxgxfc0JnXuNWVKFPjU5J5mIrYknl2Zyp/fu37bDFfS90cuqXx4/Z7F3v9S1DCRLt9oOmx+2KAbaFDAmGdhvvvnm73//+5gcTFJUVNSpU6c5c+ZE5Qiy9d3/3MLAkMZg6YqNkfUifR82458Jb06WaD788EM9Uuzss88eM2aMxtSbGVilnNyu8GxWOubm0iXJzLCx49/8dhrzxKXGDFsYx45/W2E+X7RipTHd7rtnqcle3H/A25Pnvv7N9MKcGbe0Avr549ufvvH11DXGPPHemFP63PfFKuf3Q0cgocf9j893zcnX3zqh2ixkTtrj5lIZcA+OmHLOLfd5luL6vjONGRM1B3a9jexuePzZBWkzI2HaXX7TQVcOmOKayRiLR0Z8UFBybs87l8Sylcbpf/+g5Sn34pvumFCa2adDz6mOmVBj9jrn6mK5kTV7TfUxnft8FzOTEmbfi/pMz5krn3qdMb8k5VTmslWZNH7QLY88uiBnTu1zy9dVLrPjLgMfWF6x1uIHAbXoihMeic7cXXml229+8xuqnQqkj2HZsfsZga5H6eQpK1ATnJCDanBPr7vuupEjR9I/VdrLL7+Mj6KzKF1kjssREtDDkiVLlGM+/fTThx9+WN1TGjQiz98QGcdr3333VT2Zf6AGWvFt9wVo1kZGCgXR1Vc9h+J3v/vdH//4R+NPPlR5O16UtOgY0KeRHtWhQwdYhwtmcihMBL2bSHfSGzw4Oppq6tSpZEF3OuOMM6wO+q30rC648pzjeHsxyhLxORWll9/ar7Am+uG46e/+sHJ1PHfYVY+VROMHdL1vcbVz2QNvz4iZwow5+ZIucW/PSKY47Z548RU4T1Hj0uiFLsxxW5eHnx9RnHv0zfEPDR1Oxzu7z81fLEzd+Phbi7Km9yvfjJm1stKYo/o+et5fPqh2s2NnLun9969n5cwdfx379sQ1p/fsN99k6Z/HdL1vVsr8ttP1s435LmcO6NL3y9Wpiwf+IZrNXdGr15J4FdndOeT19+YV3/jiBxMSpvdTg0dOXcg0ZFXCHN7p+tGlzndJc+MLI0cVOW3O7LzCmK8KlpR6u/ocPitz2bOv73Nop6vIiA458MVhqxyTyOZSlEN2IAj7eI2+OeL/FwPpDFGXSnQdycjI0WGgwzUjLw5YN92WCSbRe++9969+9Susz7Jly3baaaeM3Db47W9/ywXuIHGwCEceeSRzWEi6RHDyySdjU7CwdhVOdgFlMS1vfzXh3ckz8DA69Lvz7L4PvD1tKZ7H2d1vWJjI9PvT0xNXFk8pqx5RVHnPG5+cN/ARppan9/W4ZE7aLKhKHHaBt5CyKGfO6jWQuWr/h/80dUVZiUddT7306aTDz+mCkS6OOYdfdduilCnNmWkry0+/7rbH3hp1wY33MFbfnVFw5LW3d/7TPw/rcf+HBeWn9B7Qvv+Dny7Odfn9oyd27r4ompxfXX7X00O8e9eXXMEIn1jqHn5lv+dGTr6w//0Q5IXXXrso4Y4pLG1/8/0X3Pn4mTfcXWDMZwvLO/S549Px35fFM5+MHvfHQYMHPvr0lNUVJL/6oScHfznpuIu7eDcPqtfpLStXrrRGHNOpi8A4HFhqJW8ckZkzZxJITGUUeqNdhUvJbrSIbATg4tJLL8WIf/HFF9o5+clEAQay2W2//fZGOi2EcdNNN+kqHE2Dp5WRm/n8LCws1Mi7+gc3wA16PilTMXXRwIABA4YPHw4/cU2muvZFksMPP3zFihUoo1tyIvLY75dfftm5c+ecvFEpIS+UU8noiZdsZzYzZsww4u5MmDABCuzevbsRN/riiy/efffdYT6K/Pjjj0M/7733XnFxMf0NUfyr5y3hJMFSyoJaV6NHj+5zQ08yqsp4Z9R3vHUgxn3ox9+8+fVUKqjXU/8qSaa6/Om1s7vfdN1fPu71x5f6PPbs1BWlsMjxHS5ckc698ukXa6KJ2+++b1V5tDjmzl5Rff41NxdEzZldbltY5S53UjhMRVHz+bSSUy6/9pVxU+cULsBC0I3b3/qkcauyJn3XK68fc13nweNmP/Tml9T1ubf/4bah3x/Z9ekFSfPB7CXH97i930vv4bJPLk+fc32/1WnT+cZbpi1fwRzr9r/+nd7eb9A/Iaph382999nB38wueHDQK18uKTtrwP2d7nnmg+nF1z4wqCBt+j4x6MTO13z43bRJCwsfe+Hlwurkhb1uYljd+vSLF/S89ZMpi1ZnTNrNRWsqfAZyQwbaPKCdWNesdQkuKkek6CQ0Lfu7krKrNS/hlgcto974df3Dp+3uYZ3Cqx1RK6b2UXcA67TU+kBOLu0Y77E9mIORVpQzizIurLA4ZVa4ck8Vu5wzBakstvugK2+56snXRq3Ofe+YESuze17Y84WxP5TnTGHcLUiYpVmzNG3W5ExxJseQm7yqdHHOzM94EubWuEtS5pgedxRLLtNLyrELeD/qcp3R736mn/eNWrj3VXd/n/RCFrtmac4siKcLoul5ldUrXXdp0qxIZCjhiizKmAUJM70ijajinFmZyS5KZhdnDWw0uSSG8qg6O2ZWGwNpefo4XqrFCZeQyStLCjKeDtXelnFqMrApY12oO6JeAhyflvfxHH300epzpOUZNa1e4/tARqq9oKBA3/dBnWujqLNupSXlnaHan42/tTouL2+NC+wBrxm502PdCEc2Puhub9TQwFWrVumgIAR99Ig2najpbIxv/kK43lvC0UGZt99+Oy0Pw6oO2hmMP8pUOFyoEoimSipcedhWOVIXHnSRDapTvkEZdZi4KJIDezQLb1eIm4pHE+Xx1Bpp/dnV6YVlGa6jWRfHZc7yFXPxXLPmuqffWUCTpb2Gq/Bu7yeKEs6M0upljlsu7bsgmZ5Z7a0Dz45ncJWKHFOQjdMBFsS9rksf+KosviiZopU73j/km5gpTTtLk7F5xswz7oykmVxjDrys13uLK16anm7X9YmlGTOzMonY0YtWz4l7fc/rV2mD/z2/qqZEcpwbzS7FOy9P09Pml0UpHorNqEwuRr0Efd6sSpuCqizlJyGVxfBBn0WpXKkMotnVSRTjYnphsbf4lk3wHTJQiP/vwHYlUkns0OpkptQxJW6uxHVgquqsU5V1yx1vv1mpk+NT4phVMhSLsms/K+RGC5ErHFMuHy746YW4mXLXXeN6xLbakW8xKKWuKYlHsalwAzKrssnKXHIVRJXwluyxQWtyTmW2ujLjlDvpsmyuzEmXulnRwdMHrTQvb3ts1pQTIZsrybqrHRf5KE+0MifLZ43JleVyFbncmoxbkvVy54MEkntaOaa4JlGdWHsjZBOBFbY7MDeAmBzA48hpCGp8Nx2l8vLv/NAtCPKwsPfITlT2Q650vCeAKp14NJ0uzZiYyS3Leb0FEqLblEj3K6NNs2t7YElOPsblU5rj43jfrudY/3gtP+mc/IQY6KiFrreZrcxNrnZz5V638c7ygj8Ks8mFrscKXn/LOtqpiEm/IqQ0azu/o9273Kokcco9rbxZztKcszSXWZJzioyz2OT4FJjcCiEetEWfNd7HlY9ZE/OYOJOOyyNuRp5A+mn98JeDkIFC/KfIpr0tyfGMW5XORT274MZzWXlQ3HvcL+E93ul9Jz2Pwc2adNKJp9wEn4xJON4JPt4jnXkf70HCtfAeeWBunZHDDLwTTdLeUbNGH/fBOHvbUqOOiaWdeHWiyjudwXsk3puAY46IkzCphPfQKbmnvMdWxXEJfLyHP+Impx8vpnzSa49a8B6PX/u8u37kphFJypMpihyL2wdSNwn6DFbWP9euNvAYlKJ0ndP4LsVPAm5T3hOpWwxyXt9w9FAd71mfXA5PQpo1RWsmveamHd2om6uSR0lrf7wHWrPykX62tsPpwRj66KjNyetLpEilsynH228T81x9p8ZLRa9zY65b7eSqY6aiJleV9vpMfu8K5pvys0r6w0E/+q+f4zoffdCa7ud6ZymsPdjD235Aj415D7FlRaww0Nplz80OIQOF+E/hJtPeyGC0eAfZeAssOTfl5hi03kOmjIwULMIYcpJm7VmxrvdXNuUdpCIPmvPT9U49SenHW9bLZTNO2juXzztCIWOyKTftfbyf6UqTLEumaiC2VC7nOknv0Xfv5J+oSdeYTCzmOpX6kLhb5nrn01U7rvd8PFNeTL8nNpt2sknXjZPWcfmkvMdCHD5J+aSyboZP2onCakknxSftnYCTymZS3qEqbtZTWJ6xp/jolV8j64e+NcfUOrctCPvcjOO/svonQVft7J2YLQw5sblyqJNDO6ZMyjuAOB3P5pLeWrD32CiRarx+kk2ZbNLrOU6GjyPffOgAGQdKCX5o7wSNm03nvK6RiXsfmVcl5XACpHjH8+TE5GeYNLlZt8ZxakjiekcgEi2rXUg7uZFe5IVAUW7c62OO96JCO6UiuteH5OOd0ZP1TtaQT4puJj0NfRIZ1/tQllwm6b32zEnHc+lYzs14W7EzBOp8SE7l2Vyb++dmoH9jp1nOR/4fG4RNtVHkpxTY7uL1mE3GhmWa9UTYcOD6EIxskR9JsOkRgqW2CKReBzYCRlnssscn2bVIe7NKfzInR414p57omTq1P4Ks91DO2hCBp5cfZ+0EVULWnvLleg+NZzIeK3iQo7Hkk5PDKL1ieYfxGD0rxRPjHb1lsY4ma0N+DJT8RSVXzygTq+F96sJahQU20AkgGMEioIy3B1pRZ6pgzICAH7HpEeqUv1EExNctf6PYcKYblR/Q2mE2Y9vCmwp4x5FmPYfVa3SvgDKZ8MjGC5cWdOU0PE+4d/xgbWfDSL+yP7TLedfO2oNztNvJaaFrI3hulCd/bc//sS8FPkai/dij1qJ2EXPrFFD09cvlf2Tm5hXBGwneJE86p/joXrm8rusLC2BdmWsRjBBQ4ifAitJbwu76rcRG8XMzkNm02dmPtRWAb93WQX7KTUOwDfKzqYX8xP8z5GdcC0G18xP/B7Ay68wrP/YGkfKR/4cPK7ZO5MfeIDacV75oQX6kDSJdF/Ij1UJ+loL8SLVg5Vsqyvz0xbcNICjWIj/Sfwn5hV8X+bE3iNq9cX2wpjYYGOjOPyIoPxi5NtYXs05R/x6sHQvKtwhovQ7qjFCnqP8RA1mkZSvKfyLqZ2UgKqK8vDwiDzFYNNoYGtSFxj50e+j/FFbVOgODWtUZMwgbM/8PQUDSxtHEx1Ybw9YBbF8XdvCxY13Y7adgbx/7BfCbANrWhf19tKsLv10PjvRxbF04bmM4JYCTfQQDz/LRPoDz60KHAC6oC5fWhUsCuMJHlwC6+rgmgG51oWcAverCjT5uCuCWunBrXRgYwO0+7loP7vZxb124P4AHfPwhgMcD+LOPZ+vCcwE87+OFAP4awN98vBjASz4GB/CKjyEBvBrAaz6GBjDMx7vrwXs+/hXACB8jAxjl4/MAPgtgjI8vAxjr46u68G0A3wQwxcf3AUz18cN6MMOHPlGQEy7MN/ebhp+VgYx/Sm6Ag/9N5twogllsGMHZQZ3IFy2wyfP/qIVAVj9G3vTAIDZdqyDsPMjZ2BrIRgP/R9hwoQKFXgf58TYB/15yWxXrq42NRqgTdabaqIbBVHUiP4EgP5IgP5IgP5Ig6DlZ11O3fddGzIduu1BU+FgTgD5hBlYHsCoAG2FFXVgawBIfhQEsDmCBj7kBzPYxM4BpPqwhBtZSg+98TArABgbtexCWDCxVjA2wxRcBWKYJ0tKnAXzs46MAPvQRZLh3fLwdwJsB/NPHGwG87uMf68Hffei5hY64nvk9adPwMzGQ9mMu4G2qOEjd4wOwbWw7AcjnX4HtQ/MDsJ0MFNQF2zWDfdd2/eDYqA4g6iM4zJI+goPTOsJBox+0KXXCjvNgjW00gg0MKlBnpsFUFsEIG5YfRDBCoIg/wsa0VbG+2giK2nQEdPkRddZAEDZmvrgNwqq66fJ/UhZ1VlFQVJ2Z2n/zxdWC1T+I/Ei1EMh/I1kEtcrPRpCfoBbyEwg2XYEg6kweaLe6G84mD6YKSP0RwQh15pWfYP2wydeHYMewyJeyfmxUq/z8BPmRNg1MKbCcOZnm5v+3afiZGIgSOvJwg641BZeemgZg19aCq3A2MAj7b3BhKih201E7d/Cfi90w6pQfDLQLeg0DC5XBCFbVgNT/FEH5NvdArayD/MQ/EXXmZUsKbGAQ+VL+SwgqY2HXOfNj/5cQrEybVzAwP8GmIb/KBFZmsIbrDMwXt34E6yo/P0FQbJ2B+RLXj2Be+f8JbFmCyI+0abAZBYriHe5nYS1GswDsmnZwBXunAHbx8eu6sFcA+/oILmUH158P9XFYAEf4OCqA39WFE+rCiQHY9edzAwguNV/og/CYnG2Wb/E3GT8HAylDZuTZ7Dlz5uBRTg4g6MnWGTihLkz0EQys0+cNwndzvwgusNql2E8CsIHA+rwfBGCdX+vnArvmuz6f1yK4gmzXl4N+rl2hBnYJe1AAdjU8GPgXH3YBHfyxLjwcwCM+HgrgQR92sR7YJf7gKv+ddWFAADcHYG9C2DsT4AYfvQO4bmPo4ePKumDvrIDLfHQM4KIA7IgK3t0520fwPtCZPs4IIHj36CQfxwdg704dE4A1GeBwH/k3wQQH1oXgjbSgqWrjY88A9vCxawA7+7A3AvPQysd2ATT3Eby/GDTQdVpwi6CtD7KRRTCChZXZYD0M9HMiqExtBGOur+Abhq2K9YndMIKp6kRQK4tgBCsqGCGQw4+AeuNyY2V9G4I2iv85A6l/x3c6nV6zZs28efMgmODK2y8Zwdt3If4rsFOEvJ8h/utYt+J/icjXWPB1XRgXQJ0x7b/5s85a2PQBXqd8wF+kZcpbp6hgYKBYdZerzpl0UILFj2oFEIwQnLXXhs0IBFPZTIMRLIIx88LJfcqUKUVFRY6cqPRvr+P9zxlI1yLRL5vNRqPR4uJiezPmF46CgoKFCxcuWLBgYYj/HuyNOuYiOMSzZs2aOXOmvSEc4j/HLB/5905/eZjuI3jf1wauDzZmcKeAlRmQVPct5DpRZ6pgYFABsvvuu+/ylmos7ELOpkQIFqE2ggrUGR4MrBM2ZqCs65TLIrgXziIoKi+cJNrZ9OmaX64PFITeHFM2+uUjeBszxH8L9sEXfZJAYbd1hPjPsdG9apsj9AB7hd0ZZDfdxeSllIo6A4MI1pWVaSstiGDMIIiPcBQIbvazWv0kVPqwewXBhgOD4eUBVPkIamW3U9UZGAwPBlpRQQQjaJwaef+v2vbkJjzlWSd+VgYKESJEiBAhLEIGChEiRIgQ9YOQgUKECBEiRP0gZKAQIUKECFE/CBkoRIgQIULUD0IGChEiRIgQ9YOQgUKECBEiRP0gZKAQIUKECFE/CBkoRIgQIULUD0IGChEiRIgQ9YOQgUKECBEiRP0gZKAQIUKECFE/CBkoRIgQIULUD0IGClH/yHud8AZeG+zKq5GDIbVfRRyMUzu+hR7Trhf5/wWQp4lNtQGs76XFtTXPE1U7lU1SO/KGkZeXI6/3NoHi5HwEo4UI8TMjZKAQvwgo6wQNooYEotSBDRjQDfxloTlms9n8PzaGDQuvTSQKa/SDyXNCLXmBFq683j4/dINYX72p/Nq51A4JEeJnQ8hAIeofeRY5zybWaSLrDPw38G/I+TeSKOCSOrnBrEfmBuqhzvhBbCBCznenfiq3hQjxX0fIQCHqH8o6sVhsyZIlixcvXrVqVWVlJT+tGU2lUiUlJYsFq1evTiQS2FCiLV26tLy8PCiKwIKCgqKiIuJzzfcG3p2FEH1lWf4fAhW1ZF0UFxenNvg6SNQuLCzMS4WeZWVlRoy+vtUY4URT/dPpNN/ovHz58jxpGploixYtWrBggcYH69MZ6EvD6mSvmpoaSkQdklFVVZV9vViIEPWFkIFC1D8ymUzDhg2ff/55jHI2m916660/+eQTDLcR01lRUYG53GabbSKRyNChQ2EgdSZmzpw5a9Ys2IjkMJYR49ukSZPjjz9+ypQpWPxmzZqRZMSIEfBQnfN9/v3oo4+mTZtmhI2QQ3YQDN+9e/eeMWPGsmXLiLPzzju//PLL2O6nn376yy+/jEajdUpTXHbZZdOnT7/gggvIfccdd0TIqFGjnnjiCVQyvhvUtm3b7bbbjrKMGTNGueTggw+mXJQIHaqrq41PJOR+5plnahH0Z6NGjT7++GOIcJ1cRf/zzjsPOegJC+ZpCPc0bdr0s88+o3Rz585Fztdff01B1ueThQjx8yBkoBC/CGCvse/M7rGJb7/9Ng4BFtkEVoowmi1atHjjjTdWrlypPhOBMBYugppRfbE6Bvqoo44aN24cNveBBx5A7J///GcciEBWawFJNG/e/MADD8SgqzR1iYz/0nt8Bb6hNGT+7W9/Q5933nlnxYoVRihzHVkBoDCadOrUafvtt4dKld4w93AGZIPR5yeZNmjQ4O9///u3336rIccccwwuDlkoIaG8kSKDV155BYeJcK0KSkTpVE8L6kT/QlvoqraH9OKLL+6www7Dhw9fs2YNhX3vvffIjqxzP3GDQ4gQ/12EDBTiFwG1tpdeeumECRNwX2Agu0akTgkGnQivv/46hlgtLA4KZtSSgXUaDjnkkNGjR5Oqe/fuuFZDhgxZuHBh7RUn/JKtttoKEnr11VfVoCt54FThdeFUaRLi4H7BQHPmzOFfJae8Na4gMOskv+iii3CAUAZuQENEIdauK7Zr1w4GGjx48OzZs8kambAm3hIspREoIP4KdHLaaadBG3hFSQGSTzzxxPwsBXfccceee+6JthBb7dW8sWPHogwFeeqpp3Dj1BXLrWfPXogQPxtCBgpR/8DCzps3DxO522677bHHHhjo8ePHY6/VSuZkuxqOCBHwgWw4thuiyrsrg2VXMgMtW7aEfqZPn64cRipMM0yANCwv/lP79u2Jduihh+Ik1fYGlAzIFyZ47bXXapv1DQAfCE2aNm0Kb+X9BRu1adMGmTg30K1ywBlnnEFMGIifqu2xxx6LC9W3b99Ro0ahGKWGFPUvqAgnSbXlmuLw/eGHHy5ZsgTGpQ4/+OADve1kmZILXDr0obywFJIpsjJuQLUQIX5uhAwU4hcBdWWefvppTDNWEos8depUnarDNNAG1hPzCgNVVVWp8cUKL126NE/Odtttt//++//xj3/kAjk9evTQZS5stzXZfB9xxBGzZs1asWIFcfCu8BvWrFmTJ+p/wUC6VAjFQgMw0Lhx44ys/lHegoICHKa4gEAcuGbNmiHniy++IMIPP/yAqttuuy3fu+yyC7RK5WjREHjCCSdQFn6SI+yCd4W2yqlaCvIlBBfq17/+dYsWLRCCVwdjOf5zQiFC1AtCBgpR/8BQzp8/H8ox4iJgH/fee+/Ro0cz8dcIGNmILCL985//1E0H8BA2Fx8oz4Bio9u2bTt58uTVq1dH5NbRxx9/XFJSkpMVJxX42Wefff/998uWLUMIhn7HHXd84IEHvvnmGzXoFv8LBqJ0EOfdd9+N2Jdffnns2LFKvcOGDZs2bRoMoS4RfMkFTAOPvv/++8TRLX/q233yySe4OMghmtIV/ERtrFq1ilI3btyYOJSxtLRUSZfk995779y5c6EcEpILcQYNGjRjxgzdfBHUMESInxMhA4WofzBDxya+9dZbyi4YUCw+tttO4Y2sU7Vu3Zrw2bNn8/PUU0/FAcJxwQQ7AiNMht0/+OCDsewY6H79+iEK/wBXQzeYYaAx5chR5wNC0vU9eAsO0IUpzZHvhECZ791338XE4z+5G4PeQLr88stJ2KpVq5kzZ6piOQECqwX827Fjx08//RR9YAUKBSmSMCgKwiBa165dIVSKg2RqCedpxIgRXLvCLpDQ66+/PmXKFCJQFvXqdt555yuuuIJUyqmo/eSTT0Zk/xu0RFquIWa78SFEiPpCyEAhfhFQy1hcXIxrwmzdej+KoHMwb948TDCWXalCDbGRmT4hWPOFCxcyuzdCbHzjXS0VpAXEKRLo/mYIAFbgG9tNnDyHAAmaFpm632yjQEM0Qf8SwaxZs3Tzno2gGwqM7FkgUyRPnDgRtWvvr9MlO3RWORRk+vTp0AZ1RSBJqgRwMBH0CSp4COEovGDBAqU09Z+oVQRC2PhJuuVBXTr+tRUYIsTPj5CBQtQ/MJ3YRCwjFnnx4sVYT6y2PsiJoYQt+Jc4OAo4RthizC5OTGFhIZFJgs3FwuLBYIX5yTcSuMBSkwQhpEKabncmFRyGNcfykiO2G+HELCgoQAjR+CZTvgnBoGPH+YnhRg19JnTDQKVJkyYZ2SlOvkvlYdKlUhBAvoXyvGqRPH+qtFcoj6ZSZNgoKIoI6K9MhjLKQLAIqfhJqZGv1Ai06oiAZI1MvkTmAiFE5l8ygm4heDiJSsAV060N+e0RIsTPhZCBQtQ/9PaG7tRq2LBhgwYNGjVqpBeE6E/didC4cWMNB1tttVUTwdZbb6236HX3AdctW7ZsKOAnEfTWCEKaN2+uuVgghHAi6G0bzc5mTXyNhhDENmvWTMVuAJoQlRDbokUL3VgR8csVkVtTEVmg0+zImpjEt8W30NyJwL/2r4isCiJEC6UgbevWrSOip0bmW6tI9xByvf3225Nk1113VQnE/+yzz3RxMkSI+kLIQCHqH3YtSG+WhPh5YAJrmCFC1AtCBgpR/8jVehYnxM8AvbWmVBQiRL0gZKAQ9Q/oR29I6K62ED8PQu4JUe8IGSjERqCbku3OsZUrVy5btkxdFmf9Z7rokTZ6YEF1dTUSjDxDqvuDCcnJs/25wOt5NHJVVZXxJ+aEVAj0qBu+M5kMouw5CHqwdCwWCz7Xoo/O1KkAP+3+Y823rKxM45Dc7nbTuyMawSbUnWlG+HLVqlVGNrNpuD1NbunSpY4cGoQ0Iuu+OD13Rw+01r/0bFPkkDZIA7oZXevW/lVQUGBkoRJVdS+fapVXENWNvDRCaWmp1rAr5yloGfVYoOCmO2pVq06zVpn6VCxJtA75V8+pQ2dqRltQTxvSkxesAuRFEq0QvVZpmjxEiNoIGSjERmAPC1A7Yg83wx7V3kBsoX9hoewjKfYbC+UK1Bpi+6A3AjGa+nCPmk6+dbPWkiVL0IF81d6pHGB/KmmpEA1BTp0KKLUUFxerDjl5JYQRQ2ykRPylCYkfl7MYVBkjlMZfyhwwED+VgJFvGUhzt5xkhE5QTJkD6HGratOVG4zUlfKcco+RsqAS3xqiahjRAVghShsKrlWIkofqb0QrrSitJUVwZzkCLfFoiK1YJVSlW0XOp0+tB90RbqTIXKBAkGwQqHu+bc2ECJGHkIFCbBz9+vXbbrvtdt99dyOGbNSoUSeeeKIeU5YfNQC1a1tvvbUeT6CBO++88w477MDPv//97xpy6qmnNmvWrFWrVocddpgRa7vNNttw8dxzzxHYoUOHk08+mSRfffUVVDRhwgQjp4Vuu+220MlZZ51lxNLdeOONKPPII480btxYjbVZjwKjR49u0aLFjjvuOGDAAA1BAchPI1A6TY7Mp59+eqeddvrggw/UuOuWMyOUfMMNN/DdsGHDO++8U4XofP/JJ59s0qQJzAG1DBo0qFGjRoS/9dZb5IUy22+//QknnEBeffr0wXxH5HwdUk2aNMmRc+oaNGhAcjXiOJpKqG+++eY111zDBUJOOeUULqiW8ePHX3nllRSWtkATmiMnB+WVCWis5s2bU2NGOGP69OnUME7YfffdR9Xtu+++ixcvRji1ioYjRowwsh2RJBTWiBMJ/9HoRo6E2HXXXRGoM4+jjz4abbXajbDvoYce2rp16yOOOML4/iK6UYrLL79czxky/twlRIjaCBkoxEaA6ZwzZw70gJFiUoyhx6CMHDlSV6WsucdiqgEKYvLkyRdccAFxMHZYSewstg+LjB3EjKqFvfrqqzHZutCnU/4DDjiAb6bP2M2LLrqIayw1tGTn5nq2ps0dGujfv7+Rmfhdd91lAsuDqgAXWEmYxoh7Ac0QjnC1zi1btjTyFgboQVMpoASKXFRUZIRg4E5U1b8IJ4tXXnkFIerPGfFgVqxYgcnOyPobwj/99FPYC+J54oknjNQklcC/UXktAmkx+j/mJ2RJcuN7kB07djRS2LvvvtsIl5x00klG3B3Y94orroARycL4/hkX0JKRY4dIpaygns38+fPJnW/Y9/DDD9ea173putynVarhfKscmA/Wb9OmDdHef//9efPmkZxifvPNN9QVTYaGtDuzASjq1VdflUJ4ByOhni7KGb8sIULUiZCBQmwE2JEpU6ZgyAYOHKjn4sBAn3/+ORbthRdewHJBFWrEgw+X6PoSPkTv3r1Jqw+7GH+9C+OLQceS9u3b91e/+hX/Xnrppca/o0D8rLwHgSTnnXceth75iLLC8xgIg4g04mBS4QCln6ACWHx9ooiy4ILgBsEKescCIoTbcvL2B3wamwVYtGiROj2OnAGKztjlnKwNEtkI6WJtcb+CDKTFpE4GDx6ck70VZI37SPj555+vWukSXJ0MRKA12XvuuSffaEXRmsnb9pJyKra6nkEGMpI7eVHejNx5atu2LY2lZezVq5fGUQrZMAPpNIJG0aU82BofC+eMwuI46rxh1qxZaGVX7ahS/CQ9dgEih/+MVJq2juMfxxciRG2EDBRiI8Ciff/99wl5vQ3GGpuFERw+fDgeCdd9+vQhArZs5syZQR9IrQ+WS80fxgvbp7YVk4T9KigoIE5xcTHmDGOKBOw7f40bNy4pb2PD9uk7gXCJoDrj85OpxUAoRkzk69OXRryNPAWgKJIot3333XdorstlRFD6bCxQ+Qq1s9hrzLoy6GWXXQa1YOuRNmTIEJiM8EGDBuUxEJogU1e01DuBgcgOSjjuuOO0FNj3OhkISjNS59DqJ598kpOj5PAgqUBUxdDbyEEG0j0R6MPMQAkYd0fZpUzO+0EOmmyiD/TVV1+NGjVKc6EmH3300SOPPFLjAIpJBWpd8W95efktt9xy0EEHpWRTBs4QPHf22WdTZGYYKENv0bYIEaI2QgYKsRFgtbHFGTnrDIuDDcJs6T0GzNBDDz20atUqzOs999xjxCTZFTBM59FHH33ttdcauZ2gxo5raMzeQFKm0ZvhygTMsjVtUVERIbqGlgc9aEDpBOPbv39/3Q7w1ltvkYvOzfWu+FlnnYWPggXUJETDg9FNBPABmZ566qlcEKjnKViSI84PP/yANJ2/IwF73bVrVyPmXuNgzdVJIjmOAqYZP4D60Q0Czz//vDp8xl8Kgz90kU0tMhZf73gpMSOW8kIzaIXyUE5KTshWCST5xz/+gfCEnG1KyFVXXYXCUIXdYgBTBu/MnXLKKRDzu+++a3yPEK8O2jvmmGOUMiE2BBrhTrKD/HQOoQ2hmDBhwt133004RTj22GPV+Zs0aZIyvaqHc2z8QmlaqhHJELbuSwwRYn0IGSjExvH+++9jH3VPFMSAcWGuXSlHLPft2xeDiCX99ttvmfVjyIwYXFe2GuMYYbUxqTgNl1xyiRGziLGGG/S1Bbfddtuf//xnHAts2f7770/MCy+8UDPFmGKv9d67BcaatJhprCdWVe+96wqeK9hvv/24ZpLerl07FMCTQAHCiX/66afjzHXo0EGJYZ999sE+Tpw4kVIQwpwdf46QMWPGvPTSS+Q+d+5cOMaIbUUURaOwcIxa1Q8//JB/dav0+PHjn3vuOSM3meAV41t8YqLwSSedZH+qi2OkdLCX7puwq5cRf28C+uBGqJ7t27c3/iIbBVejT3N07NgROsHvUT+JwIsvvtiyo/H3dCj56WbCKVOmEELNaARYGb7X4pA10oxQLznq21qR0Llz54S804/6mTFjBpWAQGqVulIhUDj6I+SQQw5ROer0cDF06FAjbGR5NESIPIQMFGIj6N69OzNfrBX2C9Zhxg1P2FUaDCXOgd4qHzdunGUgTJJOtOEYAocNG8Y1rINhwhXA7YBdMFVYOgwitKGnWR911FEq9r333mvYsKGedaYhFmorsdTdunUzsnsNR2fIkCFt2rQ56KCDyAIb+vHHH/MzK3slmKGjIYShyTGvWGHokFLoBrYlS5ZQQL17YYROXn31VRwONCQj/kI3TP9uu+0Gf6DV7Nmz8e10k7p+4xO88MILjz/+OLpRWHgFMlbXBBYZMWIEf0F46isYoR891W2PPfZQxkIZ+Gw7AeFaD5h+Kvyjjz4aPHgw4cocUKDSDOQREeiugRNOOEE3OGgWisWLFysDpWU7uManVikL+TItiMibZCmmnlkHT0P5cNVyecEd0YijR9g99dRTRu5g4Wmdf/75Kn/PPfckod7lGjRokEag5plMKLHlZL970DMLESKI/OEdIkQesGtJ/+FHXS/Spaq4PHei83c7kQ+uwhn/BTwaPynvk0aaTtiVnzDTJIzJawWMLGdlBETDuNe+iR2XJy7hDAxcjbyJQNe+dKKtMo3/hI2qrR6MEbWJjy3WNSX9FxdKU8X9R4hMYCsduau5d+S+ek7upiDHei26Msm/OEMZf/cXSWICvS4tLTVCRYSQNSG4So7/hlP91oS6cujIi7qNqERGNfLiH/uzsLCQCFr5aQEspRGozOATQmr9iUAWKj8r+ztWrFhBRrauVD1tFPJKyoNEKpDsqGpX3FkVaERhcqGw2qAm8KQRjaKl1nxVgt6F0gghQuQhZKAQIUKECFE/CBkoRIgQIULUD0IGChEiRIgQ9YOQgUKECBEiRP0gZKAQIUKECFE/CBkoRIgQIULUD0IGChEiRIgQ9YOQgUKECBEiRP0gZKAQIUKECFE/CBkoRIgQIULUD0IGChEiRIgQ9YOQgUKECBEiRP0gZKAQIUKECFE/CBkoRIgQIULUD0IGChEiRIgQ9YOQgUKECBEiRP0gZKAQIUKECFE/CBkoRIgQIULUD0IGChEiRIgQ9YOQgUKECBEiRP0gZKAQIUKECFE/CBkoRIgQIULUD0IGChEiRIgQ9YOQgUKECBEiRP0gZKAQIUKECFE/CBkoRIgQIULUDzZ7BiorK9OLTCaTTqcdx6moqOAnFzU1Nblcbp3YxriumxeyUSAqFoshX38mEgm9SCaTehGPx1etWkXumjUXGq7Qn0jQn5oKmWhSXV0djJkHK4fIZBGNRlWIVUChAquqqqw+Gwb52mpBID9LSkrWjbJeaPzKykqu16xZYwKVYIG2eSEbBUKKi4s3JSGaE5ka0OZYuXKlkYoqLS1NpVJUUTAylaZJKgX/RtNvALbay8vLlyxZQm1oa2r1UlHaxOhgm15TEaIV+O9BC44EskMUVVG7k68PRCbh8uXLudC6otqNaJUV5CcQ2CG2AWgX0p6p/Rb1EI5MR5AXfxOhVUfj8q2DC4H6U681L0a6KslPaoNv/tr0aqlfaLek99KyVNT6WmFLxWbPQHQ+E7Cq+nN9PR6DNWjQoBYtWuT/sTEsXbpUL9SoMTAYYNrRdTBz3aVLl6+++ipobhSMHP6le40bN+6EE04wvjQVVduCK9TQkFBHNR1Ux5j2UU1rseOOO5IL1jAYuD4ENUS4KsCohkR/jPTvghqePn36T61hmu/AAw/MD60LVMtLL73UrVs3/Ump7QAORrOAHoYOHbrTTjv1798//7//GFrtxre59EBVQ5tMDSXmPsiL1r7suuuuNvAngR6OwNdff11/0nx5M546sWDBAqLROihJnRi/40GcdrBQkzvssEMw1YQJEzp27LiJzM2I0BqA5LQe6LGE/CcmVbs0RabTqsLBytRcyIKqXr16tQYefvjhixYtIvLmwkDoOWfOnPbt2/Ntp7n/f7DZMxCjnRHCKGKAYREmT55spFG3F9Q2TERu2bJlXuCGwUDSeVzTpk2XLVtmRD49hhCVT9aMEMQuXry4NvlpnLiAODqorAFa3/ikXCpq9uzZDCdm2Vw3btxYJ5tqRBQ/yQdirE6cOBE52AuEjB49OhKJwBmE19a8NlasWEFCdOvXr99hhx1GyMiRI/MjGfNTaxjN99hjD4x1/h+1EPSB7Py3QYMGRlo2WJlK0hSKGuN7UyrnJyHoAxnfMu61117qTxhR9eyzz1430X/TB9JrOmTedKROqDneZpttqC4lSCqcQH5Sjc8995xGy6slfl522WXBkPWBmNQ/fNaqVSsjI4Ka+eGHH7RNN8WLqhOO+JEffvihNrGln913351ZhbXXWgM60CijFnZTiLneYd217bbbDhLl+j/pG5sjNnsGCmKrrbZi+mN/Ymc/+ugj4w9aa6GaNGlifFdARyM9mCGEqdLmZ/DovC/PKNO5582bp92dwUAc28uRs88++8ATOoat4+LIAhoXaQFZo8yf/vQn7D6DkxFLzKAm/JvzlxE0ZNiwYdg4XeXDx6KbJmThhZgk5NqybJBurZIMfpWp4YidMmUKBUGaxrn99ttRhizUHkFFNrLaFJWWN6O8//77mWzan2oatIZRI6+GKakm5y+ysBZTA7WqaTsj82id8Gry4OwbhaMCDbQOH0LUmGocDSEjSwM0mcbU+jSihrVlZEeja45I1txtTKrdrueo2uqAUqXUmIboBEWTN2/eXC9IojxtAqZQNdfFOiYr1K3Wucax0VSancWrVspzXGT9ZSgtIPWm9p2/cHFSsphjZI6iyVGDmLoq2LZt2xtuuMFIezVr1izoT5AdYlUHJNi+VJuB8uZMmjtjh/Bddtnlb3/7G6KsdxKMmQcUJiOrg53PWR/dFv/rr78ePnw48YmjgThnjO5gZFfWtCls69atjTSW1nbOd8Lsindc1sz5N+WvK6CDLZSOX+tREW47IRf0Oh0gqgb/Wha01a6lICZxbC8NLjAgR1sz2L2ZPduFFuP3VUqHtnkVbtbVanPHFstA9KoDDzyQiRKd7De/+Q1NzrWuXeAbVVRUwBbPP/88DVlcXHzyySfPmDHjrLPOouH33HNPOjHWoV27dnT9oPxtt90WaYyEvn378pMkDDyszCWXXMLQZV5GjyHf3/72t4QTjUGu1qRFixYzZ84kL7X1xOGCb1yQ0047jbQ777wz0b755hs4ZuHChRgy7dBqETDoDz/8sOqAELz1iy++mL8uuugiQvBFdNULv2rrrbd+/PHHCwoK5s6dy1iCbJB5xBFHWJNqGUh/6iISyjDkSEupr7vuuu7du1966aU4fPfeey9C9t57bzfAtYogA1Enjz32mK3hnDigwRqmSmmaIUOGFBUVjRs3jpHGrPapp54aOHCg9RKUgSg1tgZRd999N41ixLRde+2106ZNY5KInuPHj6ewV155JbWkCckOVbm48MIL+evJJ58kCQVUeuBfqkIrUxfNfvWrX1HzmIbddtuNAt55552dO3cmIapqzVM0arhhw4Yq4fjjj6cIVA7X3333HZpTvZi//fbbD32QjzRrK7Vi1Tpgia644or58+djl7VdqJYFCxbwFx2S5BAG8Z955hlC/vWvf1FG6v/NN9+kjeDUL7/88swzz9SmwbGg1fCGL7/8crLjLxRW6qJvqB+D5sREea0Wqgv5OKPo5soigVYF5aqR+6NIoDj0WHWvwSmnnEJ2Or+h0YlM5Zx77rm0GnpSOSj23nvv6azuvPPOQw4lysqdHpWgrICGGkINqOWleyMNldCT2qaf/OMf/8BDopj0AbiBFlRjzSDS4cBPnf24wkBc0IuU/tXEN2rUiJHLeKdB6aV8K51oRyItdQ5bMJZpdPozRXjxxRepRrqBastf5EUBdTAa6S1kjZ44hUybevfuPXjwYGpJZaLzt99+O3ToUBKedNJJlOLRRx8lIypBaZ4QmoD42lsQjgSql5/IJARPjvg9evQw4sXSMYyYIwpFvoWFhXTUP/zhDxkB5WUgoBtxyM4ObV0+CU4rN2tssQwETjzxRG14WpG2Z6yqpaaj0Lp0cfV41NMfOXIk0bigN9O5GV2jRo069dRT7SRL5TCqic/EUIeHkXFLLqT69a9//c477zA+6Y4MKnqkdlwGAJ1Gl++QoOPHcgDS3nrrLVTimg6Nkgz1uPhkxp8KIYrkaLXXXntpKoCtZyTQC5GgSx9cW/nYaL6ffvppQhy5daSOnWUgla9GVuMY6dbHHHMMRGsCGuqI1Qm7hphaPhDmz9awDsVgDZMQDckR+aeffjp1i2VET4YrJYK9jG84iEl2ahNRg79wAY1MYDEizz77LEUYNGgQHGnXIUnC4EQ42VEQcmTkU+E5AfGVqzCp06dPN1KZRCM+8wNslt6KVy7hAkOmLU7upFWj9sknn2AgsJi///3viUBV6ORXq50LpRwjUw29UNAKurSi7ULfwCRlxMPQ6qWkFJwegkE30twwBJHJRSPgWBtpJgjbriqvWLHi7bffdsXT2mGHHXSmbMTkMaGhi8LBmPJbbrlF44h/5U0gSE71fvzxx9QSFajMfeihh6KhughkrQSglcb19ddfT3ZGRg2aM5shod7ygTXp+VAsZSQj1FBzaaROSHvUUUfpIi08pCWl6rD1+++/P9xAqTU+fY+eTLhOFHQ4oIC2iGUgtJ06dSqqwt98U1EkJGu+mbUgipkNEtT/1vK+//77tAjkZ8T62zLyPXbsWCpZOwn9StWgflyZJmpyRrQyEyEMQJREGrTBT/Sn7Dpq7GjSkUISVKU2yMLITd+OHTs+8cQTmjsann/++XjASCAhzara0mOxHtAbTckAUT5+7bXXaAv6LSF2aEfETGX9XRibO7ZYBqKlabwbb7xRV4F0FYKOwmCg6xx00EGvvvpqSlbJiIAp0Z5npAPRG6Jys5c5bJ58DFZM9sUxlhiZn376qYYjit6JV4QtdmTljTjKK2om6C5koSGMf4ymDnuUJP6xxx6rhm/ixIkogxelsypCxowZgzQ1hWryKIX2dRTW+SwKZ2QjDcNPR4U6SeTIrI3cqwQm4AOpDSWEGtP5fqdOnfDJVCx/kSoui28MJyVCHY2KIAPxL2Rva5hC5dWwkfGvfMBoxI4wWdZwLPLtt99ufAZCGS6wccjhLyw+gccddxwhVCyGFYEvv/yyziIViFVjTYnQmQbKCRPb8tIoRgpF6XTcwj3EodQxf6GP+ozJ4hvEowlVHyOcxPfBBx+s61r4lDTZ7373O8tAmoteYKS0XEZ6IPPrjMxVtV0wlPQoQigdHSAhd7PIOituRFr2UtITNLk2n1KayqfekIPlotGZjxspu1YXLUVCDK4RttYiwNnMJ2pkZZW8lKWoBFoH/54428htISgkLVvIjL9AjUyVALp27WpkxYxSE83eq9NbfW3atIHwavytaEj+7LPPtLfQUtp8iGLa8cUXX1CH8AqFatu2rfEXLeOynY8WScgNXeZzOhzsDEMZiOE2adIkJmHG3wCJC6ttp0sXsAVxKCljQRWAjPl52GGHMeSpZzs50N5CZCTAK/gc9Cs74SOmdcgoHeqhj1qGE044gQbSfq4KKKnojM3I/EM5TKuRCwqODrrCQQ0zo4WSST5v3jwdfVQvhGqkB37//ffqsRmpPbq95gKDoo8d2vQ60qpimu9mjS2Bgeg9ahwxQJMnT9aGoUcyzIyMXtqM7kvXoVG1f9Ap99tvP2yckR5JRwwykK7m01cwNNrnNCMGAMNVZdInGISMSZ3RG1kloFvDLroWgUB1fUjO7NWRGZbOzfkX86emk3ByJK2RMaPK29HCTybgOsiNz0DQGF2fIqiVRBPioycDiSmz9mDdwnThhRdWya3yyy+/PCUgIXN5aiAtO9e//PJLxhsRSEUpdBxqPfCTXk6JULVKtjnoOjtC+O7fv/8hhxxi/NsMFMTWsBFDFqxhFCMXnUp36dLFSPExSdSVLiloobTsDFcdnJQuLXsIjZhjLRd47rnnrrrqqpwsfxnxD+y6CjrDQLr2oiFGDDfKo57OIvl53333ubKwRsEpGllEZB2GXMjUkQ39FEGnnOrGodWCBQswKLoTBP2NWA3+1cm7RkYyVobG4idChgwZ4soCprYL1pmZgRGSiIi7Rl6kRZrWvJFST5s2DYOOvTbSOavkjgJcQj1Tq0jgJ+6ytgX9XN1ryo40GAJDZsSTQDGkuYHN9wrU1iRMd7SnEUHNutbbAw88oB3SyCIkcnQIqL+Vk9tsuukGb0Z7uArhGi7Ra3oOxl0pX50tkpMLJSVTfBcqwfZzqIskBKKwDgeaRgkGMM8jkEzpUboN0o5W43dXarigoMCIO26EYHRaiQXXjqfRUECXyKj2fv36ae9S6FgmF7ycqEDniyhMKxCOBNgOaXjhOZnB1MhtOb0A++67r5EOCSfFBTSxfdSBylHLQIiqqkvWqg/Ci4qK0IHZVVJuAe61114qk/5gpIA6BHRThjV6mzu2BAbShhkwYAAdneakQzDJYijqDAWMGjUKDrjkkkuMWDqG2YEHHoifQav37NmTLkX8u+66CysDwfAvHW727Nlc0JuZyKsNwiQxdHWA6a1gRuDJJ5+svDJnzhxGkY4oejC9nyFE/4a07r77bubRb7/9Ntf89eCDDxpZ+sAWYy71dgsGHeNy88030/+IzKwnJ8trxMR0vvTSS3vssQeEivUka0YXOT788MPkiI9Pj6QgKM833RTJVALlff755x955BG8QOZZah8ReMstt1AEYpIWG6eboCggqnbv3v2II44wQrTohi2gyFQIw2b33XfXOalWKVNUsiBfXYExcsvU1vAZZ5yRV8MMSC6oPeqHi8GDBzO02rdvf9FFFymz0oL6l1Y1xpShbs060qg3LaBaECKMGDFCjSYJ0ZCW6tChA5WJ8nyjvA5swgnRNS68SdqFylSXAoURWFhYSBWRBTKpVaTR+gjEspOjmku8tHvuuQcOuPXWW7ngr2HDhulyGbDrsVpFmCf+om7pdRqO5dV2QSviww18E4cuoV137733NlKHWQEKUzPYF5qjuYB/e/XqRUdS/kYrJKAk9YNPRnnpLTCT7sg4++yzqVW6EA0Na1KlwVvc2DhqICkrovxEBw1XC4uqGvLMM88gHwohR531o492S41PXnfeeScqnXnmmUYoh2gIgS8vuOACRNH6VJdGpmnwRejelOu6667jX8pIqanqFrJKpoOOmPC3Dgd6kaZlYFJvDFtrcJV+aC91NRAOZfbp04dpFqVj+KCbhqPeNddcQ6aUgv6gt+4ol+bFNX2A2ovIGqz2Pa5RhrFGjvRb5nDUP9Hwh1Q9qgj+oFcTAVF4dXRsdZRnzpwJYTAi6DlMHI0YDRqakYK2tAU1oxMLxFJdpIVmxo8fT2ERpayvWvFvp06dcCIfeughMr366qvt0KZZaRcdGlsAtgQG0rmSrlroXFJnXkZmOnHZFaPdS8FwUuNlZOTo6oReG38FOervufo/9s483qtp//8HlZLSgJAMSTK71xBfcV0XRShDUpQh85B5SK7hXq45UREqhZIhIWODKcoUIs0aNUpzZ/581u9536+7193OoVvI6fR7v/74PPZn7TXv93q/3u+1115LyCTr6DI2340iXpJ89BBs9Mbkwb7yIw4UKFtGQz3eFa8IusWgVQ5YvthB6ZBie0cVG8jdfHNBgll5uog5C6p/nq0JlvUnDRKjySjLtZdVillgXx0ts3dXwYw4KkZl9O4ndgsRCm1OSVWKg5b4jLrYw5ofSPdwsP4EebZKKloGeQZlThIZ+xTBhb5cCeb2xc7v169fsM6RMkqnXW4LpfJ/utYu2KNRfaIjq85UhuGnj4OeKbTVWek46k9dKLKemkqPvZq11y0hIWnF1K/C+cUKzpqmVosKbTWj5q/kSirJCvPGVIcYM67OClax2NvcoskUOmPGDCWB1ZbY6j79pZ6ieSFjC7GInFZhKloPKM/WVavfgtVHfs+QIUOW2esfNUq+ddbW8qmgNDSLpablJzOxwURxoX07HJJ3nNRETzNOK0n4JZPxUUqSaReCQXGRjahDbvLdQkgteIvOjXKIf4OVW5y8Oi22N0nI1QpbTqI6rEomvYNVPkpOSD1lQeXqGak5+ckiTCAbSJ2POThlypSYNrYrY98sZ23BnoS/2OZji2xilq5QcmWeLlq1jX/LLzYEBnJsqIDLGZOYzxiGjOGo7h1/DGRnfPPNN9jdMFDUs+UaKG5NvbZr1w5nqHHjxr+vXEU6hHLwm+Ghu++++6dRHP+FM5BjPYXsWSz6tAHr+CMhnzVjHyShtQuSBQvlGnIf42vFSBi/F9RFWXtbJhmWc1kynsPgDORYT5FJ5lR1zWD2YfwHo8i+v4nEk57NK79YkXx/utzWkdK631eu4mx2SJaPau76J5EcCZyBHA6Hw1E2cAZyOBwOR9nAGcjhcDgcZYNyz0DpZbVaw7rCvhDUItG85LutjG2NxfVyg1LpV1O0WlGqiW8t+Cm2ldAxQpw7Ti++1GtM3Sq0b91DstxTC1IFLaPMJuuYS7z81IpMXeTarlyKqeljpdVqY8XRws2MrVOKgVzEpagh2daTHIis71TiTPS8efPiiiZ1WkheuqS7JS4IFpbbPpJFtvFoYbIPjZbVaqWA2q4QLWDN2urSrH1pGJK+WmaftcbaLrajK2IpIbV/aHqCPt8wd+7cRYsWqWg91lh/ZV5om8EoVbHtRaS/pFWgqqreizkXJ0vVi2yV83L7LFF3Y5fqhXxIOkr5pB8KIbRFhSpJsW23oWhpaUkj3ckSGD1KhRfYZqwKDNbDKrfAvs+NuVGi3tDEJRvq3pW2y0NxslRdzYxV0jNSSyla5zMtNITUU6BDilI7v0WoV4ttF4woWoLGl76Hiw8ra2/m9f4/JpFEKQ6p9Iz0QON3ZkquOsS+iiWqfzQilFxxSFhCruICBOWpaDS82Jabx8iZZNtQPfq0qASrWxyS8dnFymg8xoelQP3VtxNZQ0ikLmNQNOowbdq0mE8m+QKh0NZnp7tOCUt3ezlFuWcgiSAP44Ybbsixz54lizw/fYiX1svBBqeGU5S5NFUgfA0aNNhyyy0VR78apfxKgJbZZzEhtf2J/sbxH1Ifi6iU+ElB1lbxlxadpYZgS0UleSpIQ0txJKxpbS79rvFT4uOA+JeBvfPOO9erV08q4/rrr48qEhx++OH6xnaJbacWUt1CtAULFqQ7J9cQku88VtnmdcWm18444wx9fh+SAZlJiJZK7rbbbsWpzyzy7btF1bB+/frpfiPVQtt7WGlFeHrE6Q9iBDKJD5eY6FAeXI5tKRSs4f9mrWSvaAYwOcsEUfzYsfE6P/mYI9++AqEr4temIRGkHw1qqeKQJ90i0yQkr+up/4+2TXLURFFaIs477zx9HVytWjWeUf/+/aWyozmiL4UvvPDCOnXqUPlCM3GkyFbZ7mF6WNJQ0rAXXHBB9erVeRZ33HEHPca1dqOgc2ra1q5gjz32+PTTT6dPn77tttvWrl27QoUK+q1YsWLGaE9ZdejQYbPNNtN31twlYVGyk1Ow5px22ml0+HfffZeWKEGtIHLlypXPOuusKVOmZEyzK6Y6TTH1oLP2QYyeUUik9/XXX6cCnTp1il/UKjIPhfYSk8yzCUOkB2zxzx3/eM011+jLaH5r1aqlPcKzdloSHRWFNsYXwQhqONKrL0yp1SabbKKsHnroIW1DHKzcm266KT6smKGsgTi0g2ktkRlG1ZgxY8jqnHPOUbXjQon0w80kq3K40H6mpXVIOUW5Z6Co64NtrBuS9f5SWCW0atbs8R9tLxaFZOzjO0mYnjRg1BUldl/GXA3RjzR+xoQ7DiFllRYIJVHyXPvSUNdCehgLUUlFdVniVhweuhsrFlI2YDqVkGsbbckK1kfgcUyusq90lSH6Jc+29QwpMlbmRWZcq1tCUpbUrqokZkVxUEpN2wQ2WG8XJof3KC1/RV1S6PFzv6hD01CdQ8pjiB+3klD2qbbSSg/RYFQHJAMoBSxK0WpRaiv74sQvydhO+yHp2/ibMXnQtQKjRZzOBIXO37iiN6SenayfkDIC0go3DfIZOnSotjwgTpMmTQ444AA9o+X2kWmMWaNGjWlmIC+170CX2oeKUWzi46MUKgarjRs3rtg8/j//+c/ouMisKNBFdpYEKg8SWmUfYKI0gz1ruCQk3g950u1Uj3JVk88//7wwOUxBTYPYttpqK2qy2M4JjEOgyFzJVbalEwr68ssvV9dlEnIVYm60necVM+GXQUq5++yzz6xZs1bYPo1LzVlRJnnmC+rpa2PZAvtYWBEknCXIPtgDGjlyJMxRaBMkNI1O+Prrr9MRgj1o7a0VUtJSbJsnUbR2maIVdCzNpJ60jvrED4SJEx+WhDBKeBzaenDqfHXavffeq/33QjIGo80aUrJHiZGH9DfGKb/YQBhIgoIpx2M+9NBDEQLZTc8//zz2ziuvvBJso+hDDjlk7733Puyww5T2ww8/RP927tw52CPHKkR/HXPMMdpIFOE499xziTB16tSM2YbScfw9/fTTEb7jjz9+4MCBMn/OPvtszNivvvqKAfPSSy9Retu2bXfZZZcfbL/9fffdN9/8aA2n/fffP6n+v0FWxKee7777Lmadvvwn5mWXXcaA0UkQjzzyCAnRLDvuuCN5Pvfcc2h8qctPPvmEQO0akoYqdumll1JPOTrDhg07//zzg3Varp1LRJW22GILbaX89ttvK6G6BdOV6z333JMqFdjpf9oERUcGcPHZZ5/tsMMOcecVDOqPP/6Ynn/sscdkp2uEjB8//sADD6SN9NvJJ59MF1EZ7Xg9duxYeqYECdEuTMgRI0ZQCpUPthUKNTz22GMbNWoUbKs0UNH24aZP6AEyxLcLNiZ5drROW638YAeAFtpUD6oQdUkFaC+V4aEgJ9lk32jt3k8PEP/BBx+kAs2bNydzKWtcikGDBmXs8IWuXbtuvfW/N/CnlzbaaCN8DsolIZW85ZZbimwbbFQGd6lhx44dJ0+e3LJlyygt6ZbS/99++y2tkG6io5ABLmiOLAZaQQ8gCdjaEyZMoF3avYYmcJGxHQ7p9kV2BFQw5UvPU1u4hKe/0047yfEqTs7V1c7fK+wAEdWBhDgHwZSa9JrERur4gw8+oIbS7PQVlIM3gwulHbtX2lZMkyZN+tOf/kStoFKcOar68ssv4zPdeuutxOnZsydDI2t7xVLnU045hZpg7++1114L7TgiCmU4vPXWWytt3lh8T3dBLTVskzriiGbieGREUEl6WPvhov3pBNiFOvBYM3aiHT3DI1MbBZJ/8cUX2j2vwI6U5NFo/x5IWiOIxlIWlaRLTzjhBO2rFJlDrKCOOvzwwzPGlCJRlAa1feGFF8g5PiwJIc1EXVBEHNokhLd4TBJasu3WrduZZ55ZZKYqpVNJfcRKCK3A6SFQdWDQMZp0XWLglFOUewZKA33N00VFLretWV599dVvvvkmJDv+4tRL4BBTFC6Dk/gYejnJtucHHXQQIsVz1Y4d2DuvvfYaf3Nst3ZZOvz+YCeCaBtpTT0hTwgKAi3VjBZAgRLzxRdfbNCgAVoePQL/IWpIEkVoY7doN8lUR+8w/CTByCsxhwwZEmz7smDbGmrnUKoU1cc999yDaiaCDFsFRpAbMbmVb1t+BSMe8YraKzAwiLPUdkpmOFFbyCZjW2+phvSeuETuf8YOKAq2gVUwPlA0VINYH+2sQUsqclY/BzPuSELT6Af6Lc+OREN3pP0DkqBKNLSwDKTfifzOO+8QeNttt+XZ9DddJJMWvpEVeeONNwZTFpQ1atQo2K6E20Hd9KD79OmDFUIdeGo8FJK///77xeZI5dhEE13Kgwt2WAakgl2iXb+ISZJg3oDmaVGy2ti7Q4cOJNcWyNBwsB6+7777Lr74YkQRdRylJVWjf7t0cDAsTs40kDx79+7NNd6J9sSkq5GcrG1SOXv2bNq13D5hUVbSpNuUOu0bVUhk+kEak2vJbbBnnWtb3cjxEv7xj3/E6xJAjLUVb9++fX+0/W9iE3TkAT2DVYQZUWjbX+FSbGZbqWKXqOb09nnnnZcx52aFvQ3iFgOQ3JBnmgM959nL2vxk/5u85HXXRx99hOxRtJqMjmZEkLnOPpDkL7MjDXNsY9kZM2ZosBx33HFZm+2QpbXKjhQqSnaFF9FmzdmiQxBmSTI5bLzxxkV2tgj0FpK9cdODRSCtNoanYzO2+anikDk1jw8LIUTqRJBvvvkmlaF6MmEztrnX0UcfrcnAHj16tG7dOiSbDHG3WbNmMDfaqV69esHcKe1LtNh2EE5Xprxjg2IgbaYpgZbFJ9nVNAKPkKESTBViHmrGGcuUQGQX4y7aknH70e7duzN+GK55drhygU3pBFOyK+w7543tkJJg6nL48OFoRg11hIxwaANxJNVTTz2F6tccFI4R6gaSy9qm/dr3k3IrJAcWaANd0KtXr8aNG6Nk9TfH3nCgEcSjwfY3LDCg/RFxbXgsUA0YUQOSOjPSlDlW5KqfvojS7lV0EUr8oosu0vhv3749VuqXX37JeKCvsKkZG7LLqNIqm9Fm1FEBbbRMNHqJ3zyz0zXAQkJ1MmaDbSktb1VDPVhXRxtT0P7/1BZ6kP+3qe2XzEX//v2DaQrVmZiac6NQRnJUzTg0RckuW9lkOpQ6UxYVo7ZYu9x68sknaSZptZNxsD3KCu3cjYy9g8GUbtOmDdJCw1F/URNBouRAHB4rPUZLcSPoaj2L5fZCiEIffvhhOYhozCgtykEgGnqKttD5CCf1IUKBmfyITa5tfd2pU6dgHYjjTrukqTPJYaxc69iLdLbICTY4Wu8Q2wle09EL7RR27CHFSb/fWg0DwbU62URF5NmrRHQixtxyW5lCxRDsYpvx45dW6OkzcDDw0wwU7MHpAi958ODB8l9X2qlCOiMKPZtr5yOIYIrtvQgPHTZVBz766KPoZQRypUGW4go771F9rldZV111FWRw0003ZZL3+cFGgRhIhS635RJxcPFAn3jiCVFRRTvImGiS2xLdqxAx0EqbkUZIJGNCfFjyaahDLTuDjlRSLNWT0xwKzLqlXTjoCFhIrLpg1onIXtYbzwtjRbO+Ev4NBhsUA/H8GNIyRXmuXLz33nu6lWfz2oxAGexISZ6dUcb1HnvsgU5BX48ePToYP0lxo16ffvppZGhTO0MsmOQV2yojBs9KOyUI1Y9stWjRAqu5wPb2l21FWdzFfN59992Dqc5TTz2VtBBAMNUjh0bFaZJBaQvssEvGITGfe+459L7OmCAtLghJlKdedWJ6y7FQniXmvlG1aDRqwkjQSxpGXdu2bTXIYzTZxVyg7hnhsjH526hRI7QPBeFHHnrooUcccUQws1TH7WRtXoXOJJqYTwxKNbjQsI8GO70t9c2A1/in31barIveQsXKcFdL9bjVpUsXeIW78hfpCk2FFdoJLtLU6KAiW/CGxa1Cc2zSTDZssG7JJotHRMPUf7/99uOp0b1t7Rw/aCz2SdZMdUC/vfzyy+ecc06RvUYi22eeeabQ1gLQJ5IQfDL5XsEOOUWzFJkLVWA+HIYt+ZPhdnZ4rqRFkSNwmKRQ8mxNB6XgdsAZyp/e4KGQkMfHs4j+BzHVFoAgSa1HkIkcl6OOOoo2orzEr9QBYovRotJcDQN98cUXcqFiiKYTAHIYzBRbbPuaB+s6Im9t513x7Dp27FiagbjVqlUrBguyge0ip59bJ5xwwu23315gk3ISYx1tp3FHNyIJxx577AsvvEBHiUd5QIxfzRlCw2ojY0eTe0BTBYX2xihrc8LxdGCJHP4rf6mzHgH2h4YJ8qYkdHihLUULP0VkoGDdKDclzl7Gh4UQ6hltaycJ0TSaXJgcK0Uz8ZAY1CTs2bMn4504kmeNRyJTEGyKMGjT+qwZVZGlNgyU+8ZEbsDtQMHx/MaPH48SlEDk2IbziAh/4RgEDl/nwAMPjHfff/99rAy8ewQFgf7ggw9gi83s7ML69etffvnln376KTncc889UnC5tuqJhF27diUJoo+04UFfe+21F1xwAeoYy5dxgipHiG+++WYJd8uWLeU7axauadOmDJV+/fohhbLmGOSyvLhmDBOHmBAMKgCCvOGGG9CGtAIh1lkPRBs3blxNO1Wlpp3Qetppp6G8MELzbdFEkb0NplyqhMvFGNC28BLlVXZySTClgE9z+OGHkxCjdaVtsI8mpVwSPv/88+rkanakqXosawuxCu0UYTqTWpE/qkTjMBjf8LfY3uLmJQfWiQijCqbfZNPRt5OT0zD51Zpg+o2c6XyKo+H8YjITgrGJVZ5r58jJtNecDy5Ijp16MHToUFm19KGOR5s2bdoC2wv8rbfekgbH1dCEJ3qtefPmJM+1E9LIYbfddiMCJZIVj49netBBB6nCb7zxBn9l+NN8KBAtTw3pGW7hlSIGOngtGDONHDmSWmmiicZGaUEJhtSrBdQutaKSKHSc46OPPjrY0yF/HhA56CQIRFTnaCDYK2wui4dFD2DmU21ZOfK9cu2UVWxqiqBKdBRJ+LvSvAoU3GJbxr3Cpluzxs0ImI4UkoOlC4kipVAueS62RfNF9pYLweNB0EVwG08WB3HSpElI7wLbWZzmYAXi/BET+TnggANogsYODbnlllsOPvjg008/HaMNYYCf9tlnHzoBVxKPU9wjLqFXESRcgbfffjvHvH8Swhk6A/vOO+8Mtm86nZBrJ0xKa8u9oEOQZ004a+pihfnQPBc6lm6hr6CZK664IphvtLGdgMUopiBKJJMBAwYEo1vaElJr0wXNw2tmhfxRDsQkrY5XiA8LIcR6y7WpSwZ7HNrBTLFgR7QEc0+bNWvGU1Dz5dbTWMKReZ0lQeYwOq2g8lsmp2GVsDjLKco9A0XTI5M6gkHuPFpPbnK+rejlr8ZqMCNI7zw1NqIZnjUPRo9WapGxpyLIXDIn9SGzTvwXknViuiUzX2aU7oZkBmOpvRZWhnk2W0gFdHCkQiSgwcRLcl/800+LtJBM0Rj5ubagYKX5E5opjh0Skrem0YjLJqe64fMpRM3XxRI7bE3XmpBcagfTkbniE4KdKJ9AbVRa3YrXZELFQrKgS6yWvhuSz4Ayyeo+ZRhSy+Q0R1pkc30K0cPlyUajPiRdvcyWrZPVEoMeU7BSaAK3VibnWmaSVa0FqeM+l9gnLyuTuaasgY6dbCdVqwJijmD1V8PVD6pnXurjDNFzSOZ+9YouSkuBLRaQaVxk3pseQdbMWyVMd+wS+z6p0CxxMhSbSqRjnHx7yRHlX5IW7wbLfHny6VKwh0W3kJVqxTPVLVUva+aL6iCvRdHybWU5ZnvsfHGhHqgCNRziKFBC1S0+d0mXHhkhEHkUXSVUt0jmY511l5gTJkwIJlqqYX6yDF25ydAJNgEQknEdh7OERFVVF2HxEIhEyQeNcshjRT9EAY7DPKLQFvJFZqL+BebMLbEF9HpY6fhFtnAu/pWeoawfUwfxSSrCTwnv9ddfV9fdeuut6VsFdthHjFZ+Ue4ZiEeiJyRoSEdVssqWhC6zxdM4SZiZUZjyjQ8KbB1nnr3mAZoQS0PzXbpWWslosX3wEVIDPhYaEn5aaaehKGHMJKSMTaHIEFkwk1q0mm8HpUTR1MCLDZTZqxzS+gVoAIiNGPBZ++5BERSYvgg2SjUUV5l7RA5aMiDtlm8f0BXZybCFydLqJXbEp8ZVmoBD0vOROKOeiropJAp6uUEdq05QPaWqYqNW2bdESiiNQ7nqnGDvb5fZ0TWxD1XbjL0GWGagzqJY9W2UGeJEBRRMnESNygrNoieIB0lC1TP9RNJNphRcGeUvtZWxOUCpJLVLvZcxs2CWncyr5CFR6KvMZlf9l9lr9qzNzSq5rmMSoTA5yi9CCVU3rvPNLc419z0k/U8H0qXw0Cr7rksdokZlDVGGf0x9W5qxRaHB+hwKL7L1+uIzZZ5N1kDq8ZGQmNxdaWvwlIPqkDHoOj859SpjbhxpV5gfVmzrlVcmZx2FlAUjQSVnPaD5toYo116eZW10iOmVSl2hx6eHEvlAgYqpUmhOWrlTUAldD89RjZhDobGRRkcw8dDDUp4SV1UgY0NbpSy3TxE00NSEYN4VjZWdGuwNosJJdddddy23d1fxzVw018o1yj0DORwOh6OcwhnI4XA4HGUDZyCHw+FwlA2cgRwOh8NRNij3DBQXh6yw792WLFlCSHohit6d6vVpXl6eXvPGu78L4ivBpUuXxnfCeg2rN5B6rRrjh2TpzsKFC/VeNPx0OdmaQK3QO2ctYk6voVoNMrYwqThZRJAO1zvSQltUtnjxYrVFqw8W/HSX0v+J2JxCe0+ul9u/vee1ZCCuIxD0KjgdEpI+p9p6FexwONZDlHsGEsGsSpbAShGnlwZphVWwdSa6iCumfhdkbFWlSkyvLtMyHulcfksvXKHCWnqn5OKkNYd4K9g6mfSq09VDMdHOIunFthtx1taqFdmCbEXjeqHtJB2SRWtUNd2rawitjNKCrt9OP8F6e7F9yJIOlHlRbNtvx8C4mO1XVNvhcPwxKPcMJB1XbJAJj4bSZxMxQjBumDt3bsuWLe++++7fRRVGoKBfeeWV008/Xep7zpw5P/74Y16yQfIS2zmqhLchaDlm7dq1te655O3/hWL75gD1qg1aSijlX0LWliwX2ppgrRnV4uAVybEFwVy6xx57TN/rxcWjd9xxR9OmTVM5/W/I9dFS2t+L9dWTyjYdTp1/1te5/fbb15baHQ7HH4Zyz0DSj8HM9s0226xLly7F9n1PMN0qt0Bqq0KFCuhTTHs0ozwSuUcF9n0fkLFP5OhMEFKc7NBeYPvpKjzX9n4O9rUEceInGsXJAWXarSRr34Lw95xzzpF5Xpw6ykXlhuTLibSiJNV823Z33LhxwWhMRaue4ad8I+aYNm2atuJW29MKOkYutH3S9Ldjx45qF/WvWLFi1r4XIcIBBxyAu6Pazpo1K7pKsGzcPFG5xZ4PVod0/TN2gMWNN9548MEHK4SsKlWqVGTfeQRryDTbwT66hlxEltIHSVk7FEMElk0O9+OiTp06G220kTwePb6dd95Zzz1YY8Wvyqpbt24xT27NmDEjfhCWnrgjZ22rqueVnsV1OBzrDuWegYpS35/CMW+++WY2+TKxxNlZ2o5JHPD9998X2f5LoqultjtOsKkbnadCuNwXvf+QlpeOK7avC6V/VxhC8iW8qIhs0bbS6UrSqlWreDcCLkz7RtLsUv38Tp8+PSQfSC6w01OkczWjpSYX2rmcwQiAa22IJ3pTuap2miqkytU/OriFxu67777aKB7gzGlXMUG1og4DBw5s0aKFaFi9ms5WnSC9r3AoR3uIqaq6G+cAxf0KV7fohVZI3vTk2meJK207tZB8V69M/vznP9etW3fy5MmF9vqH+o8ZM+bJJ58ssO/7ROfL7ANV4j/66KN6mson0o9KVxzxTdY+KZ0yZYq6WtEcDsc6RblnoGC6Q6qkatWqzzzzTLA3Iq+++ip65KGHHurcuTP2tQ5ECKZu8EiCqW/t1QblaL/CYBugaTO0nJycr776Cq2nHb3OO++8119/HeWuXRFPOeUUVJh0Ihn26NGjQ4cOK+z1vkCG2eT7duKcdtpp2p1lhx12yLejzLTBGtRSu3ZtvAGU73bbbSfNO2LEiCLbgEtstPHGG5MWXaxtE9GPkITKlWIlfKXtOkMSEQaqX1XVMQqq6u677y5GlK8TUl9cn3DCCdqQ+5577lEIrgNNDsbicjWOOOKIY489NtguwvhDULhYp02bNupzbVclN4X86YFTTz1VBaUdsmuuuaZ3797BXFLaQitoOBeDBg2iwspTJ9bwLNRFYghzgf7Nl40aNSq0/cfEE40bN+b36aefDuZaKRW9Kjrs2bMnf+GVypUrZ2zXVJpDfYggKlWv7rTTTnTyctsubNKkSbhKv2Je1OFwrC3KPQNJUxQY0DIvvfSSnABtdNG3b19UJIoJvaNtMeEAuReE7LHHHkW2VRS3UEBco4C4QHnhT4jV+vTpo4LItn///to/FE2NCotvuZ944glKkbYNpis146S/wRwLXehoLzSdNsEVFeXb7jLQ53zbZlEkR0GoRX612SLhaE/Ikgtqe+utt8qHC7YTIgxBnvHQF1S2qormDbYNovbdSnstwXZO1GF66H2dIKDqUat+/fq1bt2aIvbbbz/1gw6qCImvyS9Mya9mt3A91WRFLrZdOA888EBVkgxhMiIMHTpUHAkJ6aiCAtugHosBGj7ooIOK7WVe+/btlQ93jzrqqLjxj0jo4IMP5i6dQGTtMknzn3rqqVV26CQxBw8evNVWW0kAxI4CRVMWfZJn26Jrro9akZDHscxequGt8nCVT4FNk6qTHQ7HukC5ZyBxgGxn7GI8mIxtvqR9J4cMGdKyZUvN+cjaxeK+7777NO0mZwgVpvmrAlsXAD8RPx7S8+ijj5Lh0Ucf/fbbb5MKVSWGo8T33nvvyiuvDMZz2Pvp9wrbb7/9vHnz9D4JKx6FuMSgE0dQcNH/gDXFVWhV7PdevXoF4wAKWmhnuugv2pOY+bablnwjnSkQkv2AM3bcVrAOgZNUVYgn1/bNo6rypVSoisu3neQPPfRQOgcv5I477pDe5++TTz6JLqaLtLFxvh0HR08W2LLDCy+88Oqrrz7yyCOJDFs8++yzwbxGHaedMTfo008/zbFt5KnJYtvkDU7i7/nnn//iiy+utH2Ctf+jiBN3Tbt3B/PJqHZ0TPXGSHN0lC6a5OLmm2/GuRStqg5KRafVrVuXtpNEvlEwni60/bxVyXhk0Y477qgLqI7HpP6XUMl/1SNwOBzrAuWegQqSLajz7AjCQYMGad5fM1TY+HCDpqGkEMeNG6cL7up8OW7poCASym9Ac4muiu3M5mCnCeglv84JPfnkk1GdKFZ0JaXfeeedl1xySUicDFLdf//9xx9/fFykgEcCD2HLQxKqLbSx0laNizbQxejohg0btmjRQu2iAn/7298osUePHvKupOLJ/J133qHoJXZkDn/FQKI3HBpoBuWuqo4ZMwb6UVV10GeEaIw8Z8yYoRDNUAHqCRtRE5pD8z/55BM0e5cuXZo2bSp2KbJzJHPtVQ05yEdBxRfYnp5qYLC5SmpSaO9mgr2HK7JZL1pBWnIQGegMLvonnih43HHH0Qo9JnqGRmlxozhe55HTe2LxjO2sjA9UZFt5KhW+LJlzq7MdwR6SM/HoogkTJmTtcCOF82QJ1+yoHp9Kie8FxUYOh2NdoNwz0Co7gjfYNNGmdkYqxiwX2MLjx4/f3IA2QQGhqXV0zZtvvsnF//3f/2Vtp2Hoh1ToRx3HIvcFDYVmfP/990mOap41axYR4BVsf9T6FVdcce2110J4xEQ5YsVzt9jWOATTiVwMHDgQRkEVQoHBzPMzzzyTgrD0qQzEwzXVoBQ5AdFvy9jGyShuGrLttttOnDhRip6aSG/SLrTwGWecEeyAHCAao0WtW7emUSeeeKKqqvNmVNV4GIGQZ6vIiCYbn9IfeeSRkBj+1Iq6QZzc3XXXXQ888MDnnnvurLPOEpeI7aSdIWZctwceeECH3yi3rK13QJXj2ey0006QDZ6WTo2bPHkymcNwN95449ixY0lLP1A9ktMQaI/HRKcNHjyYyu+zzz6UpcPx9DaI+HQXhEHpTZo0IYSK8YDomTZt2vCXVLDm9ddfj3FAo+gZzb4ee+yxf/nLX2666aZmzZq1a9eOfEhOoUQgw3vvvVcHsVQwQHsHHHDAW2+9BXP7LJzDse5Q7hnI8UdCNIDDUfoYi3KN9u3bFyWHQeA2xVd6DodjncIZyLEWwJHCZZk6dWrJG+UcPXv2xN/CA+7SpUv6c2aHw7FO4QzkWAvk2Wc0G97LeXw7vRgrSo4H1Tshh8OxTuEM5HA4HI6ygTOQw+FwOMoGzkAOh8PhKBs4AzkcDoejbOAM5HA4HI6ygTOQw+FwOMoGzkAOh8PhKBs4AzkcDoejbOAM5HA4HI6ygTOQw+FwOMoGzkAOh8PhKBs4AzkcDoejbOAM5HA4HI6ygTOQw+FwOMoGzkAOh8PhKBs4AzkcDoejbFDuGWjJkiWZTGblypVFRUXp8OLi4qxBR42tWLEi3lLMvLw84uTn5xNH8QlRfKVdvnx5QUEBv8TREc6LFy+mOKUFBCqtYz2EnnsJqVgTrFq1SpKwdOnSkAiGckMSYjQdZIeESPZ++OEHhURx4pcc0qf5EZm/8TjwYNUj5zlz5hCyaNEiIoTU4XgURw7z589XTHJW8sLCQtUtWHFz586NSbhQKaVP2COcpiHAKiU9IiTVSoKQB6s5kdUiYupkQv0qRJkwOoLVITc3N1gRpTtct4LlTy8pYbDIJPzxxx+DFUqduatj4Mk/1p8MqUn8u/oRp5GryDSBi4ULF6pKCiSCBrVCKJc2Tpgwgb8zZ87klirg+MNQ7hlIgjVt2rScnBwE6Pbbb69SpYrOu5R2YBhzEXVHlDANfoZHVAeSS/1lMJCJ6CcOIWGrrbZS/iE1uhzrG3jQUp1pVfs/oQdKqlmzZm255ZZnnXWWwqXFkIoYU8pu0qRJCN6MGTMIefXVVxs3bqy70t1C1J7KnIpJlWfMchozZkyFChW4RtgoVHHIs1mzZqKZmJwIYiC0qholTY14S48HqyeZi0XSiPq3X79+5EzNN9poo44dO+quSHHixImUO3ny5GBV3XzzzXv16kVZ/IXz9Mtw0Ajil0w0rNQ53M0Y/lOkZVKUnDl78sknt2zZMn3rlFNOoTiarBCNqTvuuOO1116DkitWrPiPf/yD/JUhmdNLYbUMdN1112277baffPIJ2d53330k2XTTTcNP7QY1JFgP9+jRA9YfNmwY16NHj543b15kR8cfhnLPQDL3GA+IEeKOZG+22WYnnngikoplJ+GTDZU1RPtRsojYafghfNOnT4/yHWmp2Fyf/xRmg01Up8EWrULH+gaUsp5mmgz+J+Ix5EgUSlBKCiGBe4oNMabULiGbbLIJkSkFPrjsssvIQSxC6SIwciByJEJ5z/zld/bs2YTstddeF198sa4RqnvuuQcZe+aZZ0KqFWnlKPJbsGCBaqtbkb0kmaU1NSUyHDbeeONgdSPO448/HlKOCyOCchX5wgsvJLLGiMZXMNqQdwgtZW2SQMnVomAVi8aZoEFHDt999x2mIfkQXy4XhERx33//vYogE27BBDQZBqI36FhlC4jG46ACJfKPYJCOGjWKONQZg6B69erjxo2rVKmSmsCQVzNFk4QQYerUqUr7wQcfUBNpktLk7VinKPcMFEcaMoR4IWR77LEHskvI4MGDseNOOOEErnv27Il0jhw5cocddmAoanrkqKOO+tOf/qSRSZyjjz6a8dm5c2euBw0aBJNhhdWtW5dRUa9evV133XWlgcyR1BYtWuy2227/rYdjvcTf//73qMXWEKgq6SkE4OWXX0YboithoBo1aqTdqWh8IHiQga6JgJZs0KDB3LlzMcmrVavGXQgMaSEfwkeMGIHYoLv5W2DTUKTae++9iSaPgXIPOeSQLbbYYsiQIfz9/PPPGzZsWKdOHbx8Yvbt27dq1aoPPPBA/fr1zznnnAsuuEDlbrfddu+88w5URyZt2rSpWbMmXKhbQiSwWrVqYZ+pT/75z39qyjHeFQPdfffdM2fOVIjYgmrg+j/44IP0DF2BQzNlyhSU+Pnnn89dRsQTTzwRjMNKM58G1/Dhw/Epb731Vv5SaJ8+fQjEDys0iBXA119//dVXXykTBqP4g5ZSFskZs6uZdWB0V65cWY9Pg5TmzJ8//6STTmIUh8QWkUFAF2FxqnXkSczWrVuXyNDxB6DcM1AEMsSoZpCIihiHSw0I9EcffaQI/GJaImpIJ9KPLCLTuOoyrDTmURCEI6ywl8YGwzuYmaYc+EW/YCvBUms1w+P4I6GJqYxNUpW8t2aoUKHCK6+8Qg7YLvKB4tuXYPZ+kb2bQZAQCXTcoYceyl+544rDhQxtLjSdBZCrkFBCZKCzzz77iCOOQK6Cuexo0ueff378+PFQEUKINFKZfAOsJi2MB4OQc7dp06bKWRg6dCiMuOOOO8J88i1CymNTHMi1VatWRYY4gxesngwHasUQCEaoJIHnYGJqBT0QgbuQQbAm8FcEwwXa/GcZSPjiiy9CMgbBfffdp+QhNc3IBUP12Wefpa/ogbZt28YkMXLaDU2Dqn722WcQlZ4IrBMsLTTDBZ2ZMcj1BNDbpEmTsslEYvPmzXPMDfppro51jg2KgfC+5fIzfhioweRVw1VmDneRRWzAYK9zvvzySyUMJv0M6WbNmjVu3BgTlfiar0Bk+bv77ru/9dZbmJ+EMzYYbGQ1YMCAdAUc6xUkBghAVP1rCx73m2++yQUKN/0uQUgzkNQcrgNUga5E9hAbVDY5iADgDxS9aEByKLUbGSiYyc/vzTffrDiPPPJIMBekUqVKL774InmSOfEhD+nQF1544ayzziIEYqAgHBpV7N577z3mmGNq166tNzr5ttYmEsP3338PMxG411577bLLLgqMoFw4ABIizxjIX/hjmYHSafi2224b4+uCTlDrfmmWjOFDQrxJRp8eCjF/loHoTG6pw/G0KDGYd1WlSpUCW2SRyvW/IHzUqFFiIBkKZEK3UxC3Bg4cGJLeTjNQLJpHsOeee4bUiyLHH4MNioHkgCN5iFqTJk0OOeQQhA/+GDFiBMyBBBMNWTz++OMJ7969u7RDlLmMLUxAED/99FNlKFGuUaOG3ruiC/jL2EabkC3uVJRgx4YHBOCNN95AJPCBcHlL+FJpBsL5Dsm6APwP4mdsRWWdOnWK7N0kqlBiichFrR1SDIQQ9uvXb4cddvj4448J2Xrrrfv06YP4KTLRyIE41AE+0Lwx/tkll1yCZJ555pmUgvm10047xUmq7bffHlVebO82xA0C5KGGEF6rVq0SAqxBRFWhCr3Gp8JnnHFGw4YNZ8+ejczjkwWjZM3dEUedkGMTD5T+S+9RYCBNGNA5Bx98MD0mozCUYiBGn1ohqqB7gw1SOHj1w+3999/Hv8yaG0o1iMzIlbHYv39/DXaakGagYM+RQqUc9ExLZOtYp9gQGAg+0FhFyLSwMt+Wse644474K4wZAgcPHox9RIT27dvvuuuuxNlmm21IgifEaBfTMNK++eYbAvGTnnrqKWUYbFiiVo488kgEulOnTuT58MMPI9mMUqkex/oJ1NZtt922erVVAnrlDubOnYtWwslAz6KtsDZ++OGHiRMnorVjZK3ORzxwO3BQ0Jskpzj0IAJDfFzqfFtLSZzhw4crySabbKK3LHLOvv32W9hFs1459jaIorlAUFGIXHz11VetWrXC+sHLoRqiEJp22GGHQQykOuKII2bNmnXFFVcMGzaMarRo0QLnHvKDPp977rl69erFChfaWgNyxrfYbbfdcLMgG1yikSNHcnf+/PnUjdKpPEXUrFmTyDAieTJGBg0axMChzgwKOgRCYtzhe40ePVo1JyYVpjLB7Ly6deuSOayjWcSOHTuSM0lw8nr27BnMZcxJlt7hkH3yyScMw/POO69r167BlggFe2dz6qmn0hZ1xeGHH044hRLz6aefJpVWG1EEvt2dd96ZY8uR1JnBXlDJ+4GqP/vsMx5NgwYNYDjlxjDn1oABA9AMmookLc+OfuCihMHhWEfYEBgoJO6L3jRyIU9I8+DpOIsMwaaV27RpIyEj5MQTT2SoaK2tzFJsJYQyY9PoiHtpy45b+cnKVMd6CFRSxrC2Vm181svtgzBZ7nHdQTByiupJgqdr2TGKX2DzRcW2aK3Yvijibp6tk0Y49QJcznfWPqYpMPBXGllJlC2SLMYiJm0hH60oU7vIRNoza6vj5IepJuKS+++/vzD1ql81yRqC1VMaPFjDV9iHPkW2IIJocUDpmyTVsCj5nolWEIFe4m4mWS9HDmpj7969Y4kYapSiVME6rdAWdquruVaLxDqqzCoDIXFNhF5K6Vpth6s06UdW6i7+KrkeipzOOIO6KPniKq6qL0o+6dNKwrxkUZ+W+Tn+AJR7BiqhX1amPk2VGOkFqWyxqFyKbQGCVihce+21wYZflNpgo1cmqsSXQY5wa2BzzahQVlETOdY3SA9m1nIlgvSXfoOJk3Q3D33q1KlkJalAVcU4CIwUd0hWjuXaqjYxENpZsidqkU4XJE4SV8L5G/OMlk1cJlBgi56XG1QlveCR0ErUVQfRnrjhiSeewDXJ2munIvtUSAkRZtSxaqsZ5nRatU4Vkz8kRR+sgcU//dw13gqWM/Hpoi5duihcZKPMNZTkJuoriILk49BgrCCeK0wm0ommGkbCUJ4aoTQNYtOEW+Tj2IpVtsZPJJdrmDZtWqQiejVtUkTiCcmUYNY+24gRHOsO5Z6BHA6Hw1FO4QzkcDgcjrKBM5DD4XA4ygbOQA6Hw+EoGzgDORwOh6Ns4AzkcDgcjrKBM5DD4XA4ygbOQA6Hw+EoGzgDORwOh6Ns4AzkcDgcjrKBM5DD4XA4ygbOQA6Hw+EoGzgDORwOh6Ns4AzkcDgcjrKBM5DD4XA4ygbOQA6Hw+EoGzgDORwOh6NsUO4ZSKduFxYWFhcX69D4TCYze/bsxYsXp09vFJYvXx7P8XU4Vo9CQ0iOMc3NzU0fyq7jROOZqvH40Rgh2OGbOikVmfzxxx/nz5+vo3VJOGfOnHTMn0VBQUH6TNXVg5wpfenSpYwC5FwHsKaRHg5ULH3O6W8HLWIkzp07N9hx2uRPe9VdOhQ8WC9xy07fXkW74pHbJcDg1YUqrKNggz0F6rxw4cL4Vxf65VY8ATlCIVSD3lY0PSZK12HqwTpZJ6vqgHNi8qvnqN/0aaqO3x3lnoEWLFiALFaoUCEnJ6dixYrff/99lSpVuN5ss81CchByhKRQR/86HKtH1s7AfuCBB7J2DneRId6VekLHoRMrVapUgnsEmGD8+PFI4+abb16jRo1g50PnGDbeeOOSsUuB4mrVqlWaS0qDOFtuuWWdOnXIuXbt2pdddlmJ+ohvrrvuOsoVMZS2z34LqCoMNHLkyC222KJNmzbjxo2jZ1D0qG/6kFoRTi+p7TVr1gyl2Dpi0003ZSA//fTTOvuczqeqY8aMIWHLli1FsbAXA5xRX716deVJ5vfcc0/6AQXjPA32Dh06VDLUrVv31FNPpegTTzyRVPmGYPaETgcnJuF0O78NGjS44oordN55OlvH74hyz0DIN0KJAFWtWlUEwzDToOVWaUNPQ6JEoMPxs0D1NGnS5MILLyx5wwRJ8ha1mALTcSSBCOewYcPQaChltOrHH38sX+F/Yq1kFUWJ4p44cSJJ2rdvX7ly5fRdqoo2pzJUA6WMqlXlf0c8++yzV155JdlCyVCFAqW73333XX47deq07777BiM/wuV5/Czq168PD6lXqS0Z0qIBAwaoe+fNmwfbvffee5r5gIeU6s477yzdKKkCOgfqhf4pmkdA55AnGgMyJgnZQl3Uh19iQp/0En01efJk4sNGxx13XIlsHb8Xyj0DRUhokMJPP/1Ujr9E/MMPP+TW0KFDEVaMr4022uiiiy7KSYxQ/p5//vlI+WeffUbgmWeeGcwfL5G5o5yic+fOJYPWGNL+MreDMQ0UkmNOxrXXXvvSSy+hyLD6UfpozD333FPGOF449v4OO+yQzgrdt99+++n6vPPOQ82R2yabbIL2ROuR6sYbb0Ron3/+eTI/5phjtttuO01SHXnkkT/88ANxUIvbbLPNNddcM23aNPyqE0444eabb5bVhTYnAhmSD9qZVETjOpj6JiG+EaqfaAi2GOiII47o1q0bEQYOHEgIXgs1IS2NUs0plN+rr74a742aUP+uXbtSyrHHHrvTTjsF65b/tC0BtEpWaHauJ0yYUCICY/OGG27Yfffd04G/BDpzjz32uOuuu6gwDXz77behCryikDhzgopgIJc2NEuDus2ZM0f9wzXUwi99Qm/37NkzHfPLL79ELcS/0gzittIM5/iN2KAY6Prrr4dvFixYEBJJHTx4MH818BQNyWMgYd1svfXWKIILLrgAC3fKlCkavYpWwpd3lEfoIa65D1EaiMdtt92GkqpXrx5KUCEzZ85ESKT7WrdurZg1atTA3EEVvvjiixjUQ4YMSecDvvvuO3732WcfkkBR1KrYXltCKsFeVEAneklJ5tQcCrn33nuDSXW+vdqErjD8KULuCyqSaLNmzZJKDdZeIk+fPv2OO+4gMvXUHFSUfOVMVUeNGgXbKRzJh1/hG/S7KnP33Xf/61//Ysh06NAB1qFWkFAwh2z48OHU5J577vklXtcIEreVeIO15gxEA4lGQ2QjUmf6n4vHHnusRMy1ZaBvv/2WruvRo4faXq1atdGjRxOiCdKINANJfihCzXHN8Ltjg2IgWSsMJ0YLI4ehjgctodHcd7G9E54/fz6CxS1CevfufcYZZyjCX//6V+w7XKg4qh3lF8iALOhf/cIDaalUqRKWCkKFtkKuZsyYAdPgBzz88MOXX355SOQqx/xvLlD9/Pbq1etnjeUtt9wSewg2kl7Dsahbt65uoe61qKFKlSqkhclatmwJ98TXRdjvDRs2bNCgAaqZCCpRsk1LYRRUJIGYVsTp1KnTf4o0VsAHevfdd/HYuN50003x5ERXmiLD6+KXhDvvvHMwRd+2bVsuGCYvvPACNYmto/n8Enj00UfH/AW1iApDk1OnTiWJIkesOQPRukaNGlE3VQMmVmfCkSWYZq0YCFLBW43PRWQPQ9N7aY8npBiIyOTMc6Hr3AdaRyj3DIRMaJpCdg1yz8Xrr7/OSFAgVl568RvDj3HI6EIdMGAeeeSRjh07Mn7QNeRTs2ZN7MrfYjg71h9IQ62V3RrnjpCZiy66SNfIWPXq1fv27SuVDbEhLbjOyIlCUOvQCeK02267aUqn9CSVGALXJIZMmjQJvtH1xRdfHGxd1hZbbEGeTzzxRLt27TSvpQjSszvssAOcR1aiDaBZL6UlDnlyEVMFY0cqQxK0Kg2BSsmW2kKWpKWZIpjZs2fDQISj6E8//XRCmjZtyrUm99Qc0e2bb7559tlnB1PiebbYT+PrjTfeIJV8hVatWsE3sQ5KfuWVVx5wwAFc631YsDprpUCeId+WvcG1EJVIBdeQrJTnU089pdxIQnJIV9Wm1cpf1Yjr3xRZaalq1apVGeDEXGFAKghZbsixSTZuEcgvfagOVGUwDrBCMskCOSeh3xflnoEkqVg3FSpU0DpOuIdhjN2HwCGUmxoQKYQSaWNQXXrppegOhiLGGpYst/r371+xYkVcKEYpAym+WHaUa/AcO3fuvLYqA+uE30cffbRFixaoJP4iRQMHDkQ2UGRIEYF33303cXBHRG96Ga6C0to/QpIJb11yySUKQfuj7HLsvdF1112HNOJtDB48GLXI3fbt2++5557B3Ca8E4QcGf7mm2+23Xbbr776CiWLqYT6hs+itaTpwTg/RoTTTjtNxIPjdfLJJ1MEQwOOZAjQinr16o0ePfqdd96Rm9W1a1csfVp60kkn4UVhpR1//PFnnnlm69at0b+09+WXXx4wYADFkRWu26BBg4gmbqMTCB8+fDgVGDt27LBhwxiAqkaNGjXURRDGLrvsospQVfhm//33HzFiBM8IuiVtNBSo5GabbUZXi/w0wLt164ZTqOXs3BWv0APYi1BpsSEY/ZAn1wz/l156SdHEdmTVo0cPriEVmql5SJkLZMij5BlpNvXaa6+Vunj77bd5sjyLYpsypb0jR45UQY7fCz8zWsodNNmSDtEnEcFsK6RNSxKQOa2lWWGrPINZx1oqI0Os2L7wUHgqM0e5BPpLqkeSsIbg0SMMuAIovgkTJgSbKwP41mhGtGfGEEz9EYLMxPwlPBhDxE9l+W8QIhkLZqrLTkcVqoby46XNFSdqWOk77ioJAhydHtLSRol0gSHYxwnBRD1mJWFebEiHyBUgpuytaHUph2B+g9YjBCsXBS22k3sBcU6bNk0znLSImLrWMj/1gEJogvKMKzu4G/U4nSmnTW6Q/Bj6SsRGnblLfLqaa+4SXmCL+kJiK0SQp96ZcUF8OLjIoOqp2kQgOSHxb7CKqar6uFBdJ0kIiWul/NXJjt8RGwIDORyOPwwisP79+6O1RSTig1+N7t27lwz6DYBa4Il//vOfJW841ks4AzkcjrUDTgN+W5FtUhB+w6uRXEPJ0N8MvbPR9IZjPYczkMPhWAtE4gnJarGf3l87FCWb6/zuiPOQjvUZzkAOh2MtgHtRXFyc93vsLKdM9Crr90LW1t8X2aq2kvcc6x+cgRwOh8NRNnAGcjgcDkfZwBnI4XA4HGUDZyCHw+FwlA2cgRwOh8NRNnAGcjgcDkfZwBnI4XA4HGUDZyCHw+FwlA2cgRwOh8NRNnAGcjgcDkfZwBnI4XA4HGUDZyCHw+FwlA2cgRwOh8NRNij3DJQ+/HHOnDkhOaUxori4OB71qH3gV7MbvE49WcNTNZcuXepnJm7YKL2/cjwM9Lcgk8nMnDkzHkyAAOuYnPz8fEJ0sE26aIX8xtN0kOpf2oWaQuOpplxTio4o5bp0Em4RTvU07lRPnYIaQ4igQTRv3rxly5b99l20Q3I2azorMo8HmMbO1NOhPtxatGiR/upUPcd6iHLPQEiYhFJDBZlD8kpIvE4K0ZAorVMiojTHE4tXA8bDmkRzlF9Ik/6skfGrNRoZSsx0eLx+SwgSIdGoEpRk4cKFv+XUNST2l2wvaFUnXivCkiVLuCBEh2SXoD2dXc24mzVrVkh1BQNQDVGPKZP/JvvNyBpKBMaui52p6ilc/UY949HjjvUNGwIDBRO44cOHV6hQ4ZprrhkyZEiagdAjjKXddttt4403JtpqdEfWjtsiwtixY0veK4VKlSqVDHJsWJD+uuOOO9KBe+65Z05Ozm/xRbbZZhtyCMlRbxMnTuTvRhttlGPYdNNNZUuVEFSkN/13bYH8b7755iVDEzCINDRGjx5NHWSrDRw48Morr+RW6SmBkSNHVqxY8eqrr/7kk08UommGq666Sq247rrrpkyZwhjhevLkyT9J/KtA9TbbbLOqVauW8Mnq1KlTpUoVAmNnogQqV65MY6HP6tWrU0/1tmP9RLl/Nkge0j937tyGDRtqmiJygxgFs0jeerVq1RhL8eREZFoH3acNKx2ZtdVWW0mmsadIvmLFCq4xP/krvRAtr6zN2nGhODEfR5mDJyvr5GedmDUBkoBooc5QuLl2LrWykoCl52ARDESCv/Kw5cFEP4aEiEeMzDVaUtcREIx0K4JKoZpxioht0ZTyjz/+iCSn25V2PoLVTdJIfIpTzlLf3CJE0bgrj0GDgmsiUDdGk1iHymjOTfGFqVOnHnDAAbpG+3///ffUluJ0ct2oUaPGjBkTLPPGjRuHn86b4YtQOm2hqmQ7ffp0hSvOak41Jf5bb71FL02aNCkkab2z1QAAgABJREFUc25kBXP37NkzPbHx7rvvinJoQrNmzWbPnh0sf/UhXUcp6SplbdaRrH6XqULH2qLcMxByw6CaNm3a1ltvrfEWR/6HH36IKXTSSSdl7Nx4hBUR3GKLLaCiOXPmtGrVivBNNtmEmG+88UbdunU//vjjYPoFCT7hhBO4PvLII1FAer3UtWtXDK7bb7/9nXfeGTp06MEHHyyRPeSQQ5o3b37OOee4BK9XkN688cYbS0/drCGiXkMe0lO7/EXP4gwFU/09evRAEZ9xxhnobv6++uqryAZqjiRffvkl4nTWWWehDRcuXPjNN98gb23btsUwjzQgEA2tShKiKeRvf/sb2Ypa0KqNGjXClX/ooYdq1qzZrVs3fuUVff7559RHMo+EEy53ir8zZ84k20svvTSYacWtc889Fx4aNGgQIbgme++9N8MBvlEp3CUhrkYw7rnrrrsuuOACpVWVBBJSf1gH5R7fsKYZaMaMGVxvt912uiW+IcNddtll++23X7RoEW1v2rQpzWGUEUKqJk2a7Lrrrhpov4T33nuPZtLJ8YHuv//+VLhv377pR0wF6BkK7dixI91eZBA3M+QZ+927dyf+gAEDcDdfeeUVXFJa8dhjj9E/gwcPLv3ey7FOsSEwkC6++OILhveLL76IfDMAhg0b9tVXXxGObGHjMGCQSwQRLaD4yG6vXr2U8P3331cIw4ML8iGHs88++5lnnkGVMN4InDJlCqOXgYT4Ekhkika5aOwh2dExcqwP4KHLoy09ibSG4IHecsstSA6WxwcffMCjR6/hKEAMXDzyyCOdO3cOpmGl8ZE97BguMFP+9a9/BZMopIVfOUl77LGHcig9L6QpMmQJsx2N3Lp168cff5zKS8xwHVCXkjTlyQVSKsV69dVXB/MS4BIks1atWsOHD+cadiEQE0pSjfzLMSIHtL9yVuXJbccddwzmo/BXDkqXLl2oRki9HxXoVUYWpWOHEZO/VDjNQBTNcPjuu+9C4tYQR6VwXaNGDQqF50SEr732msbX9ddff+21166GAGgUQxtOHThwINX7+uuvecRk++STT6ajMU7J/IorroAIFVJg0xg8GjUfY5FOVsPJAfs1zk+Wfi6OdY0NocexjBDupQZcdURcDBGSyTENITk33NK4rV27tmYYsBk1O6dXtSTJMZuXOPfee+9hhx1GBFmsGvwqlDFWYO+Qq1evrvm9X21rO9YFiuzFADpxrXzTfJubRTHxiwxANjkJCMRIR5tLtDCf8X013yV3BN2HmkOHPvvssxdffLHk4fjjj995550nTZqE0kfGfvzxxyhgqpiiEUJVSXvrrbdKUeLo/OUvf5F2VgS9fMox5kD2NJVHBR588MFgWh7ACpQliiLwwAMP3GmnnXCGxAE4WFx06tQJy4m79evXf/PNNwmfOHEiWlg1IVsxEL4dPgqNQrY1v82F5uVUbew2xpR6TGOKW++88w5dRJOhNFqkOuNkUIradfLJJ+MvQqh6PwRP4HxwAZHgrskFLDBkbdUGfU576TccQd3SvMXdd98dbGqxd+/eMjLEXmPGjKEs6pZjnBftwlgBclOv0mQVh3+pnIlDf1LtEqTrWHco9wwkK2bEiBEhWa/517/+9fLLL0esp0+fzmgnUCthEK9XX30VG40Q7FDNNhAB9TF27FgJMUMFPoNy5s2bxzj58MMPGb3SOFHRCMSJ1+SpOI71CtI4a6VNiLzCXpygRi+55JJgigmp2G677fr37684etZPP/1006ZNZWhLc2H7b7vttujNe+65p23btoQjhKTdaqutUIswENocwaMIhAe5VfWkIiOviAZOPfVUPCou8GBioRJv0urlTQzB5QqJ/lXdEGYEmOupU6dSut6F6BbFdezY8bnnnssxQlI4VcpJHAJpanJ7+OGH27dvT6MYR9RNFSP5Sy+9pCqRCg5mrKkakAQJUf1LDHvvvTe+Y0icMyiHCIxE8oQyoS5GVrBZxHr16nHRq1evK6+8Mr5d03svFcoTIUNGWbCpUQb44MGDg4192IjcltoSQVmBX3755ZZbbsnjYyBjGipasImN2OGUTj7bbLPNKluCgRFJQuLHkZ615eb/bqRjHaPc603pl5EjR2q+O9gQnTVr1vPPP48zRDiDH9FERhmKIRnqKA5dIIKYjUgqI2HQoEFypCSItWrV0jQ33pKsPxlfElAx0MEHH6xCc2zuQteO9QHSIKt5uf1LyCYfx6BeFcKTHT58uAQmmGCg3yGkZs2aKb4E5ptvvhFh9OnT55prrglmZaP+kENMHPJM04m86uioybiRU45CJ8K0adMUU1yFBidc7EUSkiPPUtAtWrRQMzGq3n777TxbbhCS5XOoV8gvz5YYxNL5jd4VboQCoSsuUN8Qxvfff48PRA8wUkoQOWbZ+eefH7OCn4ptOQ9JgrmGEJ46kP6BVIKZhtQ/mP+BWynCo4Fof4Yq/UkR999/P7zLhdoS+0cXDMBhw4YxWmkanX/YYYfl2eJvuOTxxx9Xe4OxyyeffMKADeYdHnXUUUSAaCEwSmGkQ4HfffcdXmCwHiBDiqPfqCEXPCARuTrW8Qeg3DMQsoK9g2QzbDK2KkHjU3xQZFNw0ROXYBE/skXWXuroWrZSKLUyBzHVIAz2bYFyy9gLhvxkeTd/18rWdqxroEr0ROLTX3NEBbTcvuLM2veVCFVcJhDlgXD5LsGcgChCevWihNnUR0VyJqJocVdMGVWttHn0ANKqUJpUjVIFpI5pYFr8VAdKVBzqX2CL9IrMs8GoUomkkralXJUSrX5llWsv0tRkORNZW1wabNWc/B6aqcnD5fbOXzmssiVnwaonblCrY6NgRBJq7MQuLbQ3rFpSscoWqQZrhZrD39hpRcnKggj1ti7ioyGhMsmzN1Uxcki1tMisSWWoz5tih8dFFo51inLPQA6HYx0B/sCzGT16NI4FrCDWWdfIJrtCjB8/vuQ9xwYHZyCHw7E6FBg0tSAf6A+AVoLgvkS30rFBwhnI4XD8PHCANN+Vn58vJohzXOsOmQSadoszbI4NEs5ADofD4SgbOAM5HA6Ho2zgDORwOByOsoEzkMPhcDjKBs5ADofD4SgbOAM5HA6Ho2zgDORwOByOsoEzkMPhcDjKBs5ADofD4SgbOAM5HA6Ho2zgDORwOByOsoEzkMPhcDjKBs5ADofD4Sgb/H/BQDqtKz8/X2fZ/dIO8zpHKzc3N2un3ikwHr+4JoiHdP3u0HFbK1asiCd3lYzh+P8YOt0ufZydAhWuk+hWD4T/jzn+Z62Q3pBbp975OZAbGDZ8BkJlS2o1PhlpqxmQyLqOSgyWkDFZYlSvHhQEY/3ugyRjp4n/7tk6NhhgkWBgISFpFpHAIO1Lliz5b9RfQIm06wl0QG2wwagjVlczeB3lERs+A2XtUGQJ7upPu1q8eLHco/nz5ysmJqSODV4rrItBsnz58h9++IGGuA/kKI158+ZhPGXsELkYuNKAJP9PGY4R1srj/4NBA1c/fh3lERs+A0llT58+vWXLlt9++20oNVkR8dBDD5177rlc9OvXj5iLFi0i5lrRybPPPluhQoWbb7655I3fhkqVKsFAWLLNmzfnglph8JaM5Pj/GAh59+7dkZO0bH/44Yft27cPa3DIW69evc4///ySoesBaBe0euONN7Zr1w6Z/wPOx3P8wSj3DIT1x++VV17J70033bTPPvvE2SpNHEMhCC6/22yzjUKCnQEcUvNy2FZEgKWicicm5iRDd+HChfyi95WKv71791ZajQe9WCJ5mzZtRowYEc+U1JsnFUdW/JUHo7dNWXvhpAikxb9RtWMNly1bVqtWrWDqQ4YtyXNy/v28iBzMbp0zZ050ifSWS2kdAl2qDi95Y80we/bsAw44oERglASyrVat2vjx43kuH3/8cZMmTeRtxKcg8eDhSiT4ldQRHl1Y+Rw8R341/avaajqXnBUTaUEehg0bhojyt1OnTlWrVg2JtBBtwYIFXGy88cYSS4wVyXaHDh2UZxRF9YkudASqQFbyhLhLhq+//jp8FmxMbbXVVrRCQqi0Mstq164tr6vAzvCWj8JvlOE0lBz7THLev3//bt26xbuaAES8qRIxN9lkk5dfflm3GOB9+/bF9oqRI6hGfO1avXp1UtFpGsKEb7HFFgxV+ly1HTduHA2kdAzN/fffnzp/+umnVJgQn1EoQ5R7BkIdRxVz66237rLLLuIkpE3DMmL77bdHvglkgCHlyOX8+fN1S2pF+UgpKKbuoomCDRLN5j355JO5hpCMKw3vunXrTp06VUkERqNyVpWWG0LCfEsNismAUWVUh7lz5+KHScsopm6Jk7jQwIsGLxeMNJ1q7BBEAL9x3qZjx46lJ6ak5sgZjYlscM1zr1GjBiJHIA9CTxlFHI0hyVL6GXFXep9rvachDo+V3KKQSBhkvnBr9OjRFC2Gg/yIEE0TxJLI1EemT3zxg08vwiMCdUOu1C1qgsSSnElFQ6Sp1WP4TzJ3AJqdHDQJTHIaRf4DBgyIEQTpcZJHGU7flcSS5JtvvmFwESfNQDRE9acUcthvv/1g05BIPpX5WQaKbM3vzjvvTPI4ZrkF5Tz88MPBiiZP9RJ///73v9erVy+kphxlGTjKBOWegSTZGfNC5AMxtBgMhG+66aZSzZg88Acm26RJk3baaSelQugrV65MwhtuuOGWW25BffB7wQUXSE0Q8/PPP2e0IN959joUMPC42717d3lF5M/Q7dKlCwlJ0qBBA406hsF5552nUhgVxMT069q1qwRdaoJsGdiiEA22c8455/HHH+di8803Z8DMmDEDp03DRsYdyeEkfmmjXlmRFfmQG/lHe9khSFfyCH51t9DVLVq0KOFZ8siiG4EAYDd89NFHPCmcY0U488wzKRElu9lmmxGZZ/TSSy+RyT/+8Q+eFLKBS8GzmzJlitQlz7dOnTpcEK6ynnrqqWByQuYijGA089lnn02bNg3ZuP/++7lLQeQczLFQnCpVqlAE8ty5c2eKIMlZZ51F+KhRo+BIpLdmzZoMBC422mgjsVTTpk2p7fXXX3/KKadQE+7K3fnggw+oDxGQW8iVJkfuxM674oorqBh1UIVFRYgopUuYJcOKL6h/iMAAFNOIPwRxA7VC7INNOz/66KOUKBo+9NBDf5aBQmq1RaNGjaiMBhcjbs899yS8R48eS21lULQ1iUPlGzduTM64nrIdNQwdZYJyz0Bp3HjjjXvvvXeUpxwDQ4JfjE3Ud58+fTTVIMElnMj4NAw/QjDr2rRpIwuUmG+++WYw1ydmqFGNgtDgITny/eKLL7Zu3Zq/e+21F369ZPrrr7+Wz8RIuPPOOymaAa+cI/EwzJQPegHqkvXXt29fNJfGIamoNsquevXqqgCqStckJA5FkKRly5ZbbLEFmWsYOwSZ7Wk1t7agb0899VR+eQoZ8zvTXiZ/eUBjx44lDiZOMM5DuuAtkhx22GE8FOKgi0mOVAwcODAYGey4444iMPQjv++99x5KGaUPGWCzkxzxePnllzGP4JtYE37feOONE044AUPqgAMOID4kRyBJRADBBJJ6PvHEE2effXaezf61b9+etA0bNkSoNBxEWgwKaos6RoCpTO/evdu2bStHCjAWML8gNkT6wAMP1NQfMTNm58EN7dq1CzbxFawfyFy+lwy1KMPy8CSZVFjyr6yoyaBBg+TeKZDMEW8ayHCAYgnZeuutRZP0Bp0sR1CZxFQh4Q9IRaQYbF5ENiKjWONRNp+uO3XqtOuuu+oRyGSMFXP88digGAhdj3+AuOfbRDAmFYIo84dANAKjomLFiiGZlGeMcfHWW2/BQCiXXr16aWghysRkFH333Xdy1TW0gumC5557TsWhXPgdMmQIvEWSHXbYAQYKNsFCVowu8jzppJMYkBSqfAgUb620lzrSLORDZXC/qAl/GR6oHgaMYsqRCsaamKUUQUOCvTxASUFCjCK0kqrkSIMeS6uqX4EzzjgjJPNLpS1ldCWmPXf1Gp9nQXHHHHOM7iJ+PF8eGQ+dmiAnwbK65ppreKBHHHGEHA5+zz33XEIeeOABJRw2bBi/2267LeL3n5KsLeMMqgYSjn+D+1VsLzxW2XspUQJShL5WEhxrJI1wVDmyBGkV2usfUiGWHTt2VOaIK7lF5c7dL774gvoHGzj4alQSta5hhdOPG0G4ItCi6ISFxB+SDCtERkCuvWrFb6M3GFy0guRkWGAI1iKGyezZszVVQCpcTI0aWJYWif/EHOKSYpu0VGRKXGErV//+978TudgmOfQyibt646Vq4IzuvPPOceYtPTXq+OOxQTHQxRdfvO++++qagYSJetRRRyGUUtBVqlRBEDFX5bIQrtGCwYWhh5h27969RYsWiCNCqbEqXS+hz9o7XkYjQ5cIXJCcTLAfpXR22WWXb7/9lkEi8tDA23777UlYo0YNBrC0ocat6qOLHHPFoBOoiziYflqzR4gioIzk38BVVAYT+KKLLmJEKSHjGZNWUxaK7xB4EDLqS95YM9DDJ554oq553OSWnlniidD/+Ad6v41rG0zquEDdcxcfV/NCpOXRdO3aFT2OWpQyDan3jpdccokU4rx581ba+mmuUcdTp04lc0hOkjN8+HBcLsrK2twU4iHVCclRIpYWNlOwebMjjzxSlTz55JP5ffvtt6kGzvqDDz4oyiQH6okeJyFZ3XXXXTgfShKsaU8//TQEEKwPV9haA64nTJhAkrMNweRTL6Jkiglcp2U4ejm59iaGJAgwjaLfGFy6Jdnm7pZbbvnNN98EezFGQhry9ddfEx83EZ9SfkyhzV6oi6LAc0s+ED2sQc0FnYm7lh4USktvN2jQIFj/++KdMke5ZyCNan4RpmrVqjGusMg0MBjbxx57rKazDz300BzDQQcdpAuiQQwTJ07kGop66qmn+Iu1iNRCXTn2ioVByJiZNWuWlMVDDz2kOb3TTz+dX7hk1KhRDCRSMYZhFAL/9re/EXPo0KFkst9++2mMqUQGQ/v27Rmi9evXh5kIwUNShmir8ePHU9wjjzxy++23U9tglHbhhReiMqgqcfbcc09+0TLNmjXbZpttaOnhhx9OVgw/Kok5/KtV7QaMq666qmTQGuNPf/qTHpwsboybTLL0K9jbF54Xd2+99Vb+NmnShCey3XbbYfs3atQIx5RbH3zwAXF23HFHHi7PHQELNvvKLf7mJE6wSsHOqFWrFuoYyUGccJUQs5Csdrn++uuJQ27Y+MG0Nh4SItenTx9U6ujRo5VJ3bp1qRiqvF+/ftSHEISW+M8//7zqo8ozXvbaay81M2MvFAHOvfQ1lpxC9CY1JLNehODt3X333TLUGjZs2K5du6OPPhr5z7HxQq3w7aIMQx577LFHMIZgMMKRr7322m233caQufzyy4NRAs7WDjvskG8vkDTu6Lq4mq6BARdNn0nsvffeI0aMgJ/oK0VQB6qlOTZnwIOgzs8880yODauWLVvOnDkTb1UNZ7wo5rvvvivTgQrIPXWUCco9A2E8at5A1lYJPyA/+YZA1iIjBKKSvVlo88LZ1NIjJZHHI7tMkNWpEK4Vf5Ft8KMIGZs6L+HLa2IkJINEr4WC5aDBIMR3DIpTZO/PpfL0S7laZKX4OGfLbOmqQrQkwb2fn4UeXMnQtUec7dG1KEFPU49SqyWjRa+/K2wLJcRA8REYwuXXkpbnjq0TTK1LbnGV9K5I88YkRJ8W2IZSK+wlisrSq5ECWwAdp5JUripAzuSm952IUJ5B9ZdAquaa4NLK/pCaaSw0Vy/Kf9ZcfwrSYImBuohQfH6pZ5RhIAaKcZQw16DAOKBUN3osNlDjOiRNDsnrHNLuvvvucl/iKFDbQ1I3+UMrbMmrxriyCknzyVM5FNrCd91y/PEo9wwUTGqRV4mp5EzSnDEEG2YrbC5ew7LAEBkiJJ/sZW0RXTDpJKYIgFtRdsVDKi6Yiin8ub1MMvb5RaGh2FaCKi3xtSJouW1wELmQv8SPwz7XtoBT2pindErUC+RDNIw7xeFWmtUcIZGE2P+/AgW2ojJ2bNRTxbZ8OSRiJihESCtoPTJNKynkyCOPxFnHO1c4jxKzHSMdL0dzYplkizalLbS5I/KHWkQnCgmpyahCm2/URQwPJlor7Su0KFpRF1MfLcbjgoTFBg0NRSiyTRaCcaFapHDZfLpQZZRDrq1EV7mSYX3nhE8jytH4KjDuVIbRJlOqVbb1VMbsOf1dkqzf0TrydH2Q+fjiSmOfMbXKlsKrvUReagvhiBydKuWsJRixAo4yxIbAQA6Hw+Eoj3AGcjgcDkfZwBnI4XA4HGUDZyCHw+FwlA2cgRyOn0BLVBYtWqQVzJ999lnG9q4NP11uoHf7Wfs0p2vXrgW2dkvRuGjVqhUJSX7dddctXrx4q622uvTSSy+55BJtZECqPn36cPeyyy7TYpYxY8bwt0aNGm3atOnevXunTp2WLl2aZ1sJFBcXa8VafG0eFyPofb7ypGi9XSef3XfffezYsbfddltILZegRVSsbt268dMlNWep7RFXZBs6KKbe8FMrrZFRWQsWLNC11iPEdRlagKDeoIaKnLHlncWpZSBEuPDCC3Udofi5tsNegwYNvvjiC60dj9B694033pho+tYix75q0MoOLTRQTO1xR4gqX/zTDSzS0HKMc889l9wqVqxIo1bZNha6m2ML5adPnx5X/VDQ5MmTGzVqtOuuuz7++OOtW7cm57g0Mf3r+BVwBnI4fgKUCwpUioa/sMJrr70WTHOlFU28/r//+z/UFn/jarf99tsP+tH1RhtttMq+upeO0yI3MUqu7Zdz+OGHQyFS6M8995yyRclqTTbhcbdN6XQFBlt1PWvWrKg6VYEKFSpovSVFaNefYAvJyG327NminBz7ZlPLw/RL9SZOnKjI0uAh1cCoi9UhOj0L1U8RIj8tgSu0HUu14C0k7HjOOefoujg5KLI0qE+xLVuPK9Qj9EFVsS0+3GuvvXgulK4OgVC1MjAka/+W2r5Bwcj1l+gHzJw5M1iSUaNGHXnkke3atROj8PvPf/5TH30rQ2Veu3btCRMmhKTbqY+4XBGoth6K49fBGcjh+C/iQmGpOZTscccdN2TIEAWmGShrS/NRQM8++6w+Q44RatasmWPfDst+z7FvWt966y38G/kZUm3alGybbbbB8JfGfOyxx8iwc+fOcheaNm2aY1+qVqlSBReq2LbDIFuty7/gggv4xTMYPXq0FCIqfvvttyfbOXPmcAt9WrVqVcx89Ok777wj4gm2GQfx9ZkzkeEtWPa9996jkg8//DD2/tlnn51jX5h269ZNW3yKY7beemvtvyCvZd9997366qu50CZAXOy9996Ui47mAq1NKvwMiqM5b7/99sknn1xCWctxISH8Jy6888470xGGDh2qat9+++0KiUx2xRVXVK5cmTbyIOBauoVWK/KTTz5Jt+gUldIQ/VPPDz/8kNwgmKwdfkHgMcccE7efV+S77rpLm5hkk5XutAveJXM6cMSIEWpR2jl2rBWcgRyOnwf6EW2LhopTT2noazCcGJTX1KlTUV44H4pZv3796FLk2KyRPIO2bdumcxDJQQa77bZbMJ344osvBttWR7shLLDzGuAA7YKDdlY1pGfhtjFjxuQnH4pm7YMzuOHmm2/m1tFHH61StNsTKrVLly7FdghI9erVMf+l8YmvL5NC8rkPfEYrPv30U6iROj/44IOQH+H/+te/FKdSpUr8dujQ4f7774dj4DY5avAQdejevfsS24NODSey6DZrG4KooIgVtsEE7PvII49AIS1btoyTe8Inn3wCAYjC9X3PKoMmEsH777+vjRu0I1GwQ1LU4ZFxfxbkhoMVbLMJhZxlO+MpZ3VpsK5u3rz5YttwNiROD50WK1Cc+lrZ8SuwuofkcPz/DBSx1HS+7axRaJ9epiNwF12vXXa0S9tK+/yzNAMVG8QrEagzcpAnpK3V+vTpIyVOTJnhL7zwQp06dXLtXQuRd9xxx48//hilrAk3FVdgx/8U2cYKRbZ/QbBtqHbffffiZFvbYMRWbHuykVC7goobVtomuXppRAR9QDpr1qydd96ZOP369YM49ck2nDRs2DBlSKHaCBV357rrrgv2WbT6Bz/p3XffLcFAoF27diK5iCKDAskQrtVBFRE4ZOSDfyYS0kfc+baHKcS/yqY38czEN8U2WcdfeYRxW8WfRWQgIp9xxhnkcNVVV0VuE6lQJVyiXXfdVc+iwPbT0/uzG264gZhir2KbQvxJ7o41hjOQw/HzeOKJJzDnZ8+ejYuz1DbIKaFAa9SoscJOSUAP4qYcccQRilOagbK2YKGEDyTOEMmNGzeuZs2a+ECEPProo9o8F85r1KhRjC/VP3PmTCgka3tLo4ULbTe2QttKgLv77LNPsK0WCNEJhyhKqeZbbrklmBqlIDSmdi+FbO69915sf7yNJk2aEDJt2jQiz5gxY/vtt+fvM88806pVq8W2jS95TpkyRbqeW4ccckj//v1VsdNOOy39kknMV5qBdJEGRR933HEZW/pB/tq6PmLs2LGRQbnAjQsJZep9FQm1zaiiFdmmqOKPElmVgBhohW13RIccddRRwYhH+SgHtahatWoTJkzI2M7chOudULBJVHLARSaHeDqUY23hDORw/Bea6wc9e/askGCvvfZCGaHp4nsgNHKvXr2wnfX+AJ2Ir4DKGzJkiCagLrrooowhzg6h7DTbBj3ISL/88st1GF0whUgO3bp1oyA0Pmo02F6ouvvDDz9w69RTT6V6jRs3zrHDdfjFQ1JWIXmngl/y6quvoisbNmw4fPjwYMekdujQ4bvvvoMA8E6effZZWIGGwEza5PSkk06i/tdcc81HH300cuRIrV+49dZbYTiKa9asGSqYkPbt29O05s2bU+5jjz0W7M08zQx2LtdiA634y1/+Av3QBKLhdR144IFwmJb21atXj1sDBgzAq1Cd1Z/0m87iwsfq27fvjwbxKwlz7KQ+MocpuYYXx4wZA5vCzfDBlltuCVm+/vrr3KIVuG7a0ptOJoQ+p+voEzpku+22GzFihMoVwZx//vn4anTgXXfd9fjjj3ORZ/udw7LcxYMMxtB0C1z+wAMPkNvVV18tPy/HDhS//fbb33//fa111HIGfyG0tnAGcjj+i7i0LD3hlmcbbmLn5iXn06DXIhstWLAAJZhnJ8IRDVse61g6LmLOnDnyUUKyY2n8G5KdNwkhIepMDtPPzvtxK9+gvxSn/TdV7WXJaYr8an0dOavCZEUlM7a39/jx4xUnnj+UVp0qOs/2VSu2Nc1wmxqr3/Q6sZDaPm6lndKbsV3dIi/qxVi+rXgOyft8rSWDLcT3S+1w1WD1V+nKP+4cqt8YJwYKWjSoTgupB6eLYpulVOl6g6W7ymeR7S+sHHIN2lU2mJGhi5C8IVPfaklhvu32rf3lxP3BSnQGWls4Azkc/4UUU75tFPtvF8ag4zmy9jpnpS1aQ78TQbqSuyE5CEdKMGsbXaNDUU/T7KC2qKTyDME4bJkdcStW0zrmrG24SSrd4u9KO61qmW2aToj2ydULCbQwpeTaZ0CKrPooH7GXpvgoa6Ud9646CGppSLR5/BuMadQQoOnEYjucVDq9yL4cUm5SzbHVBGqlGR0Imy618xVDsvxMZPb888+LD5bZeeGKrAi6Xp7srp2xI4lDsmAh1w6rzSab2Yek5nk2CSmeU0Ld4poK6DUbfzt27EhaitZq7JCsdCdP7IP0FCvhRcku+xmbfKNoqkpMFU3kuGFxnm2FrhrqljJxrCGcgRyO/yKqvGJb4xS1eV5ysoCUphhCGj/a+3nmBuEqTZ8+XflI1UonklA2fsZ8C5S4bHxBmaPgViXfl0ito1VlWad9jpCY9pEvYzi10t/C5BAQctZbCmnwPFvNlbHt27O2obWyJaTAlqXpVmyUchYfq1HFtvO0+id6NooQrGdU/1W2TbUaG7PC24gtJdvofOTbYakxWjbZhD4kJKdlDqqt+jNrBkE6lWgjk3hRAtwWP5BabAcCxRoqN56L+jz6VapV/BuboIti2/M7/ewEmQUlAh3/E85ADofD4SgbOAM5HA6Ho2zgDORwOByOsoEzkMPhcDjKBs5ADofD4SgbOAM5HA6Ho2zgDORwOByOsoEzkMPhcDjKBs5ADofD4SgbOAM5HA6Ho2zgDORwOByOsoEzkMPhcDjKBs5ADofD4SgbOAM5HA6Ho2zgDORwOByOsoEzkMPhcDjKBuWegZYvX15sxyPqrKo8O1BZJ+xOnjy5ZOxfQInjI0tjyZIluYZgJy7rxKqioqLSRyJSE+7Onz9fx3mF5PAxnd+lw8FC6ixhcvtPSsf6Bx5TPKmsNHSgXLBj2XRSqs4kDcm5ahFRwBCPBQsWBDvbe+bMmToMrfRxZ6tBJjmtNVhCCT+SKUFKH86GcJK/4sdAXZNq6dKlMfB/Igp8SNWWtmtElGhsRJGdphqsoxQS+6cE4nAgc/pKf2OgQEN01hzhqnzWkI6ztqD+cQgX2kHgOt+PsnRLB+UxlrN2Xi23pk6dqicYrIeJoCSOX4dyz0ATJkxA0KtWrZqTk7P55pvXqlWrefPmP/zww7fffosYVatWrWSCUmAgPfXUU5deemnJGwnIuXLlyvzWrFnzmGOOSY/GEqly7bBkLurWrRvPmY8HLIbkOMs333yzQoUK5513XvipynCsVxgzZszZZ59dMjSFZ555pmHDhvXr1//iiy/QiaeccgpCMnv27J/VyETo3bv3lf+PvfOOt6rG2vARkN57r4oNUERsIIoD9oIVBMuAiIpiFws27L2hgDqoo2BBsSGgCAoKCohUUbp0EEGpl1tPvsf1zo6bc4EB1O8Ck/eP89snO1lZyU7Wm5VkZ193nYu+nUqTIO0FF1zgP1S6PcDq0WbmzJlTpUqVhGHvvffmN8s+Sq1PuArwYqYhlvp3nW+44QaRUzz8vwLJ8+bNo92SF92K5k134G/p0qX9N8hTQC5EbtOmDXlBG+Trh2W5QZ8V5TRq1GifffYZPnx47969/d37779/r732KlSoUK9evfhLfyRrjfZc1Ll2DtSbqhEjwF9ITjT56aefUswzzzwzwz4QTgj1XLRoUWLyF01kFpwRof/KeMCOYrdnINp0tn0wuEiRIvq4L02qYMGCzr7smxp7S1Dy3N6Mx8SJE2lt9GRaHp2E6xYtWjgbNKXYGrpESmfo2rWrWMeP1zR869Onz9lnn+2sxcfjB+w64MEx4NCXsHNj0KBBd911FwOd+FCdtsHzpQ2kjN+dWTogl52/TZo0ockp2tay2CLUUBGFiYQDvHtByyfrOK/AGWqNuRmRVDBlSuA2IA1FZiVLlvzpp59Q49JLL9WnqbfWdwgfMmTIP/7xDzoOnTHHkBopQpZ9Y5sKhJ6pFvoFrOPvcit//vxLlizx3iTeku9TfwYSWK9ePbL2fxF72mmnvfrqqy6qcMo+cuRIH+ewww7TBWqguYYUATuB3Z6BPPLlywcbabQiBvryyy+PPPJI3T344INbtWp17bXX0i3PO+88YrZs2ZK7al49evRo37493WPw4MGMv/BRnLU5NccpU6Yw/vIZ4XWRF22OYdqVV14pJ2bo0KHly5f/9ttv6e0MiBo2bEggA14S0mPp8JiG2rVrN2jQALH8hYEuvvhiLzPgLwctAQq5++67U2/sCHBrUoMiLFq0iDFynDxoVFgojBce+SuvvEIEWhemDT9p2bJlPPR77723U6dOxGQEXa5cOZIvXbqUETdtr2nTprQczPQLL7yAhGOPPRY3muS0NAb7zz33nBz6gQMH+uzGjBlDO/cMJOOOR4UPodk5Oe7k2LdvXy4eeOCBCRMm3HbbbXLsaKtVq1Y95JBDMOuoisGltZ988sk4SZJGsyfChRde6HMUcAVgIMoyf/58+TTqRO3ataNcN998szN6GD16ND3iwQcfbNu2rTNtGY3xUGj5uE04cJ9//rmXSXYUBAWKFy/OBX/pL4888oi4k75GL0M4XY+8atWqxV9ubYxQsWJF9Tg4mJqvXr36V199xS+3BgwYQD18/PHHW3Q0qWr6I79UGlk/9dRTSKbZvPPOO9z997//LZJT3WokygUjDxdRJjqj0vnnn88IGDPibOB7yimnYGdOP/30jh07Eu3QQw+lDSxcuNBFLB7gsUcxkGZyzzjjDFqkAmkxtB4/V7bvvvvSZ2AF2hZ/6UUKv++++2g0XNCSaFXYCxfNmNOIPQNlG5zlRQ+hq9Bv+VUEmhpdTv2HCM76AwqIF+EhCcRmcREY6O8GTyr+HHcO22AgMG/ePB70QQcdpJEKRgdKwDUhawbshJx55pnkznCeZgDT9OrVC7KRRYNOaEJY/4suuui9996jkcBbNOAFCxbgV/GXRgtnELNChQr8IvPRRx+Nl2XSpElFixZ1ZvK0UMHQ6uWXX3bmpsBt3tgRQaaTdnj77bd36dLF2URWjq2sSAgNGAvLRaVKlUhIs1ff4Tdlvo74ZP3++++7yKEnWvfu3d9++21nPY4uQCkYb8FDRxxxROvWrRFI5WCOUYC6wli7aCpSiF/DuI0bN8YN0myY6pZfJM+dO7dUqVLOyN4nxBF05rDWqFGDHEkIR2o2UqWmx2lk4HLN1yUjBoIhfv75ZyoBgaRFFALjDMTv5MmTy5Yti9EYMWKEMy4h5vLlyxlkqKVRWNU5j5JmIAVmzZoFRXlTE5CCPYqBaLIaEtK71CboijkGhl20bPoSTYRmQfPiAscl3VaGGWPSPWgo119/PUMtdVHNkNDzU3wgZ51Eg18Yy9mqsrwueg6OV5atSzmb2iYvfjVIRIc333zT2fA5MNDfDf/4dmjJPQXbYCAtyGOwaHI4NPylLcErGqPI5AGaE00Ci0Z7wxc599xziUY4Ic4oAQnPP/88Q/WEzeDRRDUxyzAc201b4q68lt69e8dH0FOnTtUyp7bG4JdgpmnJ48ePxyjT5DYYpKraPI2WCPLDnBlKPJWErSGJeCiLrLZYhwg4BymThESAOPklI78Iz8XTTz/dsmXLypUrUyI6iKwzpdDYDlx++eVkgTL0SiXxMl0uboDAqCI/54YocoRK6URYfPV0pFFqwuVKnn322VQU2qp7ogbekqbiCZHbFM/CxRgINwV98FqcrTk5Uy/OQPRinDb8qi+++ELjS1iW6qWiqDokU+HogCPobKQ7ffp0UlEbWbZfSRN6W/TD/sexRzEQzY52Q5u75pprGFdyjWftohHTt99+S2OlrRBI98BCjRo1ilZCNPgA07DJ9r04a/1qXs7aqGcgNaArrrhCvZS0MJCS3HDDDYzOGKU6m5RgCEwPwaAwHJMC6nVLDTTKwED/D9DgI261dxTbYCDskQYWziZkbrrpJp64bF/S1jMIxynRJK3+PvPMM5deeqni49kkbQ7nhBNOeOutt2iNNGCN3MVq2CxuKTlM8OSTTyrhf7J3DgKgdW2yzZ/rDXjkAwcOpLyooTiefWmQEv7666/TaIkjMypfR0Ml9EGUH2xpFFWzZk2svEIEPJjvvvuOURRJnn322U22/nTBBRdANnQlbDRKInzkyJH0RFylDh06KGHnzp01c6Xa8OzijGCcdRw8P66T5q8omkAPwveaNm0amh9wwAEffPCB/BJJo2hYf6hOmxcoggreoEGDHFuTQ2fixHMUPAMRE93o4DfeeCMPnYKQKs5ApJ0wYULC/EJcMTgeKqX2UEx9XITav39/ArEw8+fPJ6G8MbKA+KnbrLBilAt7AgPxpDXfNWfOHBrKXXfdlbDhpLNGjMVnLPnYY4/RHxirOpuFf/HFF7lo27YtTOPMfWZgxTW3aFjdunVL2oZXjctuueUWBpuzZ8/G12Ec1717d58vvZSWN3PmzIShWrVqF154IW0OOfjsSGjatOlLL73kbBSGSmeddRajTlrkJZdcctxxx7nt2AgesHMQ8fC8Um9sN3j6Rx11FE9NBnG//faL3x0xYgRP/I033qDBHHjggYqD7evVqxcNANNDa8QmYqkxwfx9+OGHGeXEnSRM0sKFC9u3bw8tQTaMYHr27Dl27FisFRG0OCSDRZvRTLIKJacEow+vzJgxQ0TIb6tWrXDfcQUQjr9FIK4VAx0sKUSimToyQltn8wSM3yEt3HfUQENtM0vYxBFlVwTsPgQpWnVGFRThnnvuUaZELl++PF3smGOOufLKK+fNm4fx1foNQy6q6PjjjycOIzMcu4oVKyIWlbhFpSEB70GrQenRrjYijxkzBn0OOuigr776ytm20mHDhlFX5Nu1a1eMOF0G/ibmfffd54zXhwwZ8vbbbx9++OHI/+STT7gLl1Dz8clwLnB0tMSLI+Ui+nFGb1gGOIx86afqkv369WMAwTUOH/Hp+z169KCWtOv91ltvTdjm2MWLF9MGNAWCfPKlIFWrVr3zzjtVnMGDB3NBx1+2bBmVoOnZAI89gYE0+siyJURxRrYhJRoRaAEassVnD5w5N9m2gyDD9vbQ3xgBqfPn2JsBXoh/FUAz2rRgGi7x8c0VjV6hrPnlLrTnJzG0+yjN4KL1Vd0K+MuREXuZI/XeDkJDYOR4p0fw41nagEY8+s0yONty5h+xVjVoEjQtAjVLLGTborouZOhJqLxoPOQ7ceLEHHPWvaWWKG3EkhklYbw5ee9HAgVlJAmkIj7jKl8/vlOQuzKSQDkEuiWtYBpSEU4ENPQUSKDPN15A2fT4g6AnEpNweFcaqgbkzCXt5RvNIiTNU6T2UJhKIMT3QQ9JSLOtquq/zroquci7UpH1CPxDUSopTxbEJyFxFKIk66MXwlRSZYduvtr1UHTtm4fsibo5kkmoka5PFeCx2zOQKMdFExSeXTRNvM7grCXRFHxkNSZNdkM8DJdkGkQbzhoW7UwetIvMmSJIyIZo3x2BDRs2ZADorGd+/PHHUiAZ7VLNiDbdEh+B0ke2RtcBfweoXlX7Ts97aADhomkxFzMxQpbNKaXHtuDLNjlrlkrlWYELAv2rMzQAGUSSS8NM2+7vrFl6zqtevTrjaL8FThG8zExbDHeRcUdb2c14u8oyp4FoIjOlzYz2eXrlvcxN9oplhr115GI7uXUhIlQI/Ke0yg75kulMzyxb//DJc2zXg54IamTa3Nf1118vGlBnIdAvmjrb2SFRiuNtt+czIvg3LoijbQj666xEvxjwbNR/ffgdd9yh5iG6wmgQwXdbXxUuNpYVeYhvKAu5S2A8siCZ/PJ8lXaNbdCP258Aj92egfIc8eEPzS7uMAUE/Elg6eJWNSBgD0NgoD8L76e7aJwbSCjgL4Ec5dyj7ICAPQaBgf4CxG0E1/H57oCAnUaWzfKlhgYE7EEIDBQQ8Af8Iocu1qxZk7KMpNn/pG2V1GpKjm0Ljp+Nlmnwf3do9l9+j4tWQVxsT8GfQZzMpI9fodk2/AYB/96rP8BNArexvLF69WqNxpK25Km1ECpK2woyo2W2pK2lrVy5Ms0OA11jp9spC63XasFMMeMVG7AHIDBQQMAfELVkGaZNm+ZyHV6u3VnZdiK1jLh+sYzxfQp6QXUn1gUz7TwCFy3ve+P754H1Txo22dmJqbe3BL9xjqKJDGARFQ3C4FqB295QI4LRPoWk7ReAYFR7oq4Ntq1OtbcqOu1NG95EYKoE8d92EmfA7oLAQAEBfyC+9PLWW2/ly5dv8uTJKXFkFosZsmyTLjRTrlw5vRO2YMGCypUrI6RTp056DWWHjCZGv0iRIkggbYUKFYYPH54aY6egExzatm0rXly4cOHWHJc4VqxY0a5dOzQ5/fTTJ02apP1gLvKiWrZsmT9//m7duj300EOpKQ1ipq5duyKhUqVKztQQv3711VeFCxcuVKgQf6UScerUqcPvQQcdNG7cOBflAjMdcsghRKYa/X62gD0GgYECAv4AdKLpr7POOsvZ7BM2UYd1ZkSn9HuUKVMGEvr1119lVc8880w8pDR7UUysQ4Qse03NmTlOxqbXkrb/WCE+UHIQUrBgQU3rkfsZZ5yhaEl7SwZWkBraDL3B3pvZYCfEyyNB7C+//LJs2bKc6DwIv2VZdzPtYCpl5LdHuy0d0f3GG2/IIyTrDh068CsNN9pJCs7mKvERH3/8cRdNyqUg03ZdwzfNmjVTiNi9S5cuOiVEqTLt5SSod9GiRRSHi2OOOYZi4mmpCHvttZeqdHuIM2A3QmCggIA/4DeSLF68WNb2oosuGjx4sAxffBEC280QfsCAAeXLl0+3dzNPOOEETSUdccQRcAAWU+e1HH/88SVKlMBkc/fUU08tXrw4fhXW/7nnnitatOiUKVMgqhw7e1ScwS1CdJQyw3/ZelyrqlWr6iQnbpHXK3YINH+RBmNh09Fh/vz5OqO9WrVqV1xxBW4cSr722mtoO3HixDZt2uiANXTARUPJk046ib/c+sW+cJMyOzd37tzGjRu76DWDLNvqKUI94IADWrdurbrS+/+KlsIQnoFgZaKpfvTyjcolBhJHUl0//vgj12Squ9OnTy9btixqBwbaUxEYKCAgFdhr2UosLBbcmdFMGePrLDUumjdvjpuCdT7ttNOcmUiSQGC4FKVLl8YEM5x3ZmoV39kZhljkmTNnFi5cWPNj999/f3zLQ8LOaiMtRvmZZ57xPkfCDjbEYdK5Mj6yftfbG9P6ixo6HS7DPhNH7rgXp59+uhwdnU4Nnz377LNeQsqeC+HII49EW9jOxQhYFAIJkcV7772Hp+K9tBQO8wzkorNwKPiMGTNcdO6c94GcOTo//PCDs3Oz+vXrt8k+w0OhKEtgoD0VgYECAjbDRvv4tN/z5sMJTDF/JUuWhKKgkOeff/7777/H13E2nyaewKriasj6a139rLPOWrdunThA804JO5eav8cee2yWfeRUkjHBeDOrV6/G/moFnt8aNWrUqlVLvhEUggTdgg9wZcqVKzd79mzPVXHC42KtnZ1zySWXiFl1YBpx+vbt26xZM9n3DbmOHfKYNWsWcRACLyZtL4OLyGDevHko5hOm8LRnIC5g6A4dOlBMf2ZaSnxCKIL/C4vzVwwdGGhPRWCggIA/kLIH+tprr02zL93piwnZdtiX/CHNI8ksYpoxkTpqFgvrT1KHMKZPny4vir84NL8fEmXnRWn3V5kyZbTzGOu8bNkyTWo5M7g6882ZzcXuE0I03Ai8hDlz5iTsUwXpdqIPzgRcVbNmzQULFpCkVKlSmXbAj3eGxILcat++vdaQpNIVV1wxfPhwfWrB2ZazlIWud99916t06qmnKo6zerj77rvFOugG0YoX10WndLvoNCDucjFq1CgJISNkauEqf/78mvrzvJuw01rX2sfFnU02TpgwQUdnEVnHKubYlm63FY8tYLdDYKCAgC0A50CLN9h3fZKZkb4MtJ+MglHgCb3p4qJBPfa3YMGCMtxaB8KbqVatGvb0gQcegEgKFChATMzoZ599tt9++yENeqtdu7azk6cx7sQngj7EqU3M2H1EcatSpUr6PBpyyBTXZIN9mPXrr7+GVIYNG7Z06VKpIXpzxgo4TNAbGR111FFrDSR/6KGHTjzxxKuuumrSpEkJ+85Cnz596tWrp6IJQ4cOPeWUU6C6Tz75JGHfz27YsOHHH3+MJnhRzZs3R+YHH3zw0Ucfpdt3turUqUO+VatWHTt2rBhCbNSlSxd04xa59O/fH1IZPHgwFauNGy1atKCMMCtF0HHXaChqJ1PKizQubr31VjSBaLVjO65nwO6LwEABAX9AO4NdtBSEVcVFcDailxuUY9vPFFnjccylnBUdq+xfjtGCjdv8OFECNaiP70/z9hSfQE6Gn+mSo6Mcseno4N8QwnwTn2h+f5ozlZSpf4dGgdJBv6I073n4LXDe1fOgEuR5eEgrFzkuImPtTfB3CaxQoYKzV6nW2t5C0QmZ5tiGC0XmrtdKHqGzjze6mCfqs1Pt+YwyYmeeBuzWCAwUEBDwO6M89dRT8U8q7DTuvvvulNm8gICtITBQQMD/OjxhaNn/L4Hm3wICto3AQAEB/+vw2wf+KqTM5gUEbA2BgQICtoqUt1tctDKRY6eRrlmzJjs7W7ZbX4dLT09ft26dliiyDM5WaDbY0WebS9oy/FJNPFAv3Gi5KP6bZm+JJu1ja7gvWohK2tlr8eQ7BJTXkkzKan92dIybNMm9DKMlNB+esm36l19+UQ1ovWqTnRHnTFp27HOi8SQpQKsUmZKg+l8XfVVWy2MutgZGjtJZyaUhd1OkBeQJAgMFBGwZ2XYgTYqp3RCdf5NuZ2tmGLhYFx2643ciyJ5yFz6Qhc1ttXPD2/34VgW/BdmZkE3R53oVeY19FxiWkgnOzMz0mwt2GikukXYcKGuFKC+PdPtyaI59RVshW3SqUl45Io6PL9pIERvHxuir9qpzBWZEHz+l2nWhSpYTlm5nVehC8dOil7r8ZoeAvEVgoICArSK3GdWuLdlNWTdZtA32MVOMoIz1smXLsuwMG1C9enXC4SFvbbcBSEWbx+Ij9Bw7C4ffRx99tHPnzhCMQmRziY9hJXexoF4w2um9APJRatWqFS+7t+D9+/fv1q2bFPB3BXKXC6jrlIk4cQYK64LKWbJkidjCFxadt0bSfge8ByWV36mnoFeggPd4FC3ToDjxXzBnzpz/yArIOwQGCgjYMhKJRJkyZfQykIdsMUZtxIgRelslx3YYY3PLlSunzcQuWtKX07ApOqh0exAnsHh4th2y0Ldv344dO2baQQOaZerevXvhwoWT9gGeDh061K1b10WOWjz5jgIaSzH6OTadlWnH1lGi3D7EAw880KZNG1ghX758t99+e4oCcANpdcqcMw3BtddeW6lSJcIHDRrkKzOeKgVnn332XnvtpXMZXOTQJOzEBxftXHf2jFA1wzbTJ+3TTYTorIr333+f69dff/3oo4/2LBWQhwgMFBCwGTLs0DNM2/fff++i90xdrnURULly5WLFil199dWym61atXLREFv0oKOdvbEWbeivn6xzxjr+7+rVqwsWLLhixQotbEiOM6tKwhdeeOHiiy+WcZcz8fXXX8NAXGD0f/zxRxf5ZGI+OUnyLdbZm7Oo5w8h1d1sW8ribpZhU/SCkbM3ZF2kKtc6rUBapdRGenTSqLOy33333V5zj0aNGhHHvwYEpkyZUqRIETF0mh3ioLMVciPbphzHjBkDeUBCUokktWvXLlu2bDwmRUizQ5WOO+44ajLuyUGNc+fOlVfEs7vjjjti6QLyBoGBAgL+QIpthQ/mz5/vjDxybPeBv5VtZ4AyysbMQQOLFy+GgWRbTz31VNlTTDZOCcaOwHPOOYeQHj16YGSxoY899tinn36K9cRWTp06FeGXXHKJPgmRP39+ZdGzZ09njNKkSZOuXbsS85VXXvEMhKmFDL788svSpUvjCX3zzTdJ2xzhjJzQigvUIwv4jPCaNWvOt9MW8M9Q6a677po9e/YBBxzw1Vdf4XwcddRRKCZ9Dj/8cJKTloIQ/6233sJwFyhQgCz4e9lll7nYBm4BfoIeuPvaa6/pbpxiFcJvnz594CEXzfUtWLCAwspThMj33nvv3LwlqObHjh3LrxhXIW+++Sa8EnfXRMCwLJVPTK08qa6o9u+++w5V8ZYSdvarTxWQVwgMFBCwGbTEglGbMGFCwrAp+hB1fI5ogx2Hw4U/V6158+YZtu9g2rRpDL3r16+vlfBy5crpQ6sNGjTQ/gKdWg2KFy9O8hdffFEWWXIwypo+wkSSCyz4+OOPX3rppdx69tlnPQMlbSEEN4JULVq0UIiL1q4kyl+gGAzExa233ipOJUeYCUq76KKLHnzwQR3dhj7kSHlhIFEIIfheKiz5omr79u3lI0q+wF+UwbjXqlVL5+PpMFYPkvgvHm20r9JRM99++61qGFA5KJlyBIOHOAYlyahjx46aiLvqqqtcdMpqHDyCY489FmldunQ5//zz+SsSqlq1KpUALUFFOtwoIM8RGCggIBU50d4zxtFt27Z96qmndJSOD19nW66hCg2x+YVvZHmJo+Pg9tlnH8b4LraqD/Fojq5EiRLZBh3vhvDXX3/dRWwhfoK0fvrpp3T7vjXEgw/Ede/evbt165YRnf2DZwNNImT69Omk1VcP0JDw8uXLW1H+I1OcmrDvkIoFYT6EfPzxx6eccgpsUbRoUfSpXr269jVQBHSGKigjtl5pEdurV69OnTppNk/yVTQyhU6cHaszZ84cVMowbIi2oVMbxIRN33777TJlyohRUFinuObY6asU3J+NrdMZknbyd4Z9VY/keDAKVKGoIoqga7Ev2VFdUKzo0FnxNctH1pRF8hHIQ0nYga1aMVKmAf//CAwUEPAHcmxbgTwSzQ7dddddMAHGV1ZS9lReiGzfBkO1atWKFSu2Lvr4wkb7SoK+8I3BJZwQRuvIIXKpUqW0sCFLjfV3NswniQiMQK0hSZMnnniCgT82FCrSd/AQQgQijx49OmHeiWwxDKGCyLJjx6Wk35+trOEPuWXvvPMOXgKKYd/Jbr/99lMxpYmLysg1rOlsGu2cc87xK1vptiUdJbH42gSRtD0RCfscn+LAZzAx7otYkAhFihQhMGlfbZB8gQqEvfzJQKJS1bwqfOzYsbqoXLmy3D5nGubYYX1i1kz7KIZGDOTSoUMH6n+jfXGDYuKeSnKbNm0gJCpho0GiAv7/ERgoIOAPYKl1FOk111yDaWvcuLEMMahUqRJWdaNt9nVm+DDKEI+P0L59e7kmJUuWvP322++7775DDz2UaJABv/guCQP2USGgYsWK/C5evFguAvQwZcqUIUOGYCt1tGjBggUvv/zyf//73w899NBaO9Oa+PhkyvHiiy+W/B49ekAqmNSihmHDhkESCEdIgwYN+IuXA48idvz48Tm2fyxhPhO/tWvX5i4X999//7333vvDDz9wXa5cOeQ0b968cOHC2kFQqFAhIighrhhUp2k9gdxfe+01kkOf8gWpJThy6tSpRx11FNSSMJqk9lq1apWwE8c7d+4saYBcTj311FWrVhEHVtAH9J577jnYztnGPDijS5cu1AZqfPjhh1pVyrDzvymUvMYmTZqIj8FLL70koiWJKq1KlSrwlu5WrVr14YcflgQet7acBOQJAgMFBATsGLLsIAb8J/ffDjLYCYjRxTGtW7d2sbeRAvY8BAYKCAjYMfh9bhs2bJDL+NdCrIYDl26fHUq9HbAHITBQQEDADiDHoGu/QWOzGH8O8n4gOb3eu3Tp0rBteg9GYKCAgIAdgJbBcuztKBwg/BW/L+4vQdLOKtWSW5qdspMaI2APQmCggICAgIC8QWCggICAgIC8QWCggICAgIC8QWCggICAgIC8QWCggICAgIC8QWCggICAgIC8QWCggICAgIC8QWCggICAgIC8QWCggICAgIC8QWCggICAgIC8QWCggICAgIC8QWCggICAgIC8QWCggICAgIC8wR7LQPqW5V/7bStkZmVlZRtS7/0J+I8x7yh+++03HWX/X7Fp06YNGzZszyn6GRkZOuqYyP76L4ROVl65cmXqjT0a+jyorqkBHSy9eZT/gj9ZYyhAA0gN/XNQ21u7du32tKttQz3LWfNLvRewR2OPZSC6B2161apVqTf+CtDrUoP+HLBH/qtf24/tpB9MDz0cnku9sSWsX7/eRV+l3M4kOwR9cOwv/7DmbgFvqUVCm9/8L+Ah8lB2NFUcZKqH+1cBfSCMnWi328COEnPA7o49loHoq8uXL08N/Ssg7yo19E9gO4lki9jOj3fBxEuWLPmvasu9w9h5lXbOOdsGfv31V9T43xzqUnB93zr1xn8DD4WEVNpOpBX+Dsqnbfzwww/uL6WNv7y9Bezi2BMYiJ65Zs2a0qVLc925c+dE4vdCYemcfcORgTzGV/Nms2bNuv76673VpltqUPnbb7+5qCMxSNeFXAcfzvXSpUvJ6K233rr44oux0UjGGSJE14pJRjLfGueSRb58+fh7991316lTh4vDDz9c2RFTF86IZLUBacpLF4LUWLhwIdIQS17Yo4ceeggNNarlrwqlYkqs1FAI0cQuqpbevXuXL19e8x5Ek4Fz5vQgf8SIEVyPGzeuffv2hMBeREC+d4mkD0NgkTHhyEfCRvukmKqFVMpLmDNnjvLil6L9hTZra6Cu0IqMdtqonXzyybSlrc1DIpm78+fPnzRpUv78+RVIpjxEZ5XD0xeXq4oI3HfffYnAtR6u2p6cQo2WCKfeVEvky19RNYG5C0IEFKhevToC//Wvf3H9008/SXj9+vWHDx/OIyMLTdXyBBGiHGnGSCNQnq6unXn2KKNpA4UQX83mwQcfRHllOm3aNLVD7/0gkHxVZLLjwmuuyUPCicAtkvNQ1FalDBkRUz2Lv5RCFeinGdSA4yB+gQIFvvnmm++//574jz76qMKpbRTDDtx6662aQC5cuPAbb7yhpqvsEI7aKE92SM40OGv5Unhrc5VImzp1Ktm1a9dOqhIfmfSR888/f9GiRaorLMyrr77K3WuuuaZly5ZU5mGHHUZH2ForCtjtGYjmTiOmncE9smtt27ZVq+IvBiJpUO+lWRcqVEiW0bc8Wgl9g47B3QULFigczJw50+einiPLDgNhm2A1NVZNcKUZaIi0QqkhOaQaP348F/fcc0+NGjWWLVvmot5FcjpDjgHJ2CD+amaDaEquTk4WslxSRn3yySef9APb9QYUkPnwvTfdQA+U5uoGvxkKFiyIWOQTOc1mLGFr9dLjjjvOU6PMARGoNDre3Llzk5uvrqk3yuggyleLAhcvXixThQTkcyvOjn8r9EBdVIc7AUp0zjnnpIZGGDhwYPfu3b1wWWoKmGXQYyUE2+pMB25580o44wk0FIVLAteE6BHoV0+cyFQ7Mqm6uH2kdJABMhWZi9GjR6tJlClThhpGmpq6Ggztys8KpEXfHuWh6GnGnST/0LmlHMka+bLRKjLCxUN0GZn7jbaWk2NLXBJOWtpeli2dKoJKhDSirbfBk1qCb29ly5ZVwngN5B5D3HbbbSSkDrlmKMavehYdsFSpUtS5lKcgKOlL7blWQzc/Re/rWb1YgSkgHGn16tWj47hogAtoIR9++KH36TE4aE5h77rrrkMPPVS9A91UnIDc2O0ZyFkDpX3gagwYMEAhPO999tmnQoUKtACa15gxYxi/MCBy1lHV5Z566qlRo0YxeqUBnXfeeXvvvffDDz8M6xQtWpTW8+233+61116SRktVP2R4NX36dDI644wzMAqfffYZjfuyyy475phjaPRIfuCBB+hLRYoUUUK1S/oA6vXs2fOQQw7x7hcdAC/k448/rlixokLUT+g/DBtPOOEEmPLOO+9EHxRTBC4YYZUsWRIhlOu1115Tz2T8iynEHjVt2lQxe/TogWU56aSTqlSpgrbIZKTmrKJkFp3VA0lQlfI+88wzxCevTHNfmjVrJnv30ksv3XvvvZdffjkDbZK0aNECUTNmzECHBg0aYObgGwI7derUr18/bs2bN89XS5cuXRgbZtk4nbSNGjWi/8PBjA+cGT6p+neDqkgN2m7w+C644II43cZBRfEEfSPBJPFcqExqgL+ff/45Y+Fhw4ZRjVdffTX1r5H7fffdhwWnIRGtefPmJL/99tsZs5MLFcgDorZlB4sXL04boCbLlSuHc/PBBx9Qk56unD1NRNF+Bg8ezDXKyGOjrYr5cM4wiAzGTznlFGc2lFEL4TVr1iScJkR8WiC33n33XRS++eabsbDoyTOiC4h+1FqQLz+vUqVK9COU//TTTxs3bqxA2tjs2bMpBU0ODQsZnn76aRTAFXPWqomglnDaaadRfJocXQlNnPUv9axLL71UcSg7BacqXLQkGQcFgajUy0TPG6LpCiIjAVLs2LHjd999pz7Fo6FP1apVi8iMU4844gjaOc8CCc8++yxP7corr3znnXcoEflubceHGPrggw9+/vnnsS055tXR8QmU0yNIW3550E2aNBHLBmwDewIDucgRoW/QsLCDmQbaIr/0UjowhgCbSLtRE6c9Ya/pLZMnT1Yvqlq1qjOjowjObLQcdjUj+ie2HgkvvvhimzZtCLn//vtp+iShvyk+VonIcIMGg1nRpD9xbrnllvr166s/83vuuefqgrR0FcwBIywZeg3N0Irk6EmJKB0ENnToUFq2hr3ceu6556QnzEQfo6QYAliE6xIlSmSbK6ayvPzyyxdeeCG6eY9KqZScjNSdzjzzTKlKX9WoUMlJhUAonJ5PDWsgiWLcRW16O1VHN4aurrjiCuI/9thjSl6sWLGff/4ZY6FKIBf0x6ZrmKzcd2WgLcyhwYdG8SkRKMXjjz9OPRx++OHOKhazK3OPkXLmp7pouoyGwfBZ3u2///1v6oFwHq4eCsb3vffek5ejaqeW1DIZV1100UXk9corr8SH0hpM9OnTR6Ny2E4NHmV4OijzwgsvOBvgk4uSkDuZ0oC7devmrGEceeSRXOy///5qbLRAxFIKHmXcd+QWZEmInjvKqFpovZSLB51hM+G0E5oZpSAyAsn61FNPJRrETITKlStj34nvC0hCmWz1LBc1OZhAf2k/ZKp+lGlTxNKHkN69exP5sMMOy462+alh63EcffTRhEu47o4cOVIjQnT76quvFHOTzZrWrVs3aWuTmjB30Qzbepu7dlaHiCLTatWqqQa4S0lhI+6+/vrrmugjhGhEICbGAarzCiejDZDeWwoQdnsG4pF7d57rcePG0YsY4jmzrc4MOoMdRt+ak6HRy9Fu3bq19/0BwzG6EI2YVigXWzZadkezEDRW0jJcwsooX8wrhkMdhnGc5vTffvttb2RlJsgah0Ytkr+bosUhL5/mi0xU2mBbnvjrlxbUJ/mFWdMNCsH0ZNtkDoPfHMPpp58O0+Be0AMZ6tIrGCATH2645JJLJE1lp5iyiWhCRuttBg8GSrNFC+wRv8ghjrr3WWeddccdd1AKZS2FqR/uwnlUHX+xCCeffLKz3gsnMaZOGFNi7Li46qqrnPVDTK0cU8n5+yDrk/wTG8BQnjqRDXLRyCAFSQOczShHj5LC0n6eeOIJRahduzZ+Bo+baPJfscIwEK4Ad2mZ8uAxi5qv06P5zVZT9GhwUPCJeVKMOfT4hE3RxCw0ILKh/SD2uuuuUzg5Mmb/8ssvEzaBJvNHKijt7LPPlhA9Yh4uylMEcdVbb72FZ68KFIiTsAFWpg3sXDT7zXWarfxhmkeMGJGIJhhoGzLiUDjlle3eb7/9xGp4z1JPouit6lkqOzRJdtQbTgmNUJ1UJSJczCQ7Tsuk7BCbiz0dapKeQpeUg0UuSEA+PWWDzZG2atXq4osvFqeKnOhBSovaabYupb+Ud5O5PiIzfnHlKUKHDh3Qh+FF0makafkaeqrs6jJU6aGHHpo04pE1UEMKDJSC3Z6BnM1oMaihEfB0aUA4KAzinI28smwHkTMK0VCRRkZDV4+iWZAKRqE9VahQQTHFDX5klx6tr9apUwcXnhY5duxYmmBO5E4pCfGRrH7y0UcfKdx3GGcuFD3QRe48Y0OGb87M3JAhQ7hYsmQJQ13GpDJk8JkaNGYIOeeff76fZGOk6WK+P2pstOm1Y445Zq0t6kA5SquxMDFReI3tmHDWV7Ns9C3dZDHR/5xzziE+CdGTC3qaLJezMbJYWXUoLpe5QSy9nRA8P/jPx0FnP/QGEyZMaNKkCcrAhb5O/lbIJMlGpN7bbmCInbGCX3z2tz788EPVpxoJPm62+Z3jx4/HAcq0pe+EuYlcaK4Vc0nNaxBz0kknOasrklDbPN+jjjpKkitVqrTOQBsg7aBBg9q2bUs0eMvn7swoy6jdeOON+J0usumZtlHFD9XV1JWEh0gImuOBqa1+//33GtdLDfQhAr6RCu4hyWoD8viJhoY8YuSjp3fckzbwShiJauxCNDoXESgXtUFdqYtl2HyD8lXPEqURh762aNEi4sAlmhZLRrs5Nhn82DHTZj50LfXottOmTSMX8sUCOBt1kfvxxx+PqmTaoEEDxUzYJAeB1IAYmpYsUWShEPlVisY1Y7sNtt+BSpg0aZIi8zSpDS2eCcSnPYgCnSmvJ5Vu8NEC3B7AQDQUBkrDhw9P2HCMgZiYQK1Z237uueceTGSpUqWcdRKaDs3lpptuIibN98cffyRc8yGIYmQ0ZcoUOT3qBs7aEC2PngNb1K9fn1uPPPJIy5YtaU94HvzFHydh//79ly9f3qlTJ/L9feRjE3HiIdou3Zu7slPOCJLcGX9h/fv164cEdaeHHnpI5sMZESJ2o61Xc2vYsGH16tVTqRnGTp06lSSkRRTl1bI5kUlCXhAVF5SIcPxC9QFZf4bM3EL44MGDNUNCcohHXZRqSbcR3+OPP443g0ll2Kh6QCsE0oE/+eQTdeCHH34YCek2YYWjiebNmzfn7xlnnEF19ezZkwqnNm6//fbRo0czyj7wwANV/L8b3jqn3thu4NHyrGXQ+du4ceP43ZEjR1IDuAu4NQ0bNhQry3e5/vrr9bdFixbYPqwwMTVf98orr2iQVLduXfmUtNgsm2XC/PE4cOKdje7xpBPmp9KcIDCqGjnaUuix0baoJG2vhyyjn+lV7uhGK+URMGCHwBiaEPnKK6/kSbmoMailiQDw0qZPn3711VfTeN58802fEa1dtIFDRny5DghPmGtOg1m8ePFxxx1HF2PwN3DgwISNXSAPzUbylwh4ipAfqpYtW1ZFJpzex7V6Fn4z3RBV+aWZ4c+hMGWkgWnbt1JpovL9999H/r777ouT52yfIbXnbIjJaC/DPDAKrr5JpnAGJaJ0asw8PjLlYTHyUw1ILKnoCAjnuTPwctb302zamezU5p11Xvoyt3r16kXBne2zpbMQjd7BI6C/I18tJ8sW5+gyyInPuwS4PYCBNsQWIf18S9zaqmfSbnDD02ymTnc1pMI4+r9AXUu3ZCg1+BVkVtIMGsuQhXLXBHfStgYpslpqfNT8q0FiNQMmab5R+i25qKG8NPKShuts39qmaO5Fu8Zz7OSCTJundtHUE10XCZLjN7Yp1XqDYhKe3JKLoG1F62z+XWN2lZGEmmbUBicSwtDqn9xCDfU91dgm2+lOppgeVUV890G8Wv4m+E0faVvZ3fRfkWabmHWhSvPG3VkF6gkKlFGPb60thKhCVOd6lNSV6hNjqnBVi7PnnmmbldU4c6IpXBL62ovv0syM9har8hUiRy3HXJOkvXgkab6dK61vbL/YXm0eGcMRFUSl09PfZN6w7Hi6TQNk2q5RF72z7KIZZl27aLnFN6dNBhc7zUEFWWtnKDAElF1O2tygqijd5p832TqKbLeUJxeNrrJtBjvbxknptslTSkoNVZqLNJFY6UPf951XtwhXb1LpVFFZ9g67eJ1ooi51MWWhbqvuQE36pu5iu+NUTETpIl6cdIOiBQi7PQOpManTxplDTrF8IB85bjLUh9VKkga6Cm3X790U1HQ8Ms27ctbKZQjUytX+aKaYDE9asrOechSy1ibK0m1h08WsW6bxH3+RmWbrMWro3h6pu6p3SXkPJVEglo7BF8Wnf95///3iDG+nlNwLUTjDQHRGjfnz58vKqFz0MRSWBI91tmU8aeRHx86yYanMvR6BZCpE1lACnSkgKxMX+Dchx15JJi9PRTuKDINMHqJybDI2HsE3p6SZUWpPg25qYNq0aRsNOdGrMPGELmbHM6L3TGVe4WlZw1X2DtBv9g6NWoKLpoNc1CwzIpLzETziDVWVj0DYRRYQyYzZcTW0BCLaU7iLWCpuXj3TqInKmgvSRKq6WLkEdSuVUaqqf8n0q9Gqm2TaRgNVl5RRnRN46623ulhH0FDMRb5FvDFn2fYHJVcEhQjOCpKM5sQybRoz25ZtqBnqkF7jB5QE8hCd1ZsfK2TbgpDv4BRWvXKVvWuFQD8AdVZ2JVT1+koOiGO3ZyD1qHQb0ftGRrOjjW6IPAl1RcG3V7X7eAdTP9kQ7UCNez/CBtv55q2Jb8rZNihbFXuXUN3JmXxdeKCS7wA5Bhl0F9OTLNRv1ccUqLubzLeQ/rrlrYMu1kZ73ryZULdRB0iarfQJlYTs6Hgicq+Deosfsq23fUEK9CVSHdJvvV+VbT1c4dlmUjPtXT8lUXha9ALv/w98/ewE4i0nfu3s8cUNkzPLSCCE7R0mWeeNtlFTcbwNSrcxuOfyrGjBUnJcZLtTWlEKH/jhtjPJnmyyrUHq1z8sjRX0lL0EslhnM3iKICHSP8fep5Z6Lvbs1kRvm6oBS46LqC7bnGDPQ5nm0+haFSidVWRnmabbtm8pLAJIGlzMY1NyT7TqYlIjx+Yh1C90V1n4gmjiQUkUP8c6gvRRKmku+dmRP7TW9hcwgpE+GQZl4WLVrr/coiOoLAqRwt4mKNO4hAC3BzBQQEBAQMBuisBAAQEBAQF5g8BAAQEBAQF5g8BAAQGp0FKBX/jRdqZ02zyiQL/iorWQ+DKDixbAXbTv6z9CbYFByxuFChXyKzpaIXDRdgYXLWz4hH4pjph+w5XHoEGDdMABiq1bt04Jk9GyvyAJvXr1Slna9LtFXLQQEr8rJGMnkEp5hKiA8frRhd8oEc/I6y+k2X6B+ALPpmh7W060OutsG0K2rSMm7Z1irbJod4aLtqG7aHuOkigtv5SLu1S+nkv8EQTsaggMFBDwBzBeGbb/7YsvvnjnnXfS7K0yrKEIJiv64tQaO9ahcuXKo0ePTrMNXeXKlatTp07S3q+UKKykbKI2oYkS/K4TF63Mk/aHH36QWBe9nZMRvQ5Jjj///PNKg7aWaC+ZzteRENloJdduCOVFcsRqe8gWF8Cl6uLFi7NtD6eLTivwSNorOxMmTFhjrzMfcsghWmb3uy08iKDXXT2NZUdwseV6fwtpX375ZcGCBSdPnuwpavr06Qk7o8FFe7gXLFjwySef6MVStD3yyCOlp4ceipJAUWLfTbZh2m9V+M3eOoinCth1EBgoIGAzaEPU7bffDhtx3aBBg969eztzQXRLxhcbWqBAgZkzZ2L4ZAGxnjqI00Uvsng2yjIXSml14T0nZ8dsr7XPfGAxBw8eDG3E7TvxV6xYwS0CZZeJQF5+l3yanVzunR7/1g6BG+30UoWvsU8/6FqQwwTRpkc7jF988cV4BLTKnz//3LlzoT0deLHJDgtYunTpOttnH6cW7xK52J7slDiCNqcNGTIEtyxfvnzr7J0bFKhQoYIIODv6jAgyoSidetCjRw//hriLbfWkUFzr0Yi5VRX+W4iZ0cb0gF0QgYECAraFkiVLumg3bXxCSf7Bjz/+KA8DS9eqVSsZ0G+//ZbfZ555pl69ephXHXpNiM5+TY9O9vODd2fHxxH47rvvJu3lEvyDKVOmODvljPgff/wx7gJmdMCAAVWqVPnFTvyTBHLRceMJOxP6p59+ghE32Ov9n3/+ObnrLANi6uSeOHxx6tatm7BTBuQw+fC1dmoDPlChQoXSbG+xvAridOrUyZlYaJhfIgwdOpRK4He+ncr48MMP33LLLaKE/+QXA5VJGdPt7Lthw4YhAabJjg4Q8klwX8aOHUuRu3Tpst7eBvU1hgMqgm/RokW2vSeQiE5FwR8V/ZBKbBSfkwzYpRAYKCBgy5DH8OGHH7posis+nI8zkEKOOeaYYsWKEUcfSgCV7dBMfWtgffS9IhLq0NtkBBe9HoQ5hmkwu7Vq1ZIE8NFHH82ePRuK8p6W/3V2wFJ7O8B7k50H07JlyyVLliDNLzUlomNJcTiUxEN0InZcuHBhiRIlypYtK/qRc0aOqHrvvfcm7IArmE+zcCSEIDUzieOCBBIuW7YszT6R5aw4r7zyykUXXZRjyE1CYiBnh9nohFB8TapIB/L6+CgwevRocqdavv/+e60eSe2EHUuYbotzt912GzGpfGevV1N7So7fpkrIrUDALoLAQAEBWwbOxF133aVr/5qhRwoDafyurxFOnTrVzyPJvnMLZ0U05qLDWyWEmCI5xb/++uudfVBn7ty5a+wcT4bzODfVqlVTkoQdROu/QfWvf/2rQ4cOCpcmuEE5diSaDk/SMdWE9+3bV0k8RDaDBg3SXxTAZKPkhuikK+SQ0cyZM5EDQ+jgtSx7S/rll18WH5933nn8Vq9eHdPvLHeJhRpRTH5ebgIQA200NG7cGLpyVlf6Ql08/ldffSW63X///XVXa05aslKlvffeeyopYmHrOnXqSDeKI/7LrUDALoLAQAEBW8ZNN92UtO0A+pICLpFf13G5GKhGjRpNmzbNsh1ihI8bNw6vol69etm2261SpUonnHCCi44z8N+1c2bQYaBM+7o21zgiEMaIESOIM2zYMHiLjLREj2UnXFN5+uoS6N27d7t27TRd9pudVDZv3jzCCxQowF/xYpZNIeb2gZwtk3zzzTeiqKR9P8JFOwW0Uw452PR0OwQPUZ06ddKyTcIO8SQcD4+MypUrt3jxYupKGyXIEYo699xz/f6LzXKN+UBC8+bNM2wvnMjGEwZyvv7660T0aT6d8arjQlBs5MiRBE6bNk3jAy0XwdZyPbPtRPlsQ2CgXRaBgQICNsMmO/y/UKFCiQg97EOrOAGKoHG3bsETCZtt0wnrMAFExZAcF6Rr167O7OD69evju5PxKpTW89m3334LkVSpUgU5M2bM0N6BMWPGwEa4FCtWrFi0aBEMd/TRR8tDIuGQIUMuuOACjL70xMRjbQ844AAyOuKII0466SQ4T7ngPOEcfP/99zqzDscOzkBUhp2CQ0lhtUcffRSXonbt2nhv0AA2XR7G1VdfTXJSPfzww2JcAcocOHBgvnz5GjZsSHnRCpmJaHqQjCAtlFdIzZo1R40axUX9+vWl/LJly0giUfPta605tvcdz4/soBbIGxeQIvTs2ZM4ZAS7bLRD36E6Qvr37++MkCj+E088gQ56EGSNJo0aNWrdurXkv//++4gqXbq0M9rLzYUBeYvAQAEBmyH3hJuLto1pWkxrJNrulYy9LqMJnzTbnE00neqWbuewxUURrjkuMZDfOQ0laIOZNm4p1UbbUf3DDz9gefXXGavpbOl02zjg363JsYOxtTEsO3YOZpp9IMdLmzhxIpRGTGUkB0i+S5p9n00FJMSv+jjbtO0FKlx/JUTSsmy7YHz3HYE6E53C6vtYiqyyKy105aJ6SLcDHuW4KLJyd+YPITBpb01l2cnTXFMPfpcBTht5Ub3pdmC2Al10SLEKFfdiA3YFBAYKCNgMMqDeAgoYtY32lSbPQM7oJyc68zgZvZSzyY7IVByJyrK1EG8osezYR0lL2obsZHQGtrebipxmx4BOmTJFw/kDDzzQy+HWzz//jJDf7ENwSpW0Ly7mGDbY2e3JaPbJb1AWK7johZv19sWNTPu4g16zleYZdtLuJvto0AY7NtRnQQRsPZro2xzr7C3UVfZRA6knKy+7v8k2Q/9mH56Aw7QXQzTjjMnQR5pIuO6KzzI3P/lUm8tVS1n2TqvYKMNOx0fUb/YtVKRlRi8JxUuqJ+UrJGAXQWCggICAgIC8QWCggICAgIC8QWCggICAgIC8QWCggIA/4BcqXLROrt84FKJVB+1zy7FPyjpbbtlgXzjUakoydkwcFxvsvVFnaxJ+WchH0C4DF62ZEyf+dVctq2TbYZ3xaLnPKnXRhgK/DuT1caZSWvRaklZ9ktEKllZZ4uFaUsqKHboqZBniITl2qKjEbrTPsqXUm6rU7wnMsJNGXfQh1LRow4LfxZCCNNvm4CxhdvTpetWY1PYrWM7K6wuY3PyQ1oBdDYGBAgI2Q1Z06vOLL75Yrly5+HeXBa3GX3fddYUKFdLLpB7fffddIpE4/vjjfYi2GDhL5fdoYRN1EBxm95BDDmnYsGF8hXxt9BVdHS1TokSJ999/f519HF2c5C1sun3yXMbdg+zat2+PGvw++uijLiI8MSXFWblyJTmKh3KipX4dWCfi6dq1a8JewfFaiaKOO+64AgUKKCQlU1GLmI9Kq1y58uLFi6lAWX/EwjTjx48vVqxYqVKlJk+eDHHOnj1bOywStt9am8XjMuNYunSpYsaZT3kloldxVbeSU7JkSS88vhU+YFfDVh95QMD/JmSUJ0yY4GyzVvztUQ9R1IEHHli8eHEXO2/0lFNO0Yk7Po4cEXkqMpQ4Mem2i9rZkH/WrFmQkDOKyjRoaC//w5n3ozdpFK5debqI75b2wOZm2kfBwd1336048i3EKLpOSbXG3of1DlacDOIb4RL2Iqrbyp51YibscDb5N/BfZnRANZnedNNNztTWSeFjx46V43jDDTeoNnJsN/lmEiOg2ODBgw899NC2bdtm2F44fq+99toiRYoMGDBg1apV8o2cyYen77333kaNGjmrf55OcIN2WQQGCgjYDBhQ7ah2xhlt2rRJiSDj7uycmDp16mDlZeCefvppF9luDOLZZ5/NeHz69OkY7jlz5tSoUQMTXLZsWW5hNCtUqJBh55n+8MMPDRo0gMxat24tApAL0rlzZ/wn1LjsssucmWC4jVTKQrkMGjQIgoT2/lDO7ur8BWzxAw88IEeqY8eOkOXChQvT7XQDbLcif/HFF1WrVu3evbszdw2Vypcvf9pppxUuXFiFuuSSS/BaLrroImesgw+kAxo8V3mIVgsWLLjOQDVCA3Kk9B5P0aJF/atLzrJTJd9yyy3O/KTcMj3IeuLEicikvH66Ep8MTfr27SvncpO9SswF0W677Taq1DN0Ct0G7DoIDBQQsGWMGzfO23r/ro+/y/UBBxzgzOJrnufBBx9MsyN5iPyvf/1r5MiRXJQsWZIhPxZQH7mZMmVK5cqVRWDnn3++s4k7OADTuXLlyoTNMo20w2bKlCnz008//b7eYsswiOICMpAO+fLlI6R69erOTL/uZtvrODgEL7zwAhGQplk7TDxl4UJHA3iQqU4CLVeu3KJFi0ibsOMVIIZChQopAp4KDk3CDt5ORmeqgnPOOScuSi4Irh41AE2ifLNmzaSqP4+VC53UcNhhhzkTrrT+8L1tg4ri94ILLqhYsSIkpKlO9HnjjTfiU3PO8qLIejoBuzgCAwUEbBkiAJ3P5iIjG49w0EEHMdiHSHBi2rdvj/HFyOIlaJD+7LPP4j+VKFEix1bp5f3MmDHDn+5z7rnnwhBwEr6UM4usOb3+/fsffvjh+CJLlizZZG90Kj7KQBVJO8wU5uAC243Pge+VjG15WGVfpZP8unXrIhZ26dWr16mnnio29Vi8ePHSpUvxFeAMLubNm5eI1lQSdqI2EaDVdu3aVatWDTcux85ty7A3QHVWngfc4x0OsqPqqAdylzSqRXOSxKEGEBL/UtH2MBBZDx8+XHN0OpVVfhv1gCOY4uIEBtqNEBgoIGDLyLIX72+44YbfYucOxNGoUSMteMBSX3zxhfaAJezsNcbp2hQnZ8KZTUfgrFmz4KQ0+9aOfKAJEybUr19f00fc8iv8NWrUwJSn2dEAmlnCCuPZaLwvLsEir1ixYurUqWm2VUzui/82AZ6ZoiVsZcin8tCXEUhVu3ZtfVUhYcebJu2IUmnrbBcAztbcuXO1DuRscQU+i4vyq1aISo++A0tkOUCiH0XLsC1z+Ii+pNvDQCQZNWqUZhTfe+89kVCOHQE+cOBAeajxyIGBdhcEBgoI2Awy1ieddBKjbFjkvvvuczYLJ+usa+LgH2D+tLUMR8HZTgHoKmFr9c2aNdtnn33gGEw87sLQoUM136Vv7WBJIQ9YCscF+160aFGElClTRtsBmjRp0rJly5o1a5555pmI0lHQXJA7ae+55x7EVq1aFeLBZ+JWx44dnTkfOuQG63zssccSGe8K/wANjz766IMPPliHdV511VUu2sNNXmh14403VqlShRxR5uSTT37kkUceffRRYp544onI5BaBlSpVIpe+ffsmbJqOtPvttx+VcN1116laNtpXsXPsa+UUFuJp2rSpNgrCwX369HHmu/Tr1w/vB99RVb3Jvrhar169d999VyE4T8WKFXvqqacQVbhwYSjc72TjiUybNs0ZwWifCB4kwv/xj39QnxMnTkzYdKgcUNxKfZrP2bqdjs3e2jaHgDxEYKCAgD+QbW+Z6HS1TXYqmow1bk0yepMmyz6Qo4V3bXHGFGqSKi4ny3Y2A7jKL1SIJ7TDe+HChc7sqU+IHAjJRWsnWEzSOiNF+Te6i2ISmGlAw9/sNE9NxBFNkhXT73xLN7jYK0Q59iKOUklPhbtom4Ak+2lAgMuVsuiiD7M6K7I8RV8iuHODnTUXjy/3yJkoXWjngjNGXLZsmd8K6GJHuulXF8noFR9NvukgOIVIvSzbKSdlcmx/nT64ruwCdikEBgoI2Aw59nqpJsowXsuXL9ckUrq9fCPzqgtvc/lLTEbimivjlp+1E2m5yLwqxJtX2dDMaAe2zvdUQmXnoj3cXMOCOcaLEo6S2mgAT2RHp3AiUI6aX7KSx5Zl2xky7LxR3ZUdl9flYnvHU0IE4qO80vK7zk4jhXjeeustH9/F3uT1CzM5dkYqkdfZV4WkFRKS0Zni6bZ5GiFKokAd1H3LLbessz11JNQxqYqftI82ZdtnLzbameKqEM3RCdStpubiBJ8dOy88YBdBYKCAgICAgLxBYKCAgICAgLxBYKCAgICAgLxBYKCAgC1DSzK5j/70y+b669dLtN6TY8v727/e8IshJfCnn36KB/rFpG0sp/scs+xboilabT+S9tk3JU/aWXYK13JLpm18UMjq1av9W6V/Hloi0nrVpk2byCXHtkLorkqXbSCOtoqsX79eCmx/bQfsaggMFBCwZehtmJR3TZzZ5fgqPYQkQ7lkyRK/dTg3b20RxYoVc7mO3x4xYoTONPPQlgRnDKQFeb/RQPA0A0+0atVKW+n69OmTZp9SjcfcTojDpBg5UgnQj6h3xYoVPrv4eXd/BtrcoU0WfutEfG+C9vK5aLOD36ahW38ICtjdEBgoIGDLkGFNeYvTmbmcO3fu0KFD995776uuuko7pPXC0IQJE2QQ/VbjbQAzqk1fKVi5cqVeHvJI2pE2OoYny75E4F0TH0G/cIZYTTZdd/3GvO3BnDlznnrqqXbt2pHReeedd/fddytce+fatm1bvHhxcXP79u3LlSunTW5xCTsHsrv88sup0njp/vnPfxYpUmS1QSHUWKVKlVAgx96UKlmyZN++ff+QErC7IbV3BQQECBjco48+OoWB/Ls4SXsxKGGnwPH34IMPxkqm2xGZKfSwNWg/sdt8oizdXjPKTXuik7Fjx0IAuV+ycbGZKJ82x7Zu+9nC7UTSDn9bsGCB9jo/+OCDsv5iVvwzHRb+0EMP6a2mpO1K31zGDkM19tlnnz3//PNwjGYC+Z0+fXrZsmUpb9I2VUuHEiVKoBtce9BBB2XaB5ly10bA7oLUhh4Q8L8MP6XD0H7+/PkYX3+sjqaDUjBu3DhF+Pnnn0m7cOHCH374AROJZZw2bZrOC/joo4+GDBkyatQoDCXjd+z7zJkz+a1Xr16BAgXWrFmDf4PzNGDAAP8liIR9nmeznGwKLsdOZpP9JaRUqVL8nThx4tdffz1+/Pjjjz+eW/hPUAK2W+eQonaZMmVmzJjRpUsXCOnEE08kl27duuFGVKhQQe/TpGT07rvvJuzMab82owt+yUjnC4wZM0bzgRsNn3zyyW233bZo0SJcllWrVp111llI6Nev35IlS6ifK664Qj7i5vlsBmrsyy+/5AI/79dff/UOHMqnEEzBggX5rVmzpp4IRCj1cP7ImuLLAa1fv/4999yDSgceeGD37t15EJUrV+bpxEUF5Dm21SYCAv43gbnEZI8ePZprSEIGMYUS5Ftg12AXb1u1AFOyZEn9xRpiPfv06VO0aFGEyGQn7As6zs5bK1++PASA6SQQ3uIXP4BoSighzub0oENog+sPP/wQ4vG3EtEpnxjc9faZooQdToPYgQMHbrBzemSpGzZsOHv2bLk4Wh8iZm5a1ZQdyckRld58803v5YiBqlSpQsJly5aRndiLytEROIp2xx13oLzODSIthIFWKLlFWhWUEA8PbWEsLqjYffbZB/m5v88EkVA/zZo1c7aEhmQ0wTWEiaUSLCiBFAGBOFU6ffyll17q1KlTirSAvEVgoICAP+CH3rVr1547d26anTQqE891yvSa+AZvQAwka45pLlu2bLadkVOuXDkZdIbe2GjNiWHWMYtc84t11pwbovCfvIFOMdak0uAdMwqTwWdr7TuqGXaYqbNTBkRsBFarVo1w/JIXX3zRmdotWrR44403nB2GLeGy2lxstPPcfEbO5u6gGWXq7DA3VI0zUMKOhqNoFFyBaE40MoVT+XvzzTc78110HJFcFu7CfKqx3Miwr/vgJpIc+sFTpN5wX1BPX7WIQ7V90EEHQUUu2h8IUU2ePJnsVBWKiWLIwePEYSLaCy+88M9//jMmKSDvERgoIGCrWL16NcPtLDsIzsX4yUVLF7/88suIESNwYkQ/kBbhGrbrez/Y3FatWilJ69atse8YYgRyV1NqkMoHH3xw0kknQQmvvfYathiOkQ3VljClhUXSotNu9OEiZ+ziP5uNpZ4zZ46zySjNAb788suY3QULFmjeDFE/2QFuojdQsWJFnTmUjL7immGrL0TQUdkAMsiyvQ8iyM8//9xPS5544olkqtUgknzzzTcuOuwO4JTgcumWM9dKHOmMM+I1mW1n9pD1W2+9pTWnevXq6fM/ZO2Z20Xn7khghu0OR5mOHTtqBk/lmjVrVteuXZ2ND5YsWYLkSZMmwVVcIL9Lly5caATgFQjIQwQGCgjYMuSFYIL1d4un/V999dVYYUz8I4884swNwqZfeeWV+++/P9YWK0zINddcg+HT3BdWsnz58voOEEQFf2BhidO8eXPkYCudHSadMCgLOSsJW5jRajyp+IuXVrp0abRCzjo7qK1WrVr77LNPo0aNhg8fvmLFCn2kDglt2rRp2rQpcc41QFF4MJr6K1myJLR31FFHZdg7QAgh4Ycffvj0009T8KpVq0oHmJUyUgryIiH6Y/QJwfUhZKR9Ug9+RfNevXo5+/gewiFvfsmLsuvs6oS5XzAfeeG9HXbYYXLXkvY9Be7iPsIcchCdfYAOqBTcWmPfmwBkCle1bdtWEag62AifrFSpUs8//7w4VTHRE23xw6Ao6o2YH330Uf369cPmhV0EgYECAraM7GivWpadcp2z+R5o/mbZ65Mu2iAnX0G8pS3a2qmFHG1flhB+ly1bNmPGDL+O4jebaTJKU16So2krbffKtqO4/WTgOju1089r6TTVpK3ZpBmIjIOiHXqTJ0920Z4CvdAjMnO2vxmnwf+VaVa5Fi9enGHf5ZNkH66JLykmZfBOfNkVLWn72eRaqX7iNSO14WYFarebjh9Nt0++UkUIIbLcJgnRhUqq2vbb2eV7kTAZnVuaaaesZthRrVTCpuhbfyQkOTl6yQF5iMBAAQEBAQF5g8BAAQEBAQF5g8BAAQEBAQF5g8BAAQEBAQF5g8BAAQEBAQF5g8BAAQEBAQF5g8BAAQEBAQF5g8BAAQEBAQF5g8BAAQEBAQF5g8BAAQEBAQF5g8BAAQEBAQF5g8BAAQEBAQF5g8BAAQEBAQF5g8BAAQEBAQF5g8BAAQEBAQF5g8BAAQEBAQF5g8BAAQEBAQF5gz2BgTZu3KjvzKenp6elpXGRlZXFdTKZ3LBhQ2rsbYJUSCO5/yBjZmZmdnb2jsoBv/76qz5u7+zTjSlf2NweIEEfx9RfhFBMF32nUp8x/vP47bffVq1ahTSvraCPWuq7mXGsXbs2XhB90BMhf8TYPmQbXPRRzm1AH83Ut5xT7xkIp65Wrly5tQjOGglCfKX5wi5btuyPSNGXSbctavuxZMkSfnf6W5zSwX8F9f8N1BUNj1bBo6GxpTSMOCiaWqOzb7bmfpT6RurW4NuYSpq7sQXs8djtGUhG2fdS/XVmoLEj2+g8W0SNGjXofjNmzGjQoAHJ1bv47d27d/fu3VNjbx36LLE6pFRavnz5DimTNDgz0OqZlBFDLyG+2/8ZiAAGDBjQo0cPfXM6fpd6eO2117p16xYPdGZ0Jk+efPDBB8uwFi1aFGW++eabJk2a5DZA24A+/wy7bGcqIiejr1yn3FqxYkXFihUhmK1x/MSJE/Vk0bly5coLFiwgkEe8evXqlJpEVLt27bYhaofw0ksvzZw5c6fHCtBAs2bN/Cex/3+ggtOAn3zyyWOPPdZF7SQ3PvjggyuuuILmfcopp0yaNEntJ64tdfv8889vo2H4NqZq15ArNVLAHo3dnoE0UlO3SSQS9HkuRowYwfVPP/2UEnnbkIVyxhkkpxNiO5BMR9qJ0VnhwoVR4LPPPitbtqzb8ZGsOq0MNBbzmWee4W/Pnj1/+eUXLg466CAVeafNEyXKNFBYbAc2N8Wy89c7gh4ZBqqlSJEiqivKhdUgea1atVIibxvKTjqk3ssFCqtHIF5PURUTWbp0aRfJ3CJ4oM6cG+/0kCT3Y0VUhQoV3DZFbT9Qdfr06VRO6o3tA4WlnlND/35oDgCCgdfd1p1UhUMbVapUWbhwoTPeijdIGsbIkSO30TB8G1O182h4QKmRAvZo7PYMFEehQoXmzJmj63HjxuXPnx8rKX6iY8hyAf7iTDDsyjI4m+By0ehPIYhy1kPoGwhhsMxf/Tqzm2IULtSLRAweL7/88h133OH/bjI4s4AaUZILYtFB9lcZoaRnO3qvNOEXn4Os0V8yZRyXLl3qTGcoxJtLqZE0X8GZv4I0RGmWjCxkf4mgssQniLiOl0VCpF6aQdFUnwULFiQCgRggiTryyCM1gCWCIusXgeRLdXlDhrUi5vXXX+/Mfkk3pMmKxUfcPslGw4033ijPycWcXenJs+aWHgp/FYfRCcJVhOLFi7vNHzFJuEghIdLiLUlUyi3SZhukFW1m3rx5qlJK4VUl5Oeff1bZkb9o0SKF8+jTbWY4kvf7I5ZM0qoOoXZf1QTOnTsXDlAStQdde8UIUem84SaEhuFpgFKgnkqNwFmzZqnsesRqcgoBqK0LtVXGPfvvv78zrSis/EVfyYIm2agxFVMCff0gcPbs2YyWfIMUfCl8G1O1L1myRLe810gHoTYQi0o5Bmm7ePFiFYr45JJ7JBGwu2CPZSCa5n777VevXj2uGzVqRMdgzDtkyBDilCxZEmeCwWnVqlVfffXV8ePHi2/obxop03kqVarEBf0KQ0kv2nvvvTt27EgIEqZOnXr55ZefcMIJGEHs2lNPPUWE8uXLx00nYExHjp6Z5FchEIugAXudOnWeeOKJW2655b333psyZQrd784770QsmhOZDiaLwzXWhws6apyBsAgHHHAA3Q/DjWQZHUqEATrvvPOKFSvGX0qKH8Zd6VamTBnIjL/Y5ZkzZyIQnubvaaedhjR8tXhZvv322xIlSrRp00b6Sxk0nz9//qWXXkpkNDz44IOhIkXgFsIHDBhALhgmwiEAlEdIhq3MEU7ZCxQokDTINXTRGtI111xzyCGHUBbMeufOndu1a4fxffLJJ8mlVKlSmCSSUDr+8ogRjkBMZL58+cgLO8UTJMK0adN69Ojh7AlSaWT3xRdfEOGyyy7jcVBX8UeMAjKg+Bn8LVq0KKVGFApL1D333OPMvPLbuHFjLO/XX3/dvHlz4lCxxKlevTrSHnvsMSoNZ5eC0DaI0KlTJ37jrg/NacyYMVRpq1atfF7lypWDBWkDpPryyy+dkZwazKBBg9q3b09GlJ06IfJRRx2FFUZV8kU4CvTp02fChAlqSy+++CIPhZqhHlRAfjHTe+21F6nOOussVSZ68hSkkpoEDgptkshiF9ji7bffJlNu/fjjj0RGn3322Wfw4MGEEM7T50ldcskllIVOQUdApsgDqqBJ05JFYDx9fnmaPCx+KabmJ/Qg0B/Jvo2p2kW9NHLa8LnnnkstPffcc9999x2NmVJTXSTU8BH/zIuitlPGfwG7EfZkBjrzzDPVA+ke2CM6eeXKlZ11Tg08afTO1qJpyrKDmpmR1cN40fqdWav+/fu3bt0aK//4449rGI5koiEByXT1119//Q89DBisF154AYo68cQTnY3mxGqAvuSigZ4MAb1Og0R00+Au97COkDgDObNruiAXAumWTZo00bj4kUceQSAUBQfUrl0bc4DYwoULI+Siiy7C8hJCh6dy4GAMtDNTGy8LQvr27du2bVs/eqX4vXv3dlYhmEIiwFuqMUoBdxITW0B26ECVkgVxGASQEZYCi8/f+vXrz5gxAyE1a9b0klFj+fLlqKeiwfrkxdPECeCv2NRFD46CyKFRiBZ1UH7ixIlYeZ61d1hRDMLTsJ0kMnD+EXOLeiBHHiKRq1SpIrcSwydRWFufu4beFP/77793NnpwZmS5K9ehe/fu1B4UrggqLPJ5yuJaotF44Ix4XiTX87r55ptlsrlm0KBMKRqPGCEaByAKxmXkRIhohoJAA0gQD1EomJInTgRqj+ola0pB9frKhFT0vJyNinhYKHbrrbfyl4GLs9aFzNGjR9NfGMM5c55IjmLqPrRknimpoD2S8KSgN6qdByr9VVeE0BgYlBx22GHOQKHQBO5xVoHo49uYs2qfNGkSDdh726ihx01h0eG+++4755xzNDiTVhIFVLSA3RF7AgOlG+g5mMVZs2Y56wZ0M7rlVVddpZkNbJDceS6wVlzQTzB5dCdnazYSRYcnnLs0eqI9//zzzuwjwzcGkjR6zMTnn3/OhXoFOXKXvLD+pCJfDQBxlSA2WVhUoq8662PZtpyOAeLWetuaJd+FvsrYkwusIbaJaDLfshTO7NfKlSsxcCqp+EnmiTgMM5UXpgEOpq9qQuzII4/8+OOPq1WrxiDUmcFC7aOPPppKUA2QxTPPPNOhQwcqB2MULwvxGWUzEvcWAeaQceeun6X0qylYqw22cw+BiKWwzh4NVUQxCW/WrBnKMOjWKMEvj2kWkZE+pCUGEiOSheaIIA8EMkQQcxNH5lVxRHsYVsrOkJlocj4Qi7H2T9ZfII0kcs6SNgvUsmVLwhnpY/EpIJpTFYhyVmNoeP755ydsXZBrTYvtu+++2ucCjTlrb4zZKSbPWhH0iAnHk8CSImeVgWfh80JPdFBBzjjjDB5lpk3q4hJRqzkGjUjQWc9LzyXdZkGpbcRi1qklHhkjAJ6UEhIHh3LgwIFkBJtSWFUm4VLYxXYDQm8NGjRAeR4NgdQA8YlMWRCy3nZgyudjSPf+++8rFxok5EHzQAJFxqVmTCaBlB2mpGgoAAPRCJ21GUIo47HHHjtq1CgqkGZA4CuvvIL3xhOkILQBnEIRTLoN76gxql18jGJy8QlXRUkUF4gimhIG7F7Y7Rko3WbSnfEE7R5TS+ukc+K+0NnoP/RSbJ92kX344YcuWpR2ZowIp7NxsdG2IchOkYoeyy2sJ6noGNijCy+8ELGa/5EQJMNS6bZZQNMCGtiiCf6Tn9nn94033qCP+XwTNmm2wTa8rrK1CvowXZq+xC28AUVz0UZz/xdqybZRobOCo3aG7QvA+BJO94ZLCMc4Ipy0chpQEs8m2+DMasvQEx+a7Nev3wUXXEB8DGW8LIQw5L/iiiucmY8s2+D+4IMPaocxkolAVYsVyKtp06byBrB6ysUZcWp4TmRxEsZOtdSwYUMXbWSg5immRHF99dVXOyNsxgdkimkTqfB8VaswhFYjyEW1gWWnOJobdMYcekwkSbddDP4W9pE6R6CfP8Su8chg0NmzZ/OXkb5nO3TDI+G5lBhTAABzcklEQVTi66+/PuKII5Am4SiPBAqiRSMCMaMu1rQ0kUVyquv+++8//PDD080HpaJ8Xunmajsjg+OPP15yNOyQP0pMeXvt2rWD4SQZR0FTiBttxQVuoMZ4iGpOqiiqXZsIMPTE53GrMrlLjuSr6Ue1B/GcMx+IjDJtjXPs2LFwJAzkbBsnVYRw0mo4whMhFZniT/NE6CYI7NmzJ9l5sWRHHHKn3pz5c9WrV9e8IqpSgYglI9pY586dnVU7at90002/2o44dKZo1HCGObLSE/8S5+nNN9/MsQUhiZKGzvpd5nbsagnYpbDbM5CLFqW7du3KWIl2jCU94IADGLBnRa/19O/fnz7GMNPZLARmix7OaIvAiy++mF/MDa08EQFzwC9mgkEWF61atSICBoveQpegR2kahLEqHRtp2HE6IX1ergagc0IDjC5JeP3112u2B+C1wGfk/s0335QvX149n265aNEiaBKeoFN99dVXLrJlGoHKZWndurXUIy2sQ5e++eab4R5MA+V99913sZvIx0pSAxQTC4VZhBiIxi9VQUZYAYwC10TWDloIA+dj6NCh1F68LPRqQriVZZsmnBlKjClZPPHEExAJo1eUwSKItl977TXMJVZMk/LI5y4GhZE1CmMaGEEfdthht9xyy2mnnYYRnDBhAvQmayXwLGrWrIlFa9u27dlnn00pqCiKiXzVBgp3796dssuZoCZ5FvhVFB+dqbrGjRsTk4yoMZWX2qNCHnroIeJ8+umnWFKeCGnJhaYimjn11FOpottuu+2kk0465phjMK/Uwz/+8Q9EUY24AqSSaYY2qJlHH330uuuumzZtGlVHvhQKW0ku+AQ8LyKgHpIZmFM5milFJqXgKdPqfF56mrAplczFvffeq0qWJ82T2n///ZEzfvx4Z9s7aYHUANfnnHMO4dCDEqLDnXfeycOSwI4dOyIBv61JkyZUF633qquuUmXSXHkcVAVPmedLNKq3bt26lEseEkMlIowbN05PhJJC2LQNGoDa88EHHywvhL8J6zhjxozhuYubka8nBW34kdOzzz6LhjzTVTbNiD5UCxVIf6QZMEChFKhEnfNEUAkJyL/kkkuoVYpAqQkhWtK2z2j+0xlVSxRiEYWGYqOA3Qu7PQMlbRcZYyK1P9q0Rse6pQv1al0TmXa8xqA4Gt276JW6pL3HShflQqLi65wE0gM3GOi9iuBnAHxGv9oWL7IQBbpomKYhsFeGVD6Ci/YgwUM+xPtDGtE763gyFhtsc5SmXARMG0UgwnrbWh0XrkGlkusiw3YiEfNX28elZTAXKwshaQbF16g53fZHKHm6wUU7CX2hKLWEoyckoaE9ZoKyJG37nI+skSw5quaVXDqTSiH8/Z26Y3vAKMsK28eo5y4NM6MZSx6uZzVupdtmev3VBQnVVPR8VYQUSElFU6YKyTEoUPVAtXhTq+eSY3sFk/aSrGpVWch7i0MWWZK9wE02EYpMXwpVZtKmXrNtFpeCaGLTWXsmF0jd2VCGvxBwTrQbkMi/2W5AX73+QQtqkLr2lawmmhO9iKZ68I8jzfZwOstarcU3TkXzD13PVzKlj/TPMJCF37anrIVsm832CVUbukWNMQqkvelxS5QesUqxxacZsCtjt2egAGcdj548f/78E044gdFoy5YtZW298Q3Y8+AZiN+nn34a3wuPRHsKUmhmzwDuDs60390esGcgMNAeAkhog71fIhfNDz8DCe2p8H5k0t7i0vDf+zpx33oPgBqzNiak3gvYnREYaLeHNvu5aMruV9sdp1uBfvZgaBJSF5oKS9oEsnYoaHZrj4GflFNTD9hjEBgoICAgICBvEBgoICAgICBvEBgoICAgICBvEBgoICAgICBvEBgoICAgICBvEBgoICAgICBvEBgoICAgICBvEBgoICAgICBvEBgoICAgICBvEBgoICAgICBvEBgoICAgICBvEBgoICAgICBvEBgoICAgICBvEBgoICAgICBvEBgoICAgICBvEBgoICAgICBvEBgoIOB3rF69+tdff83KysrMzExPT08mk8uWLdOtnJwc/60/fYr0t99+W7duHb9E06fh/C1dKO2mTZv0vVoXfU47BdzVBUnWr1+PKMQ6k79x48bFixfn/sbgmjVrMjIy9MU2DwknCfHT0tLIl2ui6ZYu4qKksJLwS6YkUTS3+fdVibB06VLJX758OYp5nSkX4aoBhHuZzjL1Gm6x4AEBQmCggIDfP8FZuHDhRCIxaNAgLCb2FCuMSZ08eXKBAgU6dOjgzEz/YuC6Xr16l112mUw2vxhl2XeSkHzFihW65ld8ICvsTbzgyWzu3LmNGjXSx235O3HixIoVK9atW3fKlCkQwKpVq+KpiPDkk0+mMBBkQLh0WLlypbN8dUt0wi1xGwRGiP+Y9waDs9Ipueht7dq1RCOEmA888ECRIkX++c9/uohaIMuqVauOGjWKyETo3bt3wYIFzzjjDCLMmjULLpfwfv36Va9enQgpRQgI8AgMFBDwH19kv/32K1SokDPywIJDNp07dx4xYgROACE///wzv2Ig7l577bVY87htJRDD7f86IwbZfay5t8seoiis+bx58+A5RUNCz549naWFEVOYRjj++OM7duwYDxHNQEJeB8iDC9SLuyBilCuvvNKHUHA5fNkG7pIjHCZ25Pfcc88VXQ0ZMmTYsGFczJw5s06dOlwMGDCga9euxFGEzz77LF++fKK0999///DDD0crSueM3nyOAQFxBAYKCPgd2MrGjRvXrFnzjjvuwJRjPd98803C33jjDdn3Cy+8kIG/J5LLL79cfgZj/6JFiy5btgw73qdPHyScfPLJ+++/vyapwAknnIBPM3z48NxTZ/KKyBonQy4InFG+fPklS5bgSLVs2dJtPnsGIEV+8+fPHw8ki8qVKw8dOhSBZcqUQQcC8equueYaRWjduvVxxx0HZd57772lSpUqXbp0uXLlYDhujRw5kmv4FScMzSESlRf94xNrqAEJcdGiRYsbb7xR03e4PkT2BINAUsFJe++9N1RNATW7GGfBgIA4AgMFBPxubflt2rTpggULMOU5tvBTt25dZyN9/nbr1m3QoEGzZ8+uVauWnAZ8IOJcffXVb7/9NtEgIQKXL1+OFYYG7rnnnhtuuIHwGjVqyJ/Aym+W5eYoXry4Lkj79ddfowNWXrNhuBRcyFkhwsMPP4zFh2PgP3ktixYt4hYx69Wrh7lHSe6KRa677jp+O3XqhG7pBi6KFSsmnw+qEwUSAgPhG8GviPXEQ74iD+LDKJpORNVXX30VUdwtW7Yst5QXCtx5552QHDQMA3333XdPPPFEr169vCf0f+y9BVwV7bo+jN3dgYp0Y2F3dycqiq2gGCAgoYDSISZ2Y+trdxdiCyIq0g2rZ03P893PjLLf487z3+8+5zsvc/1mL4dZM888M+/+3de67ucOGTL+GjIDyZDxFwYCCztp0iQwmhEREdLq+sWLFyUrvGHDhjt37kjiAwz34sWLkej+OnjwYI8ePYCBpOOgZpDIW9LqUdu2bd+8eQNmGgQWWPnf3fO/oJyBwI7Xr18fbh0QEFCjRg1JakjTA4s/fvx4OAgkB5yxbt06mBiMCYrt4cOHcI6VldXnz59BPIEMkkYDoQafeXl5cBWwhfRE5QwEO9KjwbdAEkA/zZo1CwoKgoOgh3RiDIXkZINPDw8PKboBpnfy5EkkehHr1aunEQHEAxNGoifQzMxs69atEovDLRgR0nxkyPgFMgPJkPEXBpJ0RnR09MyZM6XVoISEBLC8YPrPnj0L9rdmzZqSMgDFACeMGjUKzDFcValSJWko+PkPphwE08SJE8EuI3HZBr6Fy393w19RzkCAPXv2SGs5cC+4tRTLIBn08PBwJFIRfAITSDvwCdNo0aJFYGAgEkkRNBDwEJCKr68vTDVdBEwJyPX3DARkyYnBbA0bNpRYBABsunr1aimYQgJorBUrVkhCB+YAygZeDswnKyvL3Nwciay5dOlSGDM3NxeJfkJpqQlmDsQshTaUjyZDxu8hM5AMGRiZmZmgLQoKCsDIgkWWHFaHDh0aPXo00MDIkSPBLsM+nLNlyxY40qZNG7hqwIABIA7evn0LagB4a9euXbDz7du3WbNmNWjaEPRFy1bt6tRp1qKlYe069YpV+UePH7O0MkVIV6bM1WoJJKCSkiKVuqRy9Wq5RXkkR9ECU6l65Xcpb1+9SRw8eDAQg0QSSGQmaaoSsYEaA60DM/ny5QtwFXBY1apVXV1dgSqA8IAeQCSBuIFH6NevH5BTTk7OlStXgJbs7e1PnToFjwlUsWjRIphtq1atgLSAMvft2wcHExMTpaUdeAmbNm2CRwaugqGsra2lCTg6OsJngwYNpD+bN28OJ8AcylenLC0tjx49eu/ePSSqIik8T4aMv4bMQDJk/AXSigWIGPjlLgUawKdkjuEgfAsUBXwAskCigfIVDrCz0jkAaR9A6Ojly1aVFKuAaVRKonev/sVFioLCHLUWFIZeiqP7npEGpl6lkkKlRbtPs7CVlOCQB7hXeXxd+Xo+jA8SBG4E04CDMENejMYGwjhw4AAwCrAL/CkpD0HM15F24CvYkfSNpOSk+UsMVz6+tN6DRKeilKUkHUc/H5MRY7ul4+UeNvgKWBxeC4wmaUokvh+gH0lyyZDx15AZSIaMH1k7YDqlrJqSkhKw+2Bh8/PzJSsPB0FtSJYaICWcFhUVSRacF4OYORFgcKV9WsdoytTVq1W5cfMKnJL4/JWmlDl08BhJ6wVEqXUlvIDJRqsvo5gylmaApXiWQzzSqnUMxcKfwDGSNZe8WxJjkWK2qSAmzMJXsA/S5NmzZ2D6b968ee3aNcmRCNMoD1GTqAKeCBgFzocT4AF1Yg6TQqGQzpE4AwYpX3NCIn9INy1nQbhWcscBQFTBaDAOzBMu5H4Gc6Of7wfYupzJpEtkyPgFMgPJkPHHAy/gY1LhGY5kEaPTixacBUOPOIEG6mF5CvbBMnMCyyNC4MFGsz8/KT2hwmfLkPFnh8xAMmT8kZA0BPZN8QLH8FoSFakYUCUkKwAhCYileD0tAC2h7ByiqIQhMBPBV/ha0Ao0Q2B5hAiK/i/JrTJk/CkhM5AMGX8kyqsSpKXkLpjnZ23v3Lz9NMd+bsdPP9doNDSnZRHJIFql5UxNBjvYT8zMpBgOTZiwZszYFY+efIXv9h1LSPmerqWxq03Cr/eQIePPApmBZMj4fwAvbiIwQYDAwf8KiNfqSyha9/VLdheHobbWk/Yf+bZq/VWbbq6TZviSnJ7hNRzSAQNRHLKyGtOt+5y8YpTyhexoOsvEYvqpi68VBKrdyHjngVM03ACrJryJHjkGNgEf48U/WTwBfOvfzUSGjP9rkBlIhoy/lO/8p2vmHMMSBOgYhuAIRuBZBgks0tNoyDDXYSM9kz4WUojVEXRRNrKzHdur97LQ6AcJv6Xce6b7/B1pBWARUq8uKSnOB2EzY26greP8HDXaEHFu2ZrLpnbLbj3NepT0zdJm6vOkXJjHwUNXTDoOf/s+k0YEwaqBtAgKM4+GUlBMGRJIxMPtaQHhrNV/CoqipLg1KcNUynWVID11eVTCP4X0uiR/o5So9OsZ/xBw+e/zjSRwHCcNK8k+lUolVWeQYjF+OfmvAY8A8y+PkvjHkESq9Lzl74EWK8z+/jS4LxwUxHIS6enpUlTFH1tlVavVVvCieTIDyZCBrR5YIsnSSbFkIsrlhbSDxQcvUEUlhSQrEDxS6UhOwOokMwsZdpjarPWUgcM3XLqeXqwSdCRyWx3etv2kJq0ntjGb0tZ03sAhYWmZUug2Q7MUXLZk5Z72lnNPXskfNNH3yl3K0Gjpxatl3n5np80MLlQIWppwdQ0dNsijpFQAy/fw0SfXZTvz8zADqbSixRfpR2Sgf8KaSCRXqaIdmDzJTP8SYy3R0r9iDcsXuqQRwEb/Uo/1H6OkpEQKZP89b5XXHJI+GbHHhDTsv0I/SCSS8iD4fwwgkvLiftIcpP/0f+3thAeU+EnKC+ZF/Cuv6F+H9A4rcsauzEAyZOAUmbp165bndQ4ZMuTChXN/cXb9ztNlbd+5Ws0W7z6puvWa5TTPU6ljWIG8++JL35Hzrz3I6TPYx7Djwg9fyoqZjFJWl5pDpxWgl1/UgdHXatYb0qiVSeWqVWrUql6pRrWJ0xes8jxmbLOkjanLUo8jX7JR9ZqTDAymdzRafenaV6AUFa2f6+x3/OgHpVYoVmpHjljXvtWC2rX79Bu4cMeO6yQYRh4sJiEgUnLG/WPMmTOnTp06SUlJkZGR0pHfG9zDhw97enr+Ptz8H8DLy6ty5cqVKlWCT0NDww0bNvx6xj9DQUFB48aNYYTaPxESEiJ9BQQJ0iQvL69ly5ZSmYl/qkolPH/+HMacPn36r1/8FaRnXLFihRQyTogNkOBeNWrUgFf0Swk7oCsgQvi/x5QpU/r06SPV2fsDAQ9bvXr1X49WJMgMJEPGD7dSs2bNPn/+LO3b2FhZ25gJiCFJIj09nSRpjoWf6lxOPm1uNXLIyLW9+6+8dC0tM19Pcej4b89t+0xOzULbdqW2bbtmzoJtGWUqz6CIAaOXJX1mMhXoUZK+bbuZlau1pGieIPUc4h17DY7YerVLzxUdzJ1OXUorUqEZs3a1abnaztonI49VUez7z5mduk16+DSbEtCFq48N249YtvRwo8b9+g1c2dZw9K4dd/CiE9JoiFJQYpLdLNcl0k/7cjpp3bo1EoXO2bNno6KikBguAbYVlIfkWZI+JWkijQBGuVyjkGLPCMkbRokFSY8dO/bq1SvpzAcPHrRr105SBjCglMaLxDlIA0oj60RIf8JLlnYk4wsjL1iwQHoEuJGU6won16pVS/KMSX+CcAH9JJUtl8ZEP3OHpZls375dGgcGLCcS8mfnPUn8Sc01pDfzi7oCAjt37hz5MxsXiZPhxIIUK1euvHbtmkbs46cTi7T+Po8K3km5YpOeFFitXD9lZ2fDqyjPrILjknNPulyqefHH6qr/W5AZSIYMbJLAcFSrVi0lJQUMBPxIR7igTlNRCeHSBmDuKRJdv/bE2SXIyHR0/2HrHr7QgfpQECivWLXn+Acji7lDRwUOHRxtZRpQqdLIsJj7py+lVa8zqOcAzzkLo20dlrRpOce0Qz9JrgCxqXTai1eT+gyc33eQS7EKUQg5Lwizs109YWJ4CUHCnxGx561tJz9NSv2YqnLs4WxkMvTBk/RK1U1270syM5ttYGAuml1lVu5XjWjYwYqBmSv3RElGFs4pKiqqV6+elNwKzxgaGoqzZWlaWvSSHFBgWMF0Sra7fD0G/SQqTixUWm6awdR+/fo1OTkZvxkRzZs3lwqES4ZVsrxgcKWesxqxmaw0GfhKUjm02NpOqoYnnS9NVbovnA/3kqqJwxxg2tLI0mjwJwxSbsRJMUUXdvbt2zd37lzJmivFJrZIZAhWbOEqEapEfqB+iouLgWWlESTAZC5fvizRUvmNpKewsrLKzMxEYp6vNEmYlfQsSOTdclek5EWU7ihNQDpSTn5wXHr/5feVJl9hITOQDBk/forWr1+/sLAQLIJkgocNG2ZgUPnd25SU5G8pHzN3bDt88fyTU+feVallGbP76qDxLsV6BOfVbNxknf/lVoZzYuOevn2rbdTYzmVJiKHpGAMDw3cfOZ+A/ZvCdj5P/J6XhVo3awDko1GU2doaCYJmwcLFp85eVuvoOo0asYi5fP1Bk+bdL9948/Tjna+5JRYWCw0MumQUFZ88ldW04cIPqToK6arVbefqvr9V60kN6/fnOCa/JLlqbYMJkxfWqFEDLCAYVpgzTN7Y2BiJdlD6wY7Epj4NGzYst+OrVq1C4s9zMLvAOkFBQYsXL5ZaHN25cweJtVk3btzIiT1bYeSWLVtKL0oaISkp6cuXL5KxhhOGDh1qYGAAJ8MnWNimTZsiUXPAy0xMTAQLHhwcDMwn2WtBXNiXRqtZs2b5mDAgGHf4D1GlShWpEwSIkhs3bsBvAukqkESS8oC7AKHC8SVLlvBiHITUMwkYSCpYDo8P58MIUgMk2JHEVk5OjlQ3FvZdXV1/H3kBzASvIj4+Hp4CJJ00bbhcOsfa2loqOAQMNH/+fKAfuOPUqVPhK6kMObwieJmmpqawf/36dSMjI60IUJzwCRIKGBoIT2JcZ2dnJKpMmCRMHn4f/KLGKhRkBpJR0SEFUsP/alWv9+VTKkcRpB7LikGDhjRqUt3MzKx1897t205t0WbU/hNXlRq2eWuzload7DpNOXriuZ5DeSUlB44/atluQPIXTaGCa9PeAs7JylE1qtcWccBtHCMgjkcaNdmmeRNaRylKlQP69YfblRQp4PP0qQs1a9SVVnVq12nQoElTPWLepGR06T6hYVP7tK+qKZM31KnVq0yBihV0B2NHM9OxzZv1rVXTghUQCKlefUa0bdOrRauWZUoFjFC5ahWVRkmQOjFoGwN+xYPdlAwiGPGnT59K6gdMbdeuXStXrgznHDhwYObMmQoRGrFd97Vr16SuQsA9kiKUICmJx48fwzj4nQkCjO/o6AgjA69I0qpNmzYgkhixNh0ADoJRnjFjhmRw1WLHIzDitNjJQvJKwRG4SmqUDp8wH7hp7dq1ExISJN6CnwVS/wskVkSFa9u2bVvuzQPOg2mDuV+/fj2cLxEP8A1MPiYmBvZbtGiBRD0EHADXwpxnz55d/jiStoOTT5w4ATsdO3aUpl2pUiVJvdnY2KSlpcEk4f8M379/l1yFEt3Cr5byRrTA8fBcubm5JiYmSFQ/kydPljyE8Oxjx46FS2CQyMhIPz8/9FP9ANFKz1gxITOQjIoOMNY0ZglUv2bjrPTvGnUpUBDDo7ZG5g+fP23W0vDVuyL/oHNmnWeH7fotNTWjQcNmN+88DQo+amk5PjlFW6duh6PHbxl26JSalgd2qF79htKwLZu3EjhEswzN/1hYqFGlKigQhtUjHFNHjx4z/OChvSxHtm7dMvVTMhysVNXg/OVzL9+8LlUTYLcMKlciSLRp48FGDRw3eB2N3/mwWhUrO6uxh/bfqF6zhVJHfc1SNmji2H+QR7dOIzLSSyQXH9hlkG48BxaQkdSGu7u7VPgOLCaIALCtwC5gQ8GYgk2E4/v3758zZw4SnUsgEeCrgwcPTps2DYmCCRSPZNORqFfAjqempoJekWyrZIsfPXoExhqMKRIVAwga6dpv377BHGA0qVuSBFasmwe2WOI/CcBAMKwUcgYaCM4BjgGyycrKksKy4S5wL2kHiUpo165d0hwkcoqNjYXngpMlryMcGTVq1Llz2I8KAIFSXtsbMGnSJPRzVUbagQH37t2LRCKRpi21bAf06NEDpoFEqgOdhMT1HrgLEnkLid45eCJ4tzAOnNm+fXvJKQd3gdfi5uZ2+/ZtJBYRlwaE/xC9e/f28fFBooqSNZAMGRUXwEAqtRY0Q/1aDVPefwBzBITRtLVZl/5jSwn0MDHZoHqDM9efG3ca19Js7JVrr6vXbFZQrG7V2s7CYsjQIQvq1TPPydMZGVnm5ReyLF2rdjVSr4Ef3JWwoWRJjtIxFCfKrHp16sMJag0YR0ZHKA0qG1CsTk9rmjStz/FkSWlu81YNlZqSuo3qlCgVBEvWb1qT5rB+6mg0eNpk/zYth9et3nlbzOniQn3bDsbALZmFYIjtZ84/0rxhV881YfOcl8TFxcJNsY0WMAOByQbrBn9KAQJgFps0aQIsAp9wHP6U+ikcOnRo/Pjx0jo//DAH+3j48OGpU6dKV8FvfImo4FvpCJj15ORkiQ/Atk6cOFGiNyMjIzgH7CyQFtwFzDQpAs7v378/XAvaSCfGI0gGWpIRSFQncEnVqlWfPXsGuke6C9APfAvnSDRT3nYPdkA0vHjxAvSH5C/18vKCI3FxcYsWLYKhgLpApcEgkvMNnqhVq1bS/NFP3TNlyhRKTJDixWbqSFwHkhgIRJg07fI7dujQ4dOnTzANeC3wLUweNGJgYCAcKW/sBG8D9iVeL2eakSNHIvEx4R0CKUr9LIYPHw4zgVcnsXI5u1dMVOiHlyFDhJgLwuGIa9jhEUfy6PLtD12HLug0YP7hs4/UAvpWWpqrRcY2C1q1nnXht8/S4r9KqSsoAapgBVy8gEViwin8uMccxjEUjV1hJVpCxyOlHucNKRT6t++/nzp793uWqkTJvn6f/i2zhOYRxSMVodbo4D48xeAcI5qldHo1K8A+z7AILCSYTTC2hFbA5U05hqCUKgodOvnW0My5qeHc/n2mnz1zV6yvzVCsBk4i6fKspooOYIWFCxdKXJWdnS25yIB4JJ6T8b8LmYFkyAAGwm0RYAONwgh88teycTO9fWNuPXirv3rvq6f/1vjDVwrUyN0roU2HhdZ2Mz9+yEYcphwekTTS0DQpJgyxAqKFnxV6SFZQauhvuerUTHXM7lOUgIK3xLXv0Kd2PZugLcc9fXaZWw9xXuiTXcBGxh35lpFLMqAMQDdQWg0O+UXYYYfdYhQFhhK4DT51uPwB1lM0w2qvXEsyNptsZDLdN+hcToEWGA6klpYS9DTcl4SzuJ+unYrs5MnPz8/Kylq1apVUhQHY6NatW+XONxn/65AZSIaMHwwEUkZPEZQgbNt70bLbnL1ns/eeft/RepSZ5aQGDQc4OW/OU6IJc8Jsu457lvhOrNqG8AoCTgvFCwkgX0B56BlWQ/IJZ64pNehrumbwqMXJ6Zxj/9mfv+ufv0xbsDhkzvyQ5M/suMlrX74tTf6iu3zz/ZiJi5au8PmYnO80e2VhAa3FWgiROpam8A0YhuJ42Age6XhBz4tFA3iBHjZogUmHSbt339HokZJmQRIVq9CHT3TM9iuuayJvP0oh9NjOCj871FVAlNNMQkJCw4YNu3fvXlxcXH5Qcr7J+N+FzEAyZPCSAAIeYsHyM8ydJ2nd+i+wcVzbuP2g326l5uYjH6/rJh0nEywqJHGrBZZnpGKhPIc4gQe1AcTzPSf/xbuPWg7lFHN2jiO9/fcWK1Arw1HOi7dPmOq3e/9tGqF9R265ro3JLkJzFwX6Bh36nMFu33u1zxAnikeXr7zr0nliygf1tEluHImSnn8+cviUnmAZGnsGgSIFFhfiYSgetxESUETwCVaHtCqk1pWduvp42ZqtHSxmGnZ0cezjY2I1e8CIVQXFWoYTBVl5pYOf//6CH9GA4lv4uS/9+X8ewL5arVYKxGDFNB2apimKkqLdfj1bxv84ZAaSIYNHHNJp4IMpUmcDGYAZ1mqJO1czHjzILqWQBiHnJf7mFsNYHD3LILF3nE5DMBRNEzok0DyinyQ+dezd39K+t1/wrpwy1LXvLIcezo8SSRMz5wWL95uYTwkOPa4X0Olbt6YuXvk+kxjn5B+28/HXQtRz2BqLbjNyitDm0IShQ1eEh1w6cfjl0QPPhgyYb2fb9+3rr0qFHuiHo0iBJvTqMrzmhBkF0wOY0Kcv0qY6rTW1dm7aZlJHm2Wx+z6fuV5k1WV26NZL4kQFceNIWg+XsKTub5IQ5lSEnXuwcdK+6FT85TQZMv5wyAwkQwZ2nd2+lzFirFu/IYvHT/FVU4gUcA2VuB0nm7Ye0950ZvO2A85cuKVQZIvnY/nD8ywoJr0OpX9RAhmpCHbRivWp3zSBIQnpWWjoiA2bQ++OGx8yZkzovbv6YcM9xo5zZXh07/mbiU5LXqeU9uw/f+xEf2+/0469Fw0Y6ha74+7UWYF3HuR37j49POa425rNRQr0IrHQL2D35SuJgcFbaVwfm1SolD88RzjqgdWTbHpWqfNiz0MJD+P2PGzVcebG0MReA9fbdpv54EW6xEBiewdMWUq16m+xDwZ2QsKA4iZpIDGd6M+ggWT8/xwyA8mo6BAQW6zigAYGj/GY6RLR3HDi1TufKMQyDJWcmj9hUuC0GaEnzrwQFUGZZJ3hEoZjP33KHjrU2bGrU0DgNpJHb5MLvf32PE9S+/pddXKKt7Vb2L37MsfuS2Jjbp6/8GbsOBe4tlihjt9/gmJReORRp9k+Z84mhUec2rXn5vQ5AV7+h9IyeXO7UcvdtyR9yIUBr93IOnP+/Ygxy/YfvMLiIDhEMIKOlHxqLEPrgCR0JAcKhkboazYXHH6nrdF8Q+PpGzYdJtifdVXF6VIcn1NYovvRi/WvIJCiksOCSeo/JF4kQ8Z/HDIDyajQwAv1HPIJSBgw3CM1D6kRmjAn3GvTjR177+/cdjFk8963H78x2PWGo7TBRjMsKi1TgxB5/Czl/KXXPXovjIp5dO9xTnoOSwno/JU36332DhzkPmqU/8FD91kePU/8zIo1EWiciKoXcNgCgUPmBE6MyMLr4QzLq2lOy6BP6QUHT1xz94wNCD7y6h0xfcaWMeM8QsLP5JWgy7deDxnt1LXP8GWrAtRaVFyiFPUKQzE0joITNBSHsnJRnwHug4a4FRQJ8CeJRRoiKU5HMASD9iScy6H4v+lZY0gVHP+QV6rG/MogXgOf8jK9jP8ByAwko0JDDBVD3bovnz5na0YZuv0qs4XJxBYdpjdrPaRdyyFtWnZJ/vSeRxpxYyQ9gVdKBGTbeULC2Q/ROx4OHundtc/8ybM8v2VTbz8VDhg6w9tn56dUfZlSICisOSgG91AA4uF5rYDKN0xF4hIMMBfJ8Ho4jeY5WkBXbr7q1nuqmeWIrTHXvL320MBMX7Rdeow5e/np0dN3+g52KizBK0E0pWcZnNFCY7LQA9Ps3X/FsMPAPXuv07RYJxvzJS/54Eq17IP3n3NEtfS3wCoQmu4VdvtLKTwm4hSCoP9RGVuGjP8kZAaSUaEhaaCBQ1Y5dHZb6Lq39/DVpnaL1mw44ukbt37Nnk3+8TQFpEPzwB+4Ew9eJnnw6E1Q8JH7j1XT50QFR9149Vm4/0I5ZrJ7SOxhJYVevPuo1DEqjaDTYcHEsKB7yB+L/QxwASPmDOGNB6HCkxxPYdmBeLGSAsgi3Lwu+XPWh5Tc9WtiL5x9np3BzJjhHr/3okKLjp66P2d+sFKLtLg/EBI4XNYapsTQBHDdwwdvTEx7fv1SzGCe4aVCDNhpyGPi+a6m7n7P+5t5qnDHfIS6uvgGnHqIg/y4UiDLv8NVMmT8kZAZSEZFwo94Y2mZnaf0OE+eohitjn75pmj2/BBjqxmePqcKS5BCjaUDdmNhW87AhnB6CX/g6InobSf2H3lhbOHSydHd2HLO5rBrq9fHW9gMj9uWAOJDjM+mOcRQ2D2GRH2joQUSDLqOQRoW05EOITXPq1leQZEUaBhE0IQepoMEQuBUONGV4lgKFZWQaz1D/DfuGjZ8QVEx+pbOTZ3msWjF5hlz1g4YPGX27IWgfhgxOFws5SBIEo3GPIdIPQtCbU/87SWLt6z3jd0Sc/H1VxR6/DLNEYgjOJESS3RAhDxHlRayRDKDLOaEDFm3p4QheK4QRJUOU6EMGf9ZyAwkoyLhLwzEiq1whJs37n1O/abSqLHy+KLx2LDXym6iz4b4lE8lOOUUiwicr8qKFW9gS0nLXeURdfzsp0kz4vyD7s52jmtnNM5v077rN16q1TivCNiKx4sooH94HUNpWR6EUbaCS/ys3Hfm1aZtN10DDq3auM894MDp62mpOXyelgNO0jO8lhQTUIHngO2ws4+nGBqo7OatV1Y2QydMdB83bs3q1TumzPR8/DyzTIOmTl9QWqaG81lOLwa8cdKG6Yfi1Wr62MkrHU3GNm7saGU/uGnrPuYOKyIO39AJiGJIKUNIT5Ec4jWsPpenh67c2N119+C1e0uxXipjWC2Oy5Yh4z8MmYFkVCT8TgPBPzfvPLa07XHy7I13yen3nr7Wcgg2UCrDRszZtv2kRqz+JnY4Y0HZqJTksKFTDxy5/y6ZOXUu/fCJ9AVLdgVuOcNyqFTB63R6vOLDKQSk03IskIoGoQcfs4bPDW1stbihjUfzLpvq2/vWsXBt7OBe13xlfZP1bezCm5p7tnZY1qbL9MW+2/b/9vL1V72KxR46itcLSMPRKpbS0jpKWUZ9eJenUiM3t635hair4+yPyZqMTE1QUNS+/QfLuQevVCEGayAB7d1zuqNZ/8Dg02/flRIk+vipaMGSKIee89KKMeHhKnZUKWLhG/QwS7E2ZlsOQv3W7jCd7qUCiaYvQsCgMgPJ+M9DZiAZFQmSo0pcINGzyDsgYvCo2UVK5LkhxtK+98v3qfD7/+6jF6lphYKYDMNiVxaula3XCyAuFi72s7SeMmlq4L6DHybPDJswxcd/YzzF4AJuYLIJsogRysC0awR0MzG795S1hj0WVTdb26LX7gbd9jTssbuyfWCDzmsadnGrZbWqrvnGhpax9cyDm3f1adNnVeu+S4wHre7QfdkSr6M5Sik+QYNYDQ4x0JQyOr1KQWdkEi6LtkRF3ujXd9GHD7q5zuu8fEJy8suU2nINhBkIF2ggkPOcNR2MB+UW4Lp1RSUUTP7Og7QmLYY/SfoKak9KOwWCPX3vqf3o6XkMeqNi2k9ymxJyJF2lU2tKxWALGTL+45AZSEZFAl6WxxQEJvjc1Uc9h8w4ffX99yLUqFW/dd67GA59/VLs4NBLrSFFnvohlUqV+mu3noVEHtKQKHrrvaXL97QyHLVgSXj0tgQWZ9BwNEOIAQVIx6IMBbIf7tHIbnE9y7W1rQIMzCMr28Ub2O+q2iWmsp13TYvx2y+83n8zq5Hd0kb2IVXNNlYy86xh71G3x6Y6Dv6NO/t16Onb3Hracv/4b0UczAf3yhMonlYxegKUTWxcwsRxK9zdwr09t35MUWgJ9OZjUb/B04uKtJzoAiQZLSNW3XRdHtDRdAhBobt3s6ytxpw+d0dBCrUaDrl84S7MM1ePFoftdwnanq6mOMSTPP+F4Mb4RbjsSlBhxsV5QxW2mpyM/0nIDCSjYkEQ10AoHi1aGdC537QLd769+Ybam0+7e1/5KQWNHLp45DAnMMFiAugPBkpLz7dyGLDEbXNmPkr5jNZ5H7WwnVqqQSQrNZvB/jc9w+to9PoTP23J/hbdNjTo5l/LyruaqU9l27Aq9rGV7aKq2YVWN/ca47Tlaz5SIjR2/raaHdcbGG6qYhJhYBZW1Saicfe4hl1CWnbbNHBmfBOL+WPmxt59kU+zILD0lK4E8XqYk0aPjh25EBURz9Doeybt6bNr6gzv1R67U1OKaRqHZQuYPniC4G9cf96+Q79b974+e6K1tnZ2WbqxgNQ79FuVkoUTWX1iD8RffVggICWmGRzgl82ipXsOxz57l1xM4GfCPji5JoKM/zhkBpJRgYDpR2QgkkMjpyw26Ty2U3+XQRN9OvV2v/Bb8Y7Yl83r94/Ycgz76GgVLhEgMlBGjsKmy9DYXZd79HOxdZjZd9DSTt1n5pdgnxdFawVGodYVARu9TWaGjItoYra247B9DXvFVrNc6zjjkIGFh4H9prqOkQ27Rja3jZjltK0gD+UUoKXrTtRu71O1XYyB4R4D4wM17eIbdNneqEuk0YA484HRjqP3GHbychzukVMkRUPoEa8j9DgTFqBR6zMzS/sPnBUedf7chc8745+5Ld+sJ0RvIaWlGCzgCAI5zfGcPWfD9q0vHOzXGtuM/lCQPWHJtqf5aMiCgP2XH6pBtyGdngQ2ZAk9k8PyUfcenc0p/qzA7Y5AJNK4K4QMGf9ZyAwkowJBoyV5vAbE8DxBUszX78qLVz9GxN6y67S0desJbZuN6NF5hkaJw9BYQYurpeGkG3yhTk8kvXv1MS3twbNPM+d4jpu0QksiBgcNkAIOHmMPn07q2M27rrV/A/vA+pbuNdo6L153+fE7fqizT+t+K6vZ+Ru09avT1nW55757L3Iyi9EKrws126yvbhRayTzcwCq0ksnGFg7hXYfEWXRZ7Rf52LqXn/3gSNsREb3HeZ+/95pABIlKKEGnAdYQ0JukD6dOXV28LNR97aE5LvuMLZZ/eKu4c/cDzSE1STA4DA+XbyguynNbGT5xauDrj0QphdL1fN+V0au2nSrFceF4pYkWKB2iNZxWoVXeKUSxv914r6NOfy0qo1QUrUYCrsP61/jB4v8Vv54kQ8a/BpmBZFQg4FBkjqRI/ktq4YULz8s0SEHiBflHL9NXe0Y6dh0TG3WEF31r2J0FPMSycLJWy4Jx15GoVE0uWbG+X/8pd+99JLFUYGhGw3FMqQ7Z9l/VvPOGSmbrG3YPrGO9sI7ZnGkLdmWXoJQyNMHjYFU7z+o2mxoYuyZc/XD+ZtLrNG30vsQabd1qmGysbrelklVwLfMw436bjRznz14ZnKlFTsvPGHXZ3Ly7T7vu7oOn+yam5oIIIlkcEY4zhwR08dK9LRGnHr7QzV1yKCT248L50fOcNxWXoDIVLQWR42QmDZ+bJeQVo1wlDsyb5R1tPe9IxJknIrEwiNPrCFBuqEihAQodtHb70eepmQj5X32pw3EQ8Jq0v74+Eb+Sj4hfT5Ih41+DzEAyKhA4TDcMkMq719kWlv0cegzecfSoBvFFBC4BwHA00IkofXDXHyTQej3VveeII8fupn9nTp56fu9+sk5La5W4mwPPMbiLNsLMFL7vVWM7LxBA1mPiDz7imnWaOWlp1Grvk0dOfHyXjYKPpTbpvamypVfbzhvuJZU9SMq4/vjrtael9Yxdq3T0qG6/ycAyoIF1pFEvn+vvC3NYNo9C05bubttpXavBHq36Bbfs6Wvcz+16YgbMkKMIjsJZtFo9unTzY6e+C3qP9j92RXXtunLRwtjBg+YDs4rtxnHIn0pdNG9JUO0mo4zMljdpM2vorK31+rsv8jv8/HVeSREwGipU8UoO+W3Zte/YhbhHhQ+ydM+Lef9zz+H5/kEQwq/kI+LXk2TI+NcgM5CMigWchooYlqeevH45xXl+W9tua4O3p2UyxSqBwvrhh2MNV8oR4BP1Gzxzc/jpgYOXBfifMDEa8PzpS1qLLTSHy+2wakpI/qY07u7Zvlt4Ywv/HmN2fFWicbM3OS2MsOm0opXh7CHTdpoOjjAwX1/DPri5te/ZawUXrn89di758IXMGm1X1DLfVNMhtIpNcHWLwKb2/pNWHPtQhPziEpoYD5nmui322peWA4M6jopr2mPNJLfwQj1NkiVwYyy+eLT36DXbHtP8Iq/2GxcwdqJ/wunXllb9r1y+Teo1SlUJzK1EYPZcft++s5uptXftWlPbGM0xaNW/RptprTo69ejjoiTRqk07+kyef+XFey3FBZ1/k5ijSVawIeeeEDTD0CRuh/e3oAVJCNKQ+pv1fWTI+O9BZiAZFQgCztgUxGQXpoyky2iUqURr/G8Ytpu/aElsTjauCf2jdjUoIhY3QsjIR2lZ6M6Dsu07Hk6fvC49PQNrJFwMlFGQ+hwtGj0nyLiPv3nfMOOuPq3N55787duHT+jyVcVa/9eNO3g3tgxr0m1nFfvQet3Cm1ttOniiOHpbUszOl7H7PtcyXFfLNLRxj/iWww40HLAddkwHHzXsFhC860ZiWiGINaWAmnT1ruzg37B/UKMe8zfuSaBh5jwrkigq01BnrzzMLkZvP2n8wg4Xq9Hbj9/VGj3Il0yFQoNQ5LEH/vuu5PBIQaPBAxc7z4qL2vG9y6AdNo7+BtV7LV0f/V2HChFSwY0oIvJGytt8XRGHpqyPAgFF6HEy7K+v7yfKG13LkPFvQmYgGRUKPJBKWQn19nXe0RMfw7cnrgu613tkuKHhgmYtBjx5/F7kHgL7lcDGcuzhw2dGTHQ3sZ02coK/qdmka5ffgXrCxeLgPA4XFLjw+JtpX7cuM2IWBt/vNzWi69DV+06/9Qy85h30wmrAthrtfOtZbK3TZYeBzcYaXfybWaxft+H+vsNpB46nHbtYXNdoTU3TTfW6bm06eG+V3tF1+uyubre5vu3KYrFoto5BSYnqKq2X1uoWWbtfeJOBHqZDFmAHnOgH4wScMYqbPtCIptDdxIxNoXt2xB//kJxZpMekMmXVxksPkzPUWqCizCLNvLlB/fpsGOV0rmqTGTUbDA4MSZDK0xXqSZKj1Ai1nbTuSR6Vj1CPhQH47gIooL9dFEGlguFRTk7Or1/IkPHfh8xAMioSBJYh6LXum43bDe/RdVW3Lmv69/Wd57zbx2dfXOzxslKNuISCVRLDopL8sjevcm/dS3NeFGJkMt1lwVb2R4FrDvEMw+vBEo9fFmgxystkdOCddBRy7FHQ3svm/Z1a2C6ra+pR12xzDZNwA9PYSjbbK9tFGZj5V+qwZszsPdE7nwcEn79wPa+upVuD7pEGNmEGNqFVe0TW6xVTydK/mtWGOsYrlrpfWO16vnWjhT0HbR44+5SB1ZYmg/Y17bvhwbdClVjbtESnpnhcsvvSzaTQ2IS3X759y1ceO3encTu7/SeuR+w4KJ2mBKmE0IOkdMde82rWH1G9w3K74auyNUgsmsrTAqWlcVyCSkCGYzdYzPU6/FbVaVl0AULFerhQEGUQq9MThB57KEmWozhWzxIMDMBTYtckEvEaxGqlonli6CCL3Xc8jTc5o0jGP4PMQDIqEnhOoPlLl+7cffA+9ZsqO09fWErqKKQGKyoqG5GBcIYmwyBfz7gNHodLlCi7AJ04meY8LzK7MJfF+gR3FAX98TFT1XWsh+PMbSYjghcFX8oV0NMv9IvvyLRPYBPbwNrGoVXahxsYRxtYb6/tGF/ZOsSgo+ciz9tB4Q/WrT909MwHy+Gba3QKquwQXd1xd9UuEfV7RNZ0CK3dKbqFQ+TQcfubN5vZusWELdGXoo6m1O8S3HLAocY9AqKPX6dZimZ0hKaIIZSpH5O7du5/+bdnKh5Hu11+lNLRYdSJ3x4DOShIPYeozNLSyfPWdrQab1Cli12PZXtvZw9f4luKkJ5HhF5FIwKIArgFxFCzAW4HPhRvufTWeIbPqRcvs8rYz2oCxlExXBlJlxI6hU4jCi++hCS37t9fTJC4zZEopPRiztJfohFwNB6HNxky/hlkBpJRgcCwehxjLfYmANOpERgdImHT0ojmEE3jzJ5yBpo61rer/aKZzt4rPSO8fRM2Bp4pKCtixf5y8NufYtC1xzn9pscMXHDGfPjGjv3c9l3O8Nh8bbZrQhuHTfXNg+qbRxu0BdaJMrDcWrPz9qrWW2pb+85dedtp3iG/jef2H39pNza4nuNmA6uI6l32VOkWXbNrRN1uMVXsIg1arJ6y8NLm8EdeviGgY5KyaJNhW6pZBLbpEeq0IkahJUGU6EmlIOi/fUl3mrV0yhTXzTvOO7mGD5i8boFHfIYS5WlBmyBOUL98++HY2cf1Gvdxco5+8wW9LEN2k1xyaKTDaU4MjSg94kDtlQnIbILnla+l32lkMmHZyEVL5yxfO2G1z42UnORSfSGLFByv4xnc6JWntLwwa/FiFcsreUEpIIVYg1ViIO5nxTlcaOH3nCRDxt+BzEAyKhAISqnWq8ZNn91r6MwpLmHjZkc5LT4w3SV23Iz54XHbdXqtWKLmBwOtdA+7cz8zR6H7mqe4dS8nJPSKmKHK4W6nSEuwyM3vwACn8Gk+510CT05ftW3LrscdbF1se/s2tfRpbhfcutu+Sh0iDUxiDCyiq1iHV7XwbWC9LnKvYuDQ6BUr9/puPjF4/rbqtl41HWINLOLq99ljYB1SxSGievftVe2C2/cOvvBQq0YI9EpiLjIavqWqTXDL7ltN+/oFn0j0P3R7nFvAiEUeg+d7D5q3xXjwOps+7oZ2C816rm7r4GLea8YsVx9Xf/+D5x+mqoVchC48f3/t6ZfDZ95OXXagWWdXp5UnnOaFz5yx9EtGNiVwnMCrBNRntser9DyWZ0Yu98skUb6OSKdRtoDCjpwat3j5mPkLj1y/lY9QMUKvv2V9zcsXm97pkKBBfBniVCLjSNTDi2VScbMiGTL+KWQGklGBwHJCVm7RyIlzHQfN6DF8pU3fFe3tF7Qyn9LRrs+eoydZ/KsdayCE1RL/LTe/QMnlqNXwGz+vEM2ZG52bT3Ac4gU9jVRqFi33j+853XvHzbQn2dx017DlXnu7DVp57GJxWwfv2sZr61vG1jTfZmAcZWARaWC6sYrZ+jZd12+MTZ/mtH/hkrj5S0L6zoyobrWuulV4FYtYA8twA4tgA+stlbvE1O4eWtfWvcf4zdvPvlvse9h44NpKlqsNbAKr2YXWMl2Z8DD30TciX8BkAFRx/M43F58TE+fEW/f03Lzj/QrfSysD9meq+CKS3HH5nsWU+QHn7rbtN92oy8zmHSabdVpVxXBNvwnHTMyX21iPepr4QUuT8LzwLBt3HcdrQwIxaoX/8+8KNUeBMNIj7HNUcJhh7qRl9Z6/btS6SMeF/qk8Xl4ixFUxhtXithS0jiI1NAgkjuRx/wdW7FDxYx1IThiS8fcgM5CMigQer/cQHFILqJBDBQLKotE3NcooQ6UEjkAQvUm4HSowkPOytWOmrus9zKX/8BWDBm+wNJ+Zk1+CW6AiHYVUb9PJ3mMCe02JMRq8NuZ48tcilJaDirRo+6F3jUzc6xj7VWkXZtAusopFnIHJFoMOXq17be47deutN+jI+c/Jn9mLV7+ef4Z6Oh03aL+2nkN4ZbPgGjbBtbqEVeq0pW7voDq2y8cvjO8x0KtVh+kWvT1cgp/U7OrXpE9kIwvXd68zeQYxhBJHa9MEQ6KVy4Oc5uwM2HTHZ9ONdb5nPn0nQJ4QDEgoVSFCL4qRk8dJ98An+06XrAm728DBw354lHW35U5z1n34lCGm/GCXHNAFocKFFyb47Qs++kBHFeFAOxYXXcWLXogvZfh3ZXz05de7Ximu5qLJ60KGzF89aVVAyIkbnwiUR2N3HJBWnoZS0qySpPU4Zhx3lcXFyGUGkvF3IDOQjIoElgKCefHqbVJKxt03xTGHn7usOTpmdsygiWui4y+oSJGB8BI6S7Ho5MXkrTs+hG97udTteFTkmxPHPuLWcbgeglqPVHdf6gaMPzRy7k37MfuMOnvtPJRy9srXASPc2lnMrNd+rUFz32rtowwMo2rZ7a5iHdGoW4Rh76CDV5WXXpRtP3L/2Knn+w8lxiUUmg3bWtXC06Cte1XzoBqWG6tZ+1fuHFy/b5BBxxk7TqeeO5vsYDvDdd3Rqa5HqlosbtY9oLXd2vvPckgekyRwDMVh1twcfnr3jpfHjn05deb7leu5L19lCViVKJFSVVykAIWy/8JTsx7zarSeYjMqzmik75q4G3eTCuFaQhyHwdEISMtoxDRb0ut8csipN6xQArSBw92AhBjcIYKmSWCp1RtDgJSyS4ppxGo53L/o4dfCWf7bu8xY02nqimFLfFZG7H2clptNcAUU0jOirBIEsYK4DBl/AzIDyahI4BFF6YNCgz38QjeG3/XyfzFoyN7WhitNLZzidlyRutJJixlgxAvy9e9Sij5lc5/y0O1nuWOnuGOLigUDAToqNROZd15j2y+y5/i9Vv39Zy07NmfJsUbNZ8xdeN6qW3Qjo401DcMrt4mpbrW7QfedBh3dGlu7efk+th20qtsYj+5jfUMPJu0+n74l/qN59831OvhWNg9o2nu36dhzNhMutuy2vtPIFbhmNa7hrScQcl5/vJ69Z+veoW06rbhx6yPLS40YKILR6Wh058n7sbOCO/df5rJiZ8S2G3fuf2CwmKP0FKYqFglJ77M2hl3sPymyvtUK68khgftvvXybV5SH3WgEKqRZFaKByMpwNVOeij55c/Cy2FJ4fp3YqJsiYBNoXkGhgG373mTmYtLCMdc4u1esykqKpcZ1BEfAgFmUkMajXQ9TZ2w54LL5sP245X2d1nYa67LAPyYq4cqjtILbr1PzSTENlsFePuywA0orw2WCCjQKvLjEUxpWj2mRIThSakOOfaNYR8F/Fk4OsftTQWYgGRUIHO76RhWoSsDw5WlR/PE0Y1uXzn2XX7ubWqoROMxA0oo6FkMZGQWPE1PuJH47ffvtnoRbw8bPZXHDIMxAPCIUBBo6YYtd/+DIo0X7fyu17LXYa8upIePWpOWhpsZetdsEVW61qZJheHWbvXW7bm/aK6ie+bzdxz5nqVH04UenbufsOPXmcqJi28lU0+7eTS19qlj6N+65vVnf/e0GHTXuF9HMcuHB82mkgNQ0ytejQXOj69mvbz8gpq2D2/2Hn2kWM5BSU8QhnubRh7SSKfNiz94ofPaGe/JKDcZbR4HFpjhcVYgh9FSZEr1IEhLfI1e/pEadPXpM2Nitx6LeXZec/e2JkilGAoMYnkE6vCIk8NHnHvVcFJfLwpUaPTAUX4T4YoJVliJ68solajGMUEwF+suGpRSrQJyCJUt4VsmyWpJSMSxRKLCpBJnFoS869CxDu+Nc4q4zryLPP1+//0ofF+/J3rH9Fm4Yvy5604kHYRdf+x6+9zQHZVBIxeHuTTTFMwwHN4Jn0FE0fus4DetHi1sZfxrIDCSjAkFsI6cFu5ar4pZ67je0mT5jcdiN59+BkMT8SeaHdRV/ce8/cGT8tLmzlqxfG7z92pP31x+9wBkyQELYspMEh7yCzw6fFTdh6YkvKnTsesrVZ18SP5fdfF5ao+Xyuu23VO+wqXLHsMoWO6raRDbs5jvAOep9NrqXmJdw6d3tFyVhu27tPf/mRpJ279lskx4BtWw31e0UXsMurLFjdHvHYFe/x7MWHZ8xf/fNJ7nDZvnVt19Uv2tAM8cQ674bklOLKZwRylCsjqAZikMRW0/1Hek3YMzGYeP8RkzwuH4rSUxtonSkimS0YLEvXnzZq5f76HE7Nm5Jth0R03vytrZGi5rWH7cn/qYoKHAzBxK39sYvIfz0/c7zY3IRHkIPr4JXIV5N4n/Q/dS0HL2OFQWQ9Kaw/BE79GmBJ0RBxOEXBFfpaaIU+/HwohmtofSgbCjEUIjWIw7kTgnN5BB0aonms5K88vZz6Jn7S6KODVrsO2KF/8SV/ht2HT92LymDRiUIFVE8nqSAc7BwqQqZgP5ckBlIRgWCWlfCIebImUsdLEd07u0fuTN956H0yJ3P3ddvX+8bq9NJZ/1szl1K7Tt85faz3N0Jz2Ys9D9/LVHyBQk8y3OUUqt/kZLfb4q31VCfbpPc91/5+DYdhe94XbXBxPodXGu0c63UYW0Vk6AqZtGVTPy7Td8+3//AEr/QLREnN/idcF15cOGK+HUbT0TufRIW/9on8k3LriFNu0Q17hLcwH758bsZn/KQTQ+Xhq3ndx6wynXL9UbdvarY+LbqFdF7THBBCanSUqAFWJ7SEFxJGQqJOD9vxeGQbU/vPlPnK3GWKc0LYrQ0jv2DOWfm6HfvvnP61PsLl985eZxoYOvm5HrJ1//8i6dfgGZYXsXoy3ikwm1ROfXbPE2fhaGZwLUUjctw4yRUVKgQIvZcwDxNIzgZ4RxWhhdAidG4TTkWhnq9uoQhVWKuLgVak+UZlivmhVKSLgE6VBFqHc0DfWl5DtRmEQvaCmUjlM6jRwVkSjFKL0OJ39mgQ4/W7nsxefO18cG3eq46YDlu/rrQGMxqAs7B4kXmk/FngsxAMioUMHtEbT/QwWyYmd0qS3vvNh2Xtu04u3GL/kNHLCkuEuOxMRiwqgyNgkMPtzYe08JkwvgZmybP9E79XIxLxnEglhiaJnNU9Nj5gR0HeFqP8bAY7L7Y87eRk3fXbTpn3xlV7/HRlQzdDVp61TTbUs1knc/uV2+LUeK3kkMnnkXF3g0Nux9/8GNY3N3I+McRu5Ii9qRYDAhv3Tnc0DHUYpBHtp5XcZyHb6Rjv1UjpgaceKA1Hb29ukNwY8fA5X4n9QzS6EmGA3OMXYqlZejQ0Tcjpga6+RwbPNZ92/5rON+Ww7UfGNwKCS+bnL7waMee62Vq7F5M0SHLcZvnB9xWiZ5GhqJJXsvzWoLJp4BNmNJvKtp09KpSeAecXkfCv1oGEUU0NXSWM5AHDMkyBN44kqR1GlKrxcUXYC4ERYMmowgxIg60SyFC+Qil6YU3pfpMhJ7l0dHnn4edfBJ55m70+bvLow71W+g9zit2gOtmownLe85dPWq591z/qIgzt3Zdfrjr8v2Eh2++M+hjGZOL4y1kDfSnhcxAMioSWMThHtY8juNiUb4KFaqQikIFaj67SPs744bPoWj+wtWnj5I0r9LQxRv5/YcsT/1SJq55iKsTiAFNEH3kcYc+G3rMvtSos0c9s/Frgw94hxxO/o4Gjoqo0nxdY6voBuZ+vSdvO3E3/10uguNXH3w7eSll/4n3B0++v3zv276Ex8cvJcefSPTYfKPP6EON2vl2GxyoE7tHgIogWFpBo9Hz42rabmjef1fjnv73PqkIBnulOAQyCOkp5OW1b/zEwBep1J1X+Weuvz574xnFI5LFxbNBMMBjlGqEcdM9G7ceYddtwY37aa9VyGhC8Djfc5mshkE64A4lidQIFQuEEuQhYjIQMp2x+TOHijR0iVhWLkNA+5+nJOnQ2yLqm4J5X6A7cOVh7LEL8eduuHgGTFnsPtvde4iL2/CFa4YtXusVfzLi7N2ws/dDz90PO/LgYRqRQaCkTPX7Ag2MlkOTpQxfpsdR3jpO0LOga3hWTC3SIKTimDJKp9QrdYxKQ5SynA6+1OkJhUaL/YpYa8EmRyL8qSAzkIyKBNxUgeEErV5Ql9GEBhfmEbQIlZJsTrGKw7KAl2LhJBIC8/0wSekfdt2xn9vEaf5aClOY2J1B0BNqMKPP0kjLQRvaDzwyaMmZM6+LTr94oUDo2G/p1epNq9POt7558OBZJ2IT0s89yfeLPjtqss/Kjbt9Io57h52ZsyLW1Ts+bv/ts9fSkrMQ8NPLVNS9/+G6TRZk5COFBrubtEifrUamvT3q2gTV6xbVqIf34yxawWPCUPOYQc9eSezaZ4HbutOpBejWy5K7rwsK9EjBIeASBYtZUs0gJYuefOTmuCbUbzWzvYXzouBLxhPCbpahh4V5iZ/fv/9U9OxTWVKO8mlG5sssbcT+w5O9IppNClix99LYuSt7T1jUZ9Yah+nrbGZsMBqxynl9/CLvOGefiPVbj9z/lHsvOftzCV0mFm5QCnhWJTQjVs3jScTSiOWQnua0uK2rTsVRJKOjkJ6FoyBqGFxgXHzVAo2jvUkFYjWIgscm9QwLsovC4eYCYgmgYob9XSyczEB/LsgMJKMCgacpDi/jo7cpZR4BRyc5bene383IYpJFl4kdLUZt3HJARbAsT4lr6ryeo7KKtQ495nTutWLwaJ/u/RfPWxrwKT1PdApxNE2CidfwaO/ZZ+Yj/K0mRHebE91jUbDDrLWT1xy26B9Uy3RVtY5LHSdHTXY9MnBmWJ8JgUu9z83zS5i2/tjM9ecGzdxn1TusmdHa5h08arVZUs14Zl2jGc1MnFsbL+w8xHOAk2fXmcsGusW26rOxrlVgPastLboGNuq2bPqGbXN9tszdEOTsEzR77eZxCza2sJpq2m2ZRaelARF3h03daNZj9v1U5cPvime5yueZBU++Fd5LU9z9rPeKudl5mHdg7Gvrrt4GjWYPcr0ydv3hTAa7y/JFoVNCCfCZR6MiFtkvDDqTiRQMpdar8hCKufj4YxlHiM49XLBIhJxkKuMPgcxAMioSGMSSiCCQ14Y9xlZTrLu4jJoUNHdJdNyR34ZMWD50zNKMXJIR++6AfVXTpSRCrz4pP2ehr7no8ctcNYVKlRR8x/yoIIeKtVyuGpkPXtO2f1CT7ptqd/Js1mft/M3Xhy/eX89yebUOC2p0cKlpvLieqVsrB/96xt41LT2rWnnUtg2oYbapStuN9U2j6nQIq9kmsI7R8tb2syz7Tgs/cP1WCuo8MaSKhXPVTq71e21u0CO8ZZ/QJp3cPGIuqcXAM2krI9Ean5gVq7etWnfgyeOylM/s2Ikre/abJEVLaxFPII24g74UorEzg+Yu25WWgQ4dKu5gs9Gg6fzZXoeUNMIeO5yTijOBSJ5XElqaI1x3nLqTD++ApHgyg0Rjl60v4XHMGy/pELk9nYw/DjIDyahQYHiOFBB/+8GTHQfPPH2flVEsKAQEFnaF906bbtPefQazjLlFEAOawUSvXB/6JZu+9Sht98HfImL2uq9an5T4SozJ0oPV1pJwDjr5MNN8SHhrx10Gjde16BtnPyP2xFv21mc03f1ECwf3pnZejWw3NrAJb2i93cAwsLZNbEOHHdU6hlbvuLlym4DKbf3qmQR26LJ++orI5xlFL/P0jtNi6tpvqmoZbGDlW6dXaO3eGxv1cp/huftrKYedV1JOkiCwHLp89eH0WW4OXcdeOP/62zf98aM3PrxLZ2BGAi2SFPUlrcDb+6DTnJ1GJsssrN0HD93o0MXToOEMgw6Lxi6KwN0XGCXiFaI3TMdyeo7TkURh8MkbC8L2AemUqsuCdx8O2XtCzSEWN+3+UeMASIjF3SxkyPh3ITOQjAoFLS8oaLZMrSsiWBqMtJJD30rZs7fSu/RfZmY36V1aodhbrVRAOobCDVXnLVjTs9/E/kOnBm7e+eb1V1IncgBH/0zNxL1KSyg0dv7O1vbhzRzi69rFmEyKrdfXbZLnnj23Mq98QOPdzrTs6te+Z1TzTpGNTYOrNlvd2MSrVptFbexdh8yMDt6TmJSJXnxFx+9mjV++w2JoiIFJcGXr7VXsdjbqudt80s6OY72CE+6WIETyNM+oeSR2SUA0gzgtR8PzZBQrtu4+02vg5CVuG0Ci8Zg+GRw5xrMbfKPNrCZ06eU+efYuV4/z2/YmHr3xcaR71KJdd5ZFHVfjjFY9EnAlUeBUcRmM0RFle5+mTwo6rBLwIpnzGm+VuHwmRqOVO+FkyPhjIDOQjAoEnuV4McEFftDff5By+MTjJau39x25qkGbgfY953hv3FOi1dN4cUfFcjqwuyA5Hj195eW7uahMr9UjikIkSVOUXlQDUkEALAVYxGaWoF5jots4hhgO2Go4KqrhoIAmfZZajfcOPfn12kd08Lo2/OD3gVPj2lota23mYtZlqYv7wfN38z/loXcZaO/Z1O6jAmt3nFfZcHml9ptq2e+p6rCtdve4pr2ijAatXxK4vwT4EOFaPDiOAnflZigciceSODGHha2MQBmF6o9fsklOjKMQM3RopE3PyXjxMS29iCwmcSNUFYMyWDQlcOu8+CvOoftKMZVhxiKwrJJiAziaI55oUa812wp5VMiiG69SynCGLoxHCAI+R4aMPxAyA8moQGDAdAucwLCaMt2kCYv6D1qwwHVHVPzDL3mslkMKPaUXlIxQJrBStzWK43Q0UmuYEpzaz6r0pJrkKFpgdAxOgvkhCHCBtlyVjixlUMCux+0GebYdGdV65N56vfyNRoV3GBTYurN7Q6Ppll1dLlxNzVRhn1eWDj38VNJrtGdzs/ktTFe2MtlYtVFw5RYbq7QPqtQxrJptVNVOgXV7BzTp5XH0WrIWxA7QIYIJ8npMemJNNvHeQKgcBdIIl6+WGJGidT/6k8IZIoOKods8EBPHU8AvuXo0N3Cfg0uIc9B+JegpDkQVIWogWvTFETStfEki01neoLqmum/4rkd5OvErnsBR6L97mTJk/PuQGUhGhYK4ioJ/0aPcnMKcnBKQPASFzbS48AMbK8ka/MePk0E04U2K0v55mvj9X0BhLxaP9AKKOXSrZc+VxqNiWg3aajHxULP+IQ26rW3WdcHAqZ7AJd8VQsiu26Onb4tPKLz4SLVq83n7IRuamLvWsVhnYLiuinlobfv4mjaRNax8G9quAn2mIsTVfzwNXIBNmud/wY+p/HwuvP1N/HhqCqFb2Vzb6ZtWRBwqE2uDYpJitaBvCBwCyFOa3CKWN528/I4ajVwanKkgxdchCiRMzH9vfBky/l8gM5CMCgrcvwbsLsf9McFdAgPWG4YClXDpef7Y5XEN7Vxb9drUYUhsd6cEt+j3yWVope9B64HuDYxdGxltqtNmQ5eRQX47nt5+j07eR5U7ejRyiKpmvLmBTWgTm5WjXOJ+e5it1iGKxaQnZin9A3b5b0DHCRdS1ZaL47Ycvarhcaty0Y2o4HFWDg54Q7xawTCj18caOwd/VGLRQxBlwE2YvvAUfmVAGTL+HcgMJKNCA1fZ+fdTW7AQ4YCBBEHP8owWofe5xMCpXs2sZ9uOiDEeEGs9YucgpwMNTKc1tveoa7m5SpuQ2kZhtYyW1TGZ077rWruBUfUsNtUx9a3Vwd2kp+/OY8+zlDg6gOR5RsD1dUQF9gfQD0DHMKk8ajV5Q1KejhQrimIG4oCBSAIHG/AkpYX5T910oL/H3mL4BnvndLygZ+TG2zL+A5AZSEYFBegV7g9qNoMJCNeMoRCvI0kcz00hVKwTjl181nnweiNH7+Z269o6rm1kN6uOzYYqxlsa2e5uZhfX1MqjsdmCuu1mN+zo0sze1XqA96zle4+ee4d9XQLN8Boa0XqWYDhaVB9/DCiO/YZQy3Hrchnse9SKrjXEq3hE6HFiEAuTz9Sjga6RY3z2lWDK0ZPaArExOS6fI3OQjD8WMgPJkPFvAygCR2XzoIQIrf7kicslhbROryUYvY5D2aXo2pOM6IM3Jy/1sx+xsbn96jZdVpv38ug72mee6/aQmCvnrn3MUOBwADDxwDeETgMDkiStIfkx46dlZhYzWIBId/pvUJGk7aT0nb8cRHw2Qh0nryvjYJ+ROv2AAOKxnw1HeJdwyNk/dtPpZzbTVhXQLMtqOaIMdy0XAxXEBrIyZPxhkBlIhox/G7h9GrbyYOrPn7trYjRgyoS1GenFPIcoGjc9kLrpqGmUo0VvM+inyUUpmZrveRSNMz0RfJIsw7CEIOjgRCCbG7eepX4poxg0YcLS7XEnWQaxP9oS/Le7E/zCQCxLfyGR/VxfDT6GC0DgnCYcYIAbnsJOHoeGL/e7mcN2mu5ayCKK1PJaNeKxCw7TD3bKyZDxh0FmIBkyfo/fL/iL+7+Le/t7Piiew8QAVFOm5gcPnVtWilzmxq5buZ2jQbvQNKXlWD3L6BEWGhyFSA1VygpaGq/9MzxPCKyeJ3A8GtARfA+Mtd43ztRy3ArXfXm5aOL4dQnH7oPxp2nJvfdPIM0XBilT6whSz/1UTyJgn7nzVWk51UuDC2cDA3Fixzmsb3C7BySMcF6UrENPi5lOk+YrxQdmdDg1Cg+D17r+2xQo4/9r706go6j2NIBngex72IkgEBKWB0ECCQmGQEKAAEkIhMWAgiA8njgsIgqoKKCoiOAC43nu4jguTxTcxg1FHiKy7zsJkJA96fS+d81364aWicsbz8Mp35nvdzyx011dVd3R/9f/qup76Vcwgej/O3H4TMw7p/5LjMBptiEoxNEmt9Nhc9msaokWp+F/6QiUW50QAfnw7F9fnb/kIb1BWbJo7YS8RQYjSrzxpc1bV655acuHnxoMJpvThEJ/4VyFXucoLS2trin3KG6LzXr08IX7ljxVVeswu0x2l/7A3gu5WUuSkhfPX/DW8gfenDhx0Yljl7CjFrO++bZVbtHEiEv7RKoo4iu1DW5l2Zp/b7C6zOLMjjqGg1txesx2xfjBeWdC4Qq8HASLFZHmtro9Np1dX+MQkfjkpo1IuRK97dgVnZp5HISUfkdMICL1ijh13E2702J12z/ecXjCzGXnqsQcoVYxIoAiE+iXKrHdaUNG/fW1rVmjbz9x3lJ6yZKWPnbLu99geZ3JNjpv4b3LXlr12FMmkwH3WCzK6FG3ff3V8eLimX/b8q466Y1y9HBJfLec5ctf0ot+QzRe3359Li194Z4fzKtXv9mnb3bR+Okl50tdTnG99E+pO+8S8wopnvG3zX/kuY9Xb/p7r7SFpy6LCRqQjlcvYxNfTf2sTBl9z0uKmJUHCSQHkbNZFE+doty2/NFGRTHarQar0Ru3TCD6/TCBiNwygVCmbR4x/MA3x+qSR975yEufbdl5atuXu9SvZMqjcz9/IYBTcVQ2WLJGzXj0yS1Gu7L+ubfGFU3X653IhSPHKzMyFnzxZaXFoZgteqtNHBWbNXPlqlX/MXP2PRU1tU63AwFmNik52XeOGX3v51+dc6LXsYr2Y9HiF77ZUarXKxufe/PmwdlHjx532H8+gUR3ps7MbVNcTzy/rUvy7KTstUMLXuubfmfBlD9/+NlnVjEGnuDwuO987qPCZS85xDBDHvULQA50ZkZFOVhjzpmzRCSQGT8sTmvD9blUneiXMYGI3FarVVwlhtKveHQe5ZUPjw0atyJrxprBRXdv3vqlnJhArfFOeQH3tSNDo0bX6Wt2HziRNLBg8bKXv9pZ3i9lxKef73CKedjsm/7943ZtC+O7T/j86112uxU9iK5emT59ddJNxT8cLMdaTBZjfUN1bY1t0aJNo3KXTZ/5pN0t2iC90fDdd6XJA0YhnNA2lVwoa2w0qBOKNtHpdBaLpekqg2sS6PBFR1L20htTVvUc+ETxHZs++/ZwSflleYxOtEqKUrj0+fH3Peux6gwWu1idx9Fga0TmzH706Td2Hau2oWMyK2LCOaN8dQ4xJXnTBQj//PXrjY2N3ncPN+Q18fLbwbhdXV2tqFsxmUxyGfGnufoT9xvFt5UEvV6PpxgMBptNfBFY3qmo65Q7WVdXJ5/lVJnNZvzEPXjT5JLy0Wt5dwyvl4N//99gAhEJFovNaDadLbv49MtvDM5bnDH+sYScxYmZs6qtcmoctca71KwS48uJE/Koffip1kqn3eH5ft+phUsev3/FhupqPSo9ShjKfb9+4z/+uKa6Tmm0GOw29WoytzJz9uOdE4re2noAdf1KZQWSCWtPz5x418JNXbqPOXyiGr/aXeaqyrp169bX1TXY1aTARpsFgCzHKKnXHoVb8+zm2fdsuvfxT5NS7jxyosFsc+v1uqYmT/HY7J6iZRu3nbhSfm6/1SYC7VLZxUq7fcvufbNXry+xesziZJDF4zQgF7F+5JyiVuSKigrvC/8nYbVIGsSGbLCw8vr6eryxeD/l+quqqhAt3lyxqeRD2B9kCZbH21tWVqb85CAh7reoampqrk0vLCZDSN7T7IVgeeyGjDQsdu1D9LtiAhE1cbodLsWJVPno2/LIG4tSCh8ePvXBF9/eZhfdkfjaDBLIW+9k/DRVSbW5MFnMVqfLIlJAsZvERHZYtFfv3C++rKxuQIyZkABulw13Tr3twRl/3rR4xSunS+o8agk2WN1DR4yfM//Rl9/4++Kl6+v0VkRYVeVl9fJrcR2E02lH/KiTW/9Idieik1DPZHnEJeGeCp2l3qmUNiqr1/z1xIlTVpNOrERNPnHVtUdJnXbfVyU1ltozIibVnaxXlOTCqZWIQ6vdYqoSY/eoo6AqaquB9aMuIxV+j7ZArlO+jYglxDnSBa8E20VO4NXJh3BDhoRcXrY+JSUlCCS8Cc3GVUL3g3saVYr6LmFhrO3ixYt4SFF7Kazh2qfIJg/PksmEBbxtH/2umEBETYKCAiIiwlCR33nvk+eefwMVSG/2lFepIwPIM0Ae9XgXfnrsAX7+CfE9cbuiotxmNRoN1lax7cMjIzziizXOjnGd8JC+0TJ29PS0lML0QXmzZs3b+8OhkMiYFze/e8e8FX99bfvtcx+5a/Gj3x886RsQHNuq3cRJxaUXr6DJue22OT4+LXr37m03m9Tp5sSWTeILriaDSQzOrdPXGUw6p8Nis5pb+PlHRkajduMjv9hLt7te1yCu6VMrr3reyOlxi1CUu+/22NE3HStrdFudbr3RajT4hIUtf+b107ViHCCxlNMQGOAbGBpiEuOgCvHx8ajg3sNf2ATqeHl5udhWfb280xtOMph/5WAd0mXv3r1hYWGhoaGK+kTU+unTp7du3To5ORk54X0uQiIwMFBR46FFixaIQNmQSbinbdu2zRogL7mSLl26DB06FE/EjYSEBKwcy/v7+2/YsEGGDfb2xyOZioLNzZgxAzeOHDkSExMjU1C5mk/0e2ACETUJCgry8RH/R1RWoh/4uTLqTSDFGhYSnpKc7rB79u/fa7Ob5BE2PGRzWJNu6hcZ2VaUNY/4is3RQ5e/33XqwL7TdXUNZoe4svupp19fu+711978fNF9IoHe2/ZJTEyr48dPKurBwAsXSvFrSsogU6NOJofD4Sq/Umm2Wmoa0N4odY16h7i82mk2G9XJikSnoqjVHHsuP/g3NDTIXTarmvZfXVmjxVJwy6yQ4MjLp0+dO3v6REXDgDG3orTX6NU667BEhAf7+PmKV+Px5OXl4ac8PSMPcF2zKgHJhDp+4cIFFGukoNyW3IefhYW//fZb5EfLli3Pnz+vqPX93Llz+HXAgAG4fW0CxcbGIuTw6hBXTz31FDaBF4jkQKi0Vf16AkVHR48bNw43Vq5c6evrq6jbateu3bp1665NymYJhLcOLxOJiP8eFPUA3dW10vXHBCJqgoqDOoU6e+nSJXwEzs/P37dv38yZM//HQqJYOd2Ko0t8n8Seg86er/Lx9WvQ13jcSmx0nI9PSzwcE93GxydMUevdgOTBIUGxTz6x8Ya4rrV1lUi4r7fvNBocFpOY7w6frQ8fOYEKGBwcGh4eaTCY1q1bf/bsebQ1aWlpuoa6gJb+y5bdhyobE9t6/bObUC9H5E7pEp88dty00IjWdrendevYyChRKOWenz17FvUaH/Pnzp0r75QnS7wsJnNlbV2Dxebj7+PjhwaqY8LgKY3qqNjyxIjDYsZr928RvPM70amg6CNUZAKhGcrJycE9MqflPZGRkdhiREREVFTUe++916dPn2HDhim/HEJYeP/+/bW1tQihgIAA3LNx48bTp0+j+vfq1Uu5JviRQNgTvIcZGRmIDUVNO2y6U6dOSCDc+IcJFBcXhz/imTNnsPD7778vH0LUtWrVKjc3F1t3qVdAeJ8lEwgJh3dy/fr1ISEhyk/OM9H1xQQiaoIEQnkymUwoOuHh4d27d1eu+YDcRJzwdzoUT0z73hGt/pRXNMc/JMbqslTX1MV36x0YEOpx28PDQnx9WqInQm80cGBqYGBwVVUNau7lsgthoYEff/iRw+ZsrBenhdDifL97l8ftjI1tHRIShno4Z87cM2fOhYVFpKamesRUD06DSbdr93c+fi2XLH3o0JGLCT0y28UN7Jk08pvdJ9EPxbRpHRom6nibNm38/Pz27Nkjux+8hEOHDuEe5If3ujLJ5XHrrcYfThzxiYwN6dx/0Lh7qq1idj6XiEyrw2aPjo718Q3Yvfsg+oDCwkJkGBIIdRl1fPHixajOeHOef/553NO1a9fg4GCECh6SR8weffTRG2+8EQ/9SuE+efIkGgusBC0OehqE5bFjx5B2KSkpzY7CISrkcTB5IgerxR9Ihiu2+w8TCPs/cuRI2brhbcHT8RMbRTuF2JOHAbFa7zkhbwIpai5iW/LY4890w3SdMIGIBNQdfOaVn+5R1/DRftGiRbIYySNLKEb19bWIBKPZUF6rj+qYdkPimLY3Zjy45nkExckLV4LC2gaEhDcaa3z9ffz9sB7npcsXhg3LRH+grtN18tSR2JiID7d9UFtdg+wxGYy4cejgfsQcUgctSXZ2jsViu3SpDLezsoa7XI7SSyU+vj4mmz00ou1dC1YkDxyb2HNoVJt+K9e+c+CUobpRaREUjezB+r///nt0PHgJqKeoqijQ6B7at2+PlyBPEaGIo3UQg/Aoyqy5M3WKcuCKbvi0e/zapNZbxDkfnb5Bp6s36g2+vv5t291QU9v42GOPoUxv375dFnq8JwgYlGOU5gULFiCWEhMTsQC26KNCfUfhRrTI9w3Jh55MUVNcHqyTcb5jxw6kwq5du/DOZGZmYrHLly9HR0cnJSXhUewtNoGFz58/L4+DyWfJo2HYypIlS3AP2iMEBhbGc2VKYQEZt/JXNLJYGAmkqI2XzDA8ERtduXIlXghueKNFrhyva/bs2VgGuYgn4le8EKzTe0FE848j9E9jAhE1XWSMCosPyIr6mReFdeHChbJ7QDFCLVM/DovRr1G0Sqqdge1GhHUcPzRveUm1crpciemQG9E6Mzy2D9KoVfsY/6AW58+L4puTkx0VFYH4QXuBctyiRYtt2z6w2SxOp5hzoba+Zv/BfXIf2rZtv2bN4yhxBw4cCg0NT0jogarftmNc6uCbH1v3rI9/q+TUone3HLxpUJZPQIfte+uGjLkvt3BpTJtkH58YRf3Mjpzo378/qi26EFT2rVu3okyjaOp0Ouy/fGkNBiO2O2fOHVU2Zei0e74rtUR0jBeb94jijuUVtb2QC0OnTp1wf35+fn19fUBAwLBhw/BeyXYHm+vZsycWVtRggLq6unXr1snww5uGHgVvIFaFXkQuL9d55MgRvMMIsC5dusyfPx/BgB4ITx8zZgySyd/fH7fReGG3kaBWlbzSQfZAct/QoUZFReFGRkYGdgxrQBJ37NhRUXMCoYjNoQVMT0/Hr9gNPBdtKB7F+u+///6HHnoIj8q/b+fOnWUCtWvXrri4WFEDSQYq4ic3Nxe3eTbod8IEImpqelBoUJ7w0RgVDZ++UY7liX1UzLi4OFQrs9GkeNxVtYbOvbN9okYFtZvkG5F95opSPPvN2I5zAsILOycUDRkxVWe1D0jLeObZjShhqJhhYSGhobJM+wUFh8a0aV3bWGe0iSue773/Pv/AAF+/Fop6tZvVakeVDgoKiY6ODQ3B/gR27/mnxF5JRquSObw4oUf+lq3HfPxatosfENphcHbhKsReVEyaj097RT20lZycnJeXh9ujR48ePny4ukVRRlHub7jhBhRccWm1etH5xAmTJs1+IDRheOdBY6sNOsVlQ7Z275bw8suvBoUER0ZHBAT6+bfwQUjI6JIXDiCEpk2bhiqPCo4Sj+YDUYSOBz0N3i7cXrx4cVhYGN5J9DfonBISEhT1ZAzeT28FX79+PVaFjERTgjYF95SWliJL0MDhTrz/eBUvvPDC2rVrkSgy2ORz8SqQcCUlJVjg4MGDQ4cOffvtt5FMO3fu3LBhA/6CHTp0QPjhHnnJNT5DYLXIsGsP1mHT7VV4Q/ATLw3Ld+3aVb5X2HPciRxKS0vDnx5/cewkXh1elDxjxB7oumMCESl79+6drBr3qwoKx+XmjS2cOCOua/rg7LvjEqf3Tru3U5/53ZKeiW51e3L/4vwxk8aOHZs74dY+Q8bHdMmK/1Nh9sjRY/NT8vOzxhfMGDOuKHd8wZjCwvz8SePyC4cPv3lc4diJE28dW3DbhClTc3OHFReOLRyVlzxwdPSNqd0GjRlWUJyVNz2+T/6IwtnZ4/NyCm+Pj7+rcMLcnHFFmYWFw/KXdu91R1Lf4rzRU5vv6E/07t0bn+VnzZqVkz9hRNGtKbmTh02enVV0W8GUW8eNLywcl9/8CddDYWFhTk5Onz59sOnmj11v2ETfvn2TkpKaP3CdFBQUyIbJe905XRdMICLliy++KCoqwofrwf9Q5pABaZlxXQbcPHxe687j2nSb0itt4U2ZD8R0GDYwZdSgQekDBqVl5M5q13ti+z9Njuw4ZkD6qOSBPVCIB/Yv7NgpKX3o0IwhQ4dkZGdmZPXp23PAwNT0jLHtOg1qc0NS5tDhaQP7p/RPTs8cH91lcKvEkR16juo35PbI9qP7pk4aMnrETRkZcZ0KExPHDB05OWlITkLyhE7dxqSm5Q9M6dd8J38CNTQ1NRU3MoeP6jd4WPHcRf2HjxswLDc1c1hGxuCbB6c1f8L1kJWVNWTIkBEjRowcObL5Y9cbej78+bCt5g9cJ9nZ2Wit5NFauo6YQEQ/DkTm+AdsYvBsp8vhUS5XeQom3b1o+YslVcrNucXvfPSJU4w8rejMStd+0+9e891rX9bEp82tsSp6h9XpViZNePjBla84nIrL4XbZxfeE3B7FYFPe/6/j8UnTOvYoeuH17Wa7YrKbr+jso29ZOnHOxrWv/ZBdtGr1U/vuWf6eVVHqbTUNOuU/3tg5a+79BbfM/GbPKZNDsTjsLo+4UO3XyZdmMBhcHrGTdXqTTVHsYkIiMemc0yHGvLnuFPWUjPyuUvPHrje73e5Qr6Ju/sB1Iv87carjy/343w3905hARL+BOvKNGBvH6lQulOnLalwffXm4Ted+1fViwlOzVXn3g793SJxw//rdS575tFNKcY1N0dmMiJYpk1c+8/w2JJDd7nSrE8MhCWqNyuvvHOibflfupCeHjV5kcipGl73B7n7s2a0p2Qt2nTHd9/h/9klZ0L339O/2nzfYTAaDB1sxWB0NVouY21RO7SC+zPO/5xYDI3i/WSt+FQMONV+K6P8EE4jot1BnckAOWazIAjFk28effbvsgQ0ylw4fvTT5lvn3PvRK3tQVA8be0SoxZ/ex83bFgY5j6q2PvPLOdqtLlH+rzWWxWdG+IEWmznpsxPhVm948GZc48f1PjljU8bm3fnqwd/KUnccvXtI57rrnxd59p85f9Ijd7bHZkBw2h/jH3jSrnuu3xodb3WuRQ1f/kb8SaYAJRPRbyIrvccg5tlG+xTEap9tmdxoN1rff2vLlFzvtdrFUaY0nc9RfXn7tI9Hr1CtZI+794JszBrVhseOny2b3WCvrDIMyphbd+si/Pfx679Q/902Zerq02uwwVlebR42cMzRrss6ic7iUo8eqausakU1Ol8cpxp1Teexifh/8/G3xcW32IMXEQbmf/1Yn0e+PCUT0WzQlEP7lcDktbpdNreM2u8voEcnidtodTnRHHqWyQSme/tDTz77l9CgVlcqA1DsfWLtt8wffvPXxV2++/9GpC2eQNEuWPjgm745T5+0VZuXtradu6DL8L/+2zOGyorn5z82f79xx0qM4zBYxvqjLbXOLOXuapmoV3Y+Y29SoeMyIw+Y7+cvUp1+bQN7DcUQaYAIRCfLr8T8dfNNut3uHhbbZbHIB76npiooK+V2TsrKyK1eueJ8FtY0mp6LUGExVjUa9Vfn795efefqrWX95Ysa8h+59eN3hs+fRy+z54eCRQ2fLLzbIZDh1sqSh3my3iSkTDHoxkLMcIkhuThz7c7mwRXk+3Hv1hJxcRw4lIL8Kg58cSIb+JTCBiMTgYCdOnGjbtm3Lli0ff/xxRf1WfJs2bY4cOVJaWiq/q4hy3717dyyg1+urqqqQN6GhoXjo8uXLqampWLjZlDMWm1mnr1vxyPLQqOCWIQGt2nZC41SjUwbePPbr7w7kjBmD0KmtrkMrcrm0KjwsuuTCZQRPo87UtWt8SEiYn1+LV199Ve6bXKE3VKKjoxV1rKCRI0eGh4cHBwf36NGjoaFBjhCKX319ffndSfqXwAQiapo085ZbbgkMDESoyEFcbr/9dvn1Q/ntetn9tG7d2t/fv7y83KoOEY3gsau6deu2evVqb1oo4gSRTd+IjsRmNtdu3vyCr4+P2+lasWJNaGgssufo0cMR4cG1lRWy+wkPDz179rQ8MtbY2OB2O6OiIjp16uRWKVfHDUIDtGDBgpiYGJlGL774olmdMBQ/0SGhDcJPJCL2ytu3Ef2RMYGImkyaNAk/0VWEhYm5FbzzMiCB5ED9CKGlS5digZSUFESCbDiQOo2NjUFBQXIKAy+z0eZyiNkQ8I/R0IgEctod3bsnRkfHOmz2I4cPhgS3FNfPOcU3g4KCAs6cOeV02q9O+eNGJmGdDnUWNe/g1nPmzPnb3/6G5EO7s3DhQmw9UCU2p05BLQc0e+CBB67dE6I/LCYQURMkEFoHdBIo4j169Fi0aBGiBV3FtQm0YcMG1H3ZZCCBkFUDBw5s3749AuDkyZNyoDNJjEKtnuXHjbvmLezTJwm3Q4KCgwICcePcmbN+fn5oZRzqJNMImzNnzsiWCzmEBJLH9/CrbIOwG/v379fpdJs3b5bTCiBsrly5Mm/ePCyZmpqqqKd/sFdxcXFokh5++GHvnhD9YTGBiJoggeTZlLvvvrtFixZIHXlU7doEmjZtGlJHNhm+vmhs/sf/QTIzJIfLWttYY7Aat36y7c93za03NLgUd3b2sODQEKfLs2//Yb+AYKPV4VBn1A4KDDtz+gLaIYfdY9BbunVNtFrt2LrsfuRPbLdnz54tVUhBhI08FldZWYnUUdQEkptOTEzs0KGDd0+I/rCYQERNsrKylKuzAcmLDuRwyK1atUK/IpdBFMkDbuhdcEPej6eg+qNhOnToUHx8PJ6lXo0mxhrwINimTNbpGy02McP06dOn5byfu3btyh9X4HS76nUNHjE3WnBJyUVFnaW7oKBAUa872LFjB7ayd+/edu3aySv0sOZNmzZhxwwGQ3Fx8fLly+VeyVkVWrduffz4cdxIT0/fvn27fIjoj4wJRCRmn/P390eieHsaBM8TTzyB5gMZExgYiEejoqJ69epVXl6uqFcuREZGIgkiIiLQbSBvECo6nQ51X041XVFRgZ+1tbUBAQFYJ5aUU/UgpaqqqvCUkSNHYqNlZWVYpmPHjlg52pp58+bt2bMHQYJ7sF30WFjtgQMH2rRpI3MRwYMEws5gPVeuXOnfvz+WXLVqlTxXtHHjRgTk3Llz0ckh7X58eUR/VEwgIjGHpqJ+9cemUtRrz1Dl5Q30H3IoHkSIPC7nvdbZpVKudk6S99tCjar6+nrcRtuENTvU6atxA9vCqrznjbASp9OJgEEm4Yb8jhGCBCmFNeAeuTNYDDmHreMGVitGY1BPHXkvVZA7z9Ez6V8FE4iIiLTBBCIiIm0wgYiISBtMICIi0gYTiIiItMEEIiIibTCBiIhIG0wgIiLSBhOIiIi0wQQiIiJtMIGIiEgbTCAiItIGE4iIiLTBBCIiIm0wgYiISBtMICIi0gYTiIiItMEEIiIibTCBiIhIG0wgIiLSBhOIiIi0wQQiIiJtMIGIiEgbTCAiItIGE4iIiLTBBCIiIm0wgYiISBtMICIi0gYTiIiItMEEIiIibTCBiIhIG0wgIiLSBhOIiIi0wQQiIiJtMIGIiEgbTCAiItIGE4iIiLTBBCIiIm0wgYiISBtMICIi0gYTiIiItMEEIiIibTCBiIhIG0wgIiLSBhOIiIi0wQQiIiJtMIGIiEgbTCAiItIGE4iIiLTBBCIiIm0wgYiISBtMICIi0gYTiIiItMEEIiIibTCBiIhIG0wgIiLSBhOIiIi0wQQiIiJtMIGIiEgbTCAiItIGE4iIiLTBBCIiIm0wgYiISBtMICIi0gYTiIiItMEEIiIibTCBiIhIG0wgIiLSBhOIiIi0wQQiIiJtMIGIiEgbTCAiItIGE4iIiLTBBCIiIm0wgYiISBtMICIi0gYTiIiItMEEIiIibTCBiIhIG0wgIiLSBhOIiIi0wQQiIiJtMIGIiEgbTCAiItIGE4iIiLTBBCIiIm0wgYiISBtMICIi0gYTiIiItMEEIiIibTCBiIhIG0wgIiLSBhOIiIi0wQQiIiJtMIGIiEgbTCAiItIGE4iIiLTBBCIiIm0wgYiISBtMICIi0gYTiIiItMEEIiIibTCBiIhIG0wgIiLSBhOIiIi0wQQiIiJtMIGIiEgb/w33fL8OgQqqEwAAAABJRU5ErkJggg==>
 
