@@ -695,9 +695,9 @@ Mata kuliah dalam kurikulum Program Studi Sistem dan Teknologi Informasi (SISTEK
 | ----- | ----- | ----- | ----- | ----- | ----- |
 | 1 | 56 MK Kurikulum 2025 | 146 | CPL K2025 | Dievaluasi terhadap 14 CPL K2026 | Ekivalensi 5 kategori  |
 | 2 | 34 MK (E1 \- Penuh) | — | Selaras penuh | Dipertahankan | Alih nilai langsung |
-| 3 | 11 MK (E2 \- Bersyarat) | — | Selaras bersyarat | Direvisi | Uji penyetaraan |
+| 3 | 10 MK (E2 \- Bersyarat) | — | Selaras bersyarat | Direvisi | Uji penyetaraan |
 | 4 | 8 MK (E3 \- Gabungan) | — | Digabung | Digabung | Klaster peleburan G1-G4 |
-| 5 | 1 MK (E4 \- Pecah) \+ 2 MK (E5 \- Tanpa Padanan) | — | Pecah/Hapus | Direkonstruksi/Dihapus | Status E5 dipertahankan (Dok 026) |
+| 5 | 1 MK (E4 \- Pecah) \+ 3 MK (E5 \- Tanpa Padanan) | — | Pecah/Hapus | Direkonstruksi/Dihapus | MK pengganti dirumuskan  |
 
 ## **7.3 Pembentukan Mata Kuliah Baru**
 

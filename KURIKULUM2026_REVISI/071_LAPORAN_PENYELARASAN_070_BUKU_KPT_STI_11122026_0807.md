@@ -44,7 +44,7 @@ terverifikasi identik di badan §8.2 dan Lampiran 19.
 | Portofolio ditawarkan | **182 SKS / 67 MK** (18 MK elektif, ambil 6 MK / 18 SKS) | Dok 005 §4 |
 | Komposisi | 8 MKWU [13] + 13 MK FSTI [36] + 28 MK Core STI [79] + 6 MK Elektif [18] | Dok 005 |
 | Peminatan | 3 jalur @ **6 MK / 18 SKS** (1 Sem 5 + 1 Sem 6 + 4 Sem 7) | Dok 005 §4, Dok 006 |
-| Ekivalensi K2025 | E1 34 / E2 11 / E3 8 / E4 1 / **E5 2** MK | Dok 024, Dok 026 |
+| Ekivalensi K2025 | E1 34 / E2 10 / E3 8 / E4 1 / **E5 3** MK (neraca terverifikasi Dok 024) | Dok 024 |
 | Asesmen | **4 titik baku** — Tugas 1 [20%] Pekan 4 · UTS [25% +P / 30% Teori] Pekan 8 · Tugas 2 [25% +P / 20% Teori] Pekan 12 · UAS [30%] Pekan 16 | Dok 008, Dok 018 §2 |
 
 ---
@@ -75,10 +75,12 @@ FST-204 (Sem 2) → STI-307 (Sem 3) → STI-413 / STI-414 (Sem 4) → STI-624 (S
 
 ### 3.4 Tabel 15 — Evaluasi Mata Kuliah Kurikulum Berjalan
 
-| Baris | Sebelum | Sesudah | Dasar |
-| --- | --- | --- | --- |
-| 3 | `10 MK (E2 - Bersyarat)` | **`11 MK (E2 - Bersyarat)`** | Dok 024 |
-| 5 | `1 MK (E4) + 3 MK (E5)` | **`1 MK (E4) + 2 MK (E5)`** | Dok 026 |
+> ⚠️ **Koreksi atas revisi sebelumnya.** Pada tahap awal, Tabel 15 sempat diubah menjadi E2 11 / E5 2
+> mengikuti AGENTS.md dan Dok 026. Verifikasi ulang terhadap neraca Dok 024 menunjukkan angka itu
+> **tidak sesuai**: Dok 024 baris 193, 196, dan 583 menyatakan **E1 34 / E2 10 / E3 8 / E4 1 / E5 3**
+> dan menandainya "✅ Konsisten" terhadap PDF SIAKAD. Tabel 15 telah **dikembalikan ke E2 10 / E5 3**.
+
+Selisih ini bukan kesalahan hitung, melainkan konflik antar dokumen — lihat §5.4.
 
 ### 3.5 Tabel 16 — Pembentukan Mata Kuliah Baru
 
@@ -257,10 +259,10 @@ seluruh 8 MKWU · `FST-101` · `FST-204` · `FST-205` · `FST-206` · `STI-101` 
 
 | Masalah | Detail |
 | --- | --- |
-| E5 3 vs 2 MK | Dok 024 menyebut 3 MK E5 dengan `STI-317` sebagai ketiga; Dok 026 mempertahankan 2 MK |
-| §6.2 | header "13 MK / 39 SKS" vs tabel 14 MK / 42 SKS |
+| **Neraca E2/E5** | Dok 024 (baris 193, 196, 583) menyatakan **34/10/8/1/3** dan menandainya "✅ Konsisten". AGENTS.md baris 204 dan Dok 026 baris 29 menyatakan **34/11/8/1/2**. Keduanya berjumlah 56 MK, tetapi berbeda pada satu MK. **070 mengikuti Dok 024.** |
+| §6.2 | header "13 MK / 39 SKS DITAWARKAN" vs baris TOTAL tabel **14 MK** |
 | AGENTS.md | "18 MK baru … 13 elektif" vs Dok 024 19 = 5 wajib + 14 elektif |
-| baris 175 & 289 | masih memakai `STI-727` untuk Digital Platform Engineering |
+| baris 175 & 289 | masih memakai `STI-727` untuk Digital Platform Engineering (pasca-pertukaran seharusnya `STI-625`) |
 
 ### 5.5 Data institusi yang belum tersedia
 
