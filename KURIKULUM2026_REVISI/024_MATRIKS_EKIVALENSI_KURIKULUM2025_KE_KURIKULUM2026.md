@@ -160,7 +160,7 @@ Matriks disusun dua arah agar dapat dipakai oleh dua pengguna berbeda:
 |:---:|:---:|---|:---:|:---:|---|:---:|:---:|:---:|---|
 | 41 | `STI-632` | Rekayasa Perangkat Lunak | 3 | `STI-309` | Rekayasa Perangkat Lunak | 3 | 3 | **E1** | Nama dan SKS identik; posisi bergeser Sem 6 → Sem 3 (penguatan fondasi rekayasa lebih dini) |
 | 42 | `STI-633` | Sistem Pendukung Keputusan | 3 | `STA-501` | Decision Support Systems (+P) | 3 | 5 | **E1** | Padanan pada **MK elektif Peminatan P1 (Sem 5)**. Diakui penuh bila mahasiswa memilih Peminatan P1; jika tidak, dihitung sebagai kredit bebas |
-| 43 | `STI-634` | Pengolahan Citra Digital dan Vision (+P) | 3 | `STI-726` | Deep Learning & Neural Networks (+P) | 3 | 6 | **E2** | K2026 mengintegrasikan computer vision ke dalam kerangka deep learning (CNN). Overlap ± 65% → wajib uji penyetaraan pada komponen arsitektur jaringan saraf & pelatihan model |
+| 43 | `STI-634` | Pengolahan Citra Digital dan Vision (+P) | 3 | `STI-624` | Pembelajaran Mendalam & Jaringan Saraf (+P) | 3 | 6 | **E2** | K2026 mengintegrasikan computer vision ke dalam kerangka deep learning (CNN). Overlap ± 65% → wajib uji penyetaraan pada komponen arsitektur jaringan saraf & pelatihan model |
 | 44 | `STI-635` | Desain dan Evaluasi Antarmuka Pengguna (UI/UX) (+P) | 3 | `STI-308` | UI/UX Design & Prototyping (+P) | 3 | 3 | **E3** | Dilebur bersama `STI-314` Interaksi Manusia dan Komputer — lihat klaster G-3 |
 | 45 | `STI-636` | Machine Learning (+P) | 3 | `STI-413` | Machine Learning (+P) | 3 | 4 | **E1** | Nama dan SKS identik; posisi bergeser Sem 6 → Sem 4 |
 | 46 | `STI-637` | Smart City dan Sistem Pemerintahan Digital | 3 | `STI-727` | Smart City & Pemerintahan Digital | 2 | 7 | **E1** | SKS diturunkan 3 → 2 (rasionalisasi Dok. 014); posisi bergeser Sem 6 → Sem 7. Selisih 1 SKS menjadi kredit bebas |
@@ -172,7 +172,7 @@ Matriks disusun dua arah agar dapat dipakai oleh dua pengguna berbeda:
 |:---:|:---:|---|:---:|:---:|---|:---:|:---:|:---:|---|
 | 48 | `MFT-002` | Metodologi Penelitian | 2 | `FST-611` | Metodologi Penelitian | 2 | 6 | **E1** | Nama dan SKS identik; **prefiks berubah** `MFT` → `FST`; posisi bergeser Sem 7 → Sem 6 |
 | 49 | `MFT-003` | Praktik Kerja Lapangan | 3 | `FST-612` | Praktik Kerja Lapangan (PKL) | 3 | 6 | **E1** | Nama dan SKS identik; **prefiks berubah** `MFT` → `FST`; posisi bergeser Sem 7 → Sem 6 |
-| 50 | `STI-739` | Platform Literasi dan Edukasi Digital (+P) | 3 | `STI-727` | Digital Platform Engineering (+P) | 3 | 6 | **E2** | Reorientasi dari platform edukasi domain-spesifik ke rekayasa platform digital generik (arsitektur layanan, skalabilitas, DevOps dasar). Overlap ± 60% → wajib uji penyetaraan |
+| 50 | `STI-739` | Platform Literasi dan Edukasi Digital (+P) | 3 | `STI-625` | Rekayasa Platform Digital (+P) | 3 | 6 | **E2** | Reorientasi dari platform edukasi domain-spesifik ke rekayasa platform digital generik (arsitektur layanan, skalabilitas, DevOps dasar). Overlap ± 60% → wajib uji penyetaraan |
 | 51 | `STI-740` | Penambangan Data dan Visualisasi (+P) | 3 | `STI-520` | Data Mining & Visualisasi Data (+P) | 3 | 5 | **E3** | Dilebur bersama `STI-208` Visualisasi Data dan Dashboard Interaktif — lihat klaster G-2 |
 | 52 | `STI-741` | Integrasi Layanan Cerdas Berbasis AI | 3 | `STI-726` | Integrasi Layanan Cerdas Berbasis AI (+P) | 3 | 7 | **E2** | Nama, SKS, dan semester identik, namun MK baru **berpraktikum** (MK penciri prodi) → wajib praktikum penyetaraan (integrasi API model AI ke aplikasi nyata) |
 | 53 | `STI-742` | Inovasi Teknologi dan Startup Digital | 3 | `STI-728` | Inovasi Teknologi dan Startup Digital (+P) | 3 | 7 | **E2** | Nama dan SKS identik, namun MK baru **berpraktikum** (validasi produk & pitching) → wajib praktikum penyetaraan. **Catatan:** apabila mahasiswa telah lulus `STI-742`, maka `STI-422` E-Commerce (baris 29) dialihkan menjadi kredit bebas |
@@ -184,6 +184,24 @@ Matriks disusun dua arah agar dapat dipakai oleh dua pengguna berbeda:
 |:---:|:---:|---|:---:|:---:|---|:---:|:---:|:---:|---|
 | 55 | `MFT-004` | Skripsi | 6 | `FST-714` | Skripsi / Tugas Akhir | 6 | 8 | **E1** | SKS identik; **prefiks berubah** `MFT` → `FST`. K2026 menyediakan 4 opsi Tugas Akhir non-skripsi dengan bobot ekuivalen 6 SKS (Dok. 009) |
 | 56 | `STI-844` | Pra Skripsi | 2 | `FST-613` | Pra-Skripsi / Seminar Proposal | 2 | 6 | **E1** | SKS identik; **kode berubah** `STI-844` → `FST-613`; posisi bergeser Sem 8 → Sem 6 |
+
+
+> [!IMPORTANT]
+> **Koreksi kode MK Semester 6–7 (12 Desember 2026).** Empat baris pada Bagian 3, 3A, dan 8 semula memakai
+> kode **pra-pertukaran** Semester 6–7, sehingga satu kode menunjuk dua mata kuliah berbeda dan dua MK
+> Semester 6 kehilangan padanan K2025. Kode diperbaiki mengikuti **Dok 005**:
+>
+> | Lokasi | Semula | Menjadi |
+> | --- | --- | --- |
+> | `STI-634` Pengolahan Citra Digital dan Vision → | `STI-726` *Deep Learning & Neural Networks* | `STI-624` **Pembelajaran Mendalam & Jaringan Saraf** (Sem 6) |
+> | `STI-739` Platform Literasi dan Edukasi Digital → | `STI-727` *Digital Platform Engineering* | `STI-625` **Rekayasa Platform Digital** (Sem 6) |
+>
+> `STI-726` (Integrasi Layanan Cerdas Berbasis AI) dan `STI-727` (Smart City & Pemerintahan Digital) pada
+> baris `STI-741` dan `STI-637` **tidak berubah** — kedua kode itu memang MK Semester 7.
+>
+> Dampak terukur: kode target K2026 unik 46 → **48**, SKS wajib diakui 108 → **114**, defisit 20 → **14 SKS**,
+> portofolio 46/21 → **48 direkognisi + 19 baru**, dan kasus klaim ganda 4 → **2**. Neraca E1–E5 tetap
+> **34/10/8/1/3 = 56 MK / 146 SKS**. `_tools/verify_k2025_ground_truth.py` kembali **LULUS** pada 11 kelompok uji.
 
 ### 3.9 VERIFIKASI KESEIMBANGAN MATRIKS EKIVALENSI
 
@@ -285,8 +303,8 @@ Kolom "Asal K2025" adalah MK yang **harus sudah lulus** (nilai ≥ C) agar MK K2
 
 | Kode K2026 | Nama Mata Kuliah | SKS | Kat | Asal K2025 | Tindakan Akademik |
 |:---:|---|:---:|:---:|:---:|---|
-| `STI-726` | Deep Learning & Neural Networks (+P) | 3 | E2 | `STI-634` | **Uji penyetaraan** (CNN & pelatihan model) |
-| `STI-727` | Digital Platform Engineering (+P) | 3 | E2 | `STI-739` | **Uji penyetaraan** (reorientasi platform) |
+| `STI-624` | Pembelajaran Mendalam & Jaringan Saraf (+P) | 3 | E2 | `STI-634` | **Uji penyetaraan** (CNN & pelatihan model) |
+| `STI-625` | Rekayasa Platform Digital (+P) | 3 | E2 | `STI-739` | **Uji penyetaraan** (reorientasi platform) |
 | `FST-611` | Metodologi Penelitian | 2 | E1 | `MFT-002` | Alih nilai langsung |
 | `FST-610` | Capstone Project FSTI (+P) | 3 | **B** | — | **WAJIB TEMPUH** — wahana asesmen 10 dari 14 CPL |
 | `FST-612` | Praktik Kerja Lapangan (PKL) | 3 | E1 | `MFT-003` | Alih nilai langsung |
@@ -385,7 +403,7 @@ Terdapat **4 kode mata kuliah** yang dipakai untuk MK berbeda pada K2025 dan K20
 | 5 | `FST-610` | Capstone Project FSTI (+P) | 3 | 6 | FSTI | **Wahana asesmen terintegrasi 10 dari 14 CPL** (Dok. 011 Sheet 5). K2025 tidak memiliki proyek integratif selain Skripsi |
 | **TOTAL** | — | **MK Wajib Baru** | **14** | — | — | **Defisit minimum bagi seluruh mahasiswa transisi** |
 
-### 6.2 MK ELEKTIF BARU PER PEMINATAN (13 MK / 39 SKS DITAWARKAN)
+### 6.2 MK ELEKTIF BARU PER PEMINATAN (14 MK / 42 SKS DITAWARKAN)
 
 | Peminatan | MK Elektif Baru (Tanpa Padanan K2025) | Jml | MK Elektif dengan Padanan K2025 |
 |---|---|:---:|---|
@@ -432,7 +450,7 @@ Kolom **Smt** pada Bagian 3 kini merujuk semester definitif Dokumen 005 (pola te
 | **TOTAL (jalur P1 atau P3)** | **146** | **117** | **29** | Setara **1 semester penuh (21 SKS) + 8 SKS** |
 
 > [!NOTE]
-> **Rincian status pengakuan (jalur P2):** Dari 114 SKS MK wajib yang diakui, **24 SKS berstatus bersyarat (E2)** dan mensyaratkan uji penyetaraan, yaitu `FST-203`, `STI-311`, `STI-417`, `STI-726`, `STI-523`, `STI-726`, `STI-727`, dan `STI-728`. `STA-601` baru wajib ditempuh seluruh jalur P1; `FST-101` (2 SKS) bersyarat melalui skema E4.
+> **Rincian status pengakuan (jalur P2):** Dari 114 SKS MK wajib yang diakui, **26 SKS berstatus bersyarat (E2)** dan mensyaratkan uji penyetaraan, yaitu `FST-203` (3), `STI-311` (3), `STI-414` (2), `STI-417` (3), `STI-523` (3), `STI-624` (3), `STI-625` (3), `STI-726` (3), dan `STI-728` (3). `STA-601` baru wajib ditempuh seluruh jalur P1; `FST-101` (2 SKS) bersyarat melalui skema E4.
 
 ### 7.1.1 NERACA SKS KURIKULUM 2025 SETELAH KONVERSI (146 SKS)
 
@@ -526,11 +544,11 @@ Format satu baris per pasangan konversi, siap diimpor ke tabel `mk_ekivalensi` S
 | `STI-530` | 3 | `STI-415` | 3 | E1 | C | Tidak |
 | `STI-632` | 3 | `STI-309` | 3 | E1 | C | Tidak |
 | `STI-633` | 3 | `STA-501` | 3 | E1 | C | Tidak |
-| `STI-634` | 3 | `STI-726` | 3 | E2 | C | **Ya** |
+| `STI-634` | 3 | `STI-624` | 3 | E2 | C | **Ya** |
 | `STI-636` | 3 | `STI-413` | 3 | E1 | C | Tidak |
 | `STI-637` | 3 | `STI-727` | 2 | E1 | C | Tidak |
 | `STI-638` | 3 | — | — | E5 | — | Kredit Bebas |
-| `STI-739` | 3 | `STI-727` | 3 | E2 | C | **Ya** |
+| `STI-739` | 3 | `STI-625` | 3 | E2 | C | **Ya** |
 | `STI-741` | 3 | `STI-726` | 3 | E2 | C | **Ya** |
 | `STI-742` | 3 | `STI-728` | 3 | E2 | C | **Ya** |
 | `STI-743` | 3 | `STB-701` | 3 | E1 | C | Tidak |
