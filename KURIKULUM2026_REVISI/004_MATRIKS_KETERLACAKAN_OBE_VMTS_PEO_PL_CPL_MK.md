@@ -6,6 +6,50 @@
 
 ---
 
+> [!IMPORTANT]
+> **CATATAN KOREKSI 12 DESEMBER 2026 — PENYELARASAN DENGAN DOK 005 & DOK 003.** Dokumen ini disusun pada skema kode pra-pertukaran Semester 6–7 (Dok 050/051) dan memuat beberapa atribut mata kuliah yang tidak lagi sesuai dengan Dok 005. Koreksi berikut telah diterapkan; **tidak ada perubahan pada jumlah CPL, PEO, PL, BK, maupun beban SKS.**
+>
+> | # | Cacat | Perbaikan | Lokasi |
+> |:---:|---|---|---|
+> | 1 | Nama `FST-204` tertulis "Organisasi & Arsitektur Kom" | → **Pengantar Kecerdasan Artifisial & Data** (*Introduction to Artificial Intelligence and Data*), 2 SKS, Sem 2 | TABEL 3.1, TABEL 7 |
+> | 2 | Nama `FST-205` tertulis "Pemrograman Lanjut (OOP)" | → **Bahasa Inggris Dasar untuk TI** (*Basic English for IT*), 2 SKS, Sem 2 | TABEL 3.1, TABEL 7 |
+> | 3 | Konsekuensi pemetaan CPL/PL/PEO butir 1–2 | `FST-204`: `CPL-07` → **`CPL-06`**, Target PL `PL-2` → **`PL-1`**, PEO-1 → **PEO-1, PEO-3**. `FST-205`: `CPL-08` → **`CPL-03`**, Target PL → **Seluruh PL**, PEO-1 → **PEO-1, PEO-2, PEO-3** (selaras `MKU-103` Bahasa Indonesia) | TABEL 3.1 |
+> | 4 | Kolisi kode: `STI-726` dipakai dua kali (Deep Learning Sem 6 & Integrasi AI Sem 7) | Deep Learning → **`STI-624` Pembelajaran Mendalam & Jaringan Saraf** (Sem 6, 3 SKS, +P, prasyarat `STI-413`) | TABEL 3.3, TABEL 7 |
+> | 5 | Kolisi kode: `STI-727` dipakai dua kali (Platform Engineering Sem 6 & Smart City Sem 7) | Platform Engineering → **`STI-625` Rekayasa Platform Digital** (Sem 6, 3 SKS, +P, prasyarat `STI-416`) | TABEL 3.3, TABEL 7 |
+> | 6 | `STI-726` terduplikasi pada daftar primer BK-IT02 | Duplikat dihapus; daftar primer menjadi `STI-307`, `STI-413`, `STI-414`, `STI-624`; total 9 MK → **8 MK** | TABEL 6.2 |
+> | 7 | `FST-205` dipetakan sebagai MK pemrograman pada BK-IS11 & BK-IT11 | Dihapus dari kedua baris (kini Bahasa Inggris); `FST-205` tetap pada **BK-IT15** *Global Professional Practice*. BK-IS11 5 → **4 MK**, BK-IT11 5 → **4 MK** | TABEL 6.1, TABEL 6.2 |
+> | 8 | Nomenklatur BK-IS11 & BK-IS12 tidak sesuai Dok 003 | → *Programming Fundamentals & Object-Oriented* dan *Web and Mobile Application Development* | TABEL 6.1 |
+> | 9 | Shorthand `STA-602, STA-701..703` dan `STC-602, STC-701..702` | Ditulis eksplisit per kode | TABEL 6.2 |
+> | 10 | Baris `MKU-204` memuat **22 sel** (standar 21) sehingga penanda `**I**` jatuh di kolom "Target PL" | Satu sel kosong berlebih dihapus; `**I**` kini tepat pada kolom `CPL-14` | TABEL 3.1 |
+>
+> **Butir yang tetap dan TIDAK diubah:** `STI-726` Integrasi Layanan Cerdas Berbasis AI (Sem 7) pada TABEL 3.4 dan TABEL 7; `STI-727` Smart City & Pemerintahan Digital (Sem 7) pada TABEL 3.4, TABEL 7, dan BK-IS20; `FST-204` pada BK-IT01 (*Information Technology Fundamentals*); `FST-205` pada BK-IT15.
+>
+> **Temuan terbuka — memerlukan pengesahan Tim Kurikulum / GPM:**
+> 1. **Bobot IKU 7 `FST-204` (20/30/50) dan `FST-205` (20/45/35) pada TABEL 7** disusun untuk identitas mata kuliah lama. Keduanya tetap ≥ 50% sehingga status kepatuhan dan rekapitulasi 89,1% (49 dari 55 MK) tidak berubah, tetapi angka bobotnya perlu divalidasi ulang terhadap silabus baru.
+> 2. **Rekapitulasi §5 tidak dapat direproduksi dari TABEL 3.1–3.4, sehingga tidak diperbarui.** Audit terprogram menghitung ulang jumlah MK pembina dengan aturan *MK wajib berpenanda I/R/M, tidak termasuk `FST-610` Capstone dan `FST-714` Skripsi/TA* (keduanya memang disebut terpisah dalam tabel). Hasilnya:
+>
+>    | CPL | Jumlah MK Pembina — §5 | Hitung ulang | SKS — §5 | Hitung ulang | Keterangan |
+>    |:---:|---|:---:|---:|:---:|---|
+>    | CPL-01 | 7 MK Wajib + Capstone + TA | **7** ✅ | 21 SKS | 14 SKS | jumlah MK cocok, SKS tidak |
+>    | CPL-02 | 10 MK Wajib + Capstone + TA | 8 | 29 SKS | 21 SKS | tidak cocok |
+>    | CPL-03 | 6 MK Wajib + Capstone + TA | 5 | 18 SKS | 11 SKS | tidak cocok; **juga terdampak koreksi `FST-205`** |
+>    | CPL-04 | 4 MK Wajib + Capstone + TA | 3 | 14 SKS | 8 SKS | tidak cocok |
+>    | CPL-05 | 7 MK Wajib | 5 | 20 SKS | 15 SKS | tidak cocok |
+>    | CPL-06 | 12 MK Wajib + Elektif | 11 | 34 SKS | 28 SKS | tidak cocok; **juga terdampak koreksi `FST-204`** |
+>    | CPL-07 | 10 MK Wajib + Elektif | 8 | 28 SKS | 22 SKS | tidak cocok; **juga terdampak koreksi `FST-204`** |
+>    | CPL-08 | 11 MK Wajib + Elektif | 8 | 32 SKS | 24 SKS | tidak cocok; **juga terdampak koreksi `FST-205`** |
+>    | CPL-09 | 5 MK Inti + 5 MK P1 | **5** ✅ + **5** ✅ | 30 SKS | 16 SKS | jumlah MK cocok, SKS tidak |
+>    | CPL-10 | 4 MK Inti + 3 MK P1 | 3 + **3** ✅ | 21 SKS | 12 SKS | MK inti tidak cocok |
+>    | CPL-11 | 7 MK Inti + 3 MK P2 | **7** ✅ + 2 | 30 SKS | 22 SKS | MK elektif tidak cocok |
+>    | CPL-12 | 3 MK Inti + 5 MK P2 | 1 + **5** ✅ | 24 SKS | 6 SKS | MK inti tidak cocok |
+>    | CPL-13 | 7 MK Inti + 5 MK P3 | 6 + **5** ✅ | 36 SKS | 21 SKS | MK inti tidak cocok |
+>    | CPL-14 | 4 MK Inti + 2 MK P3 + Capstone | **4** ✅ + 1 | 21 SKS | 11 SKS | MK elektif tidak cocok |
+>
+>    Karena **tidak ada satu pun aturan hitung yang mereproduksi seluruh angka §5**, tabel tersebut **dipertahankan apa adanya** dan tidak diberi delta. Rekonstruksi penuh menuntut keputusan Tim Kurikulum atas tiga hal: (a) apakah `FST-612` PKL dan `MKU-508` Kewirausahaan II (0 SKS) dihitung sebagai MK pembina; (b) apakah MK berstatus `M` pada Semester 7–8 dihitung sebagai pembina inti atau dipisah; (c) apakah kolom SKS menghitung MK wajib saja atau termasuk elektif. **Angka §5 tidak dipakai sebagai dasar keputusan apa pun di dokumen lain**, sehingga penundaan ini tidak menimbulkan dampak lintas-dokumen.
+> 3. **Pemetaan Bahan Kajian terhadap `STI-726` dan `STI-727` (Sem 7)** pada TABEL 6.1/6.2 perlu diverifikasi ulang, karena keduanya kini kehilangan padanan BK yang sebelumnya melekat pada kode Sem 6.
+
+---
+
 ### VISUALISASI KETERLACAKAN MAKRO OBE & ALUR I-R-M
 
 ```mermaid
@@ -98,11 +142,11 @@ graph LR
 | 9 | `STI-204` | Matematika Diskrit & Logika | 3 | | **I** | | | **I** | | | | | | | | | | PL-1, PL-2 | PEO-1, PEO-3 | **I** |
 | 10 | `STI-205` | Aljabar Linear & Matriks | 3 | | | | | **I** | | | | | | | | | | PL-1, PL-2 | PEO-1, PEO-3 | **I** |
 | 11 | `FST-203` | Struktur Data & Algoritma | 3 | | | | | | | | **I** | | | | | | | PL-1, PL-3 | PEO-1, PEO-3 | **I** |
-| 12 | `FST-204` | Organisasi & Arsitektur Kom | 2 | | | | | | | **I** | | | | | | | | PL-2 | PEO-1 | **I** |
-| 13 | `FST-205` | Pemrograman Lanjut (OOP) | 2 | | | | | | | | **I** | | | | | | | PL-1, PL-3 | PEO-1 | **I** |
+| 12 | `FST-204` | Pengantar Kecerdasan Artifisial & Data | 2 | | | | | | **I** | | | | | | | | | PL-1 | PEO-1, PEO-3 | **I** |
+| 13 | `FST-205` | Bahasa Inggris Dasar untuk TI | 2 | | | **I** | | | | | | | | | | | | Seluruh PL | PEO-1, PEO-2, PEO-3 | **I** |
 | 14 | `FST-206` | Etika Profesi & Hukum Dig. | 2 | **I** | | | **I** | | | | | | | | | | | Seluruh PL | PEO-1, PEO-2 | **I** |
 | 15 | `FST-207` | Sistem Basis Data | 3 | | | | | | **I** | | **I** | | | | | | | PL-1, PL-3 | PEO-1 | **I** |
-| 16 | `MKU-204` | Kewirausahaan I | 2 | | | | | | | | | | | | | | | **I** | PL-4 | PEO-2 | **I** |
+| 16 | `MKU-204` | Kewirausahaan I | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | **I** | PL-4 | PEO-2 | **I** |
 
 ---
 
@@ -141,8 +185,8 @@ graph LR
 | 37 | `MKU-507` | KPM (Kuliah Pengabdian Kepada Masyarakat) | 3 | **M** | | | **M** | | | | | | | | | | | Seluruh PL | PEO-1, PEO-2, PEO-3 | **M** |
 | 38 | `STA/B/C` | **MK Pilihan Peminatan 1** | 3 | | | | | | | | | * | * | * | * | * | * | PL-1..3 | PEO-1..3 | **R** |
 | 38.B | `MKU-508` | Kewirausahaan II | 0 | | | | | | | | | | | | | | **R** | PL-4 | PEO-2 | **R** |
-| 39 | `STI-726` | Deep Learning & Neural Net | 3 | | | | | | | | | **R** | **R** | | | | | PL-1 | PEO-1, PEO-3 | **R** |
-| 40 | `STI-727` | Digital Platform Engineering| 3 | | | | | | | | **M** | | | | | **M** | | PL-3 | PEO-1, PEO-2 | **M** |
+| 39 | `STI-624` | Pembelajaran Mendalam & Jaringan Saraf | 3 | | | | | | | | | **R** | **R** | | | | | PL-1 | PEO-1, PEO-3 | **R** |
+| 40 | `STI-625` | Rekayasa Platform Digital | 3 | | | | | | | | **M** | | | | | **M** | | PL-3 | PEO-1, PEO-2 | **M** |
 | 41 | `FST-611` | Metodologi Penelitian | 2 | | **M** | **M** | | | | | | | | | | | | Seluruh PL | PEO-3 | **M** |
 | 42 | `FST-610` | Capstone Project FSTI | 3 | **M** | **M** | **M** | **M** | | | | | **M** | **M** | **M** | **M** | **M** | **M** | Seluruh PL | PEO-1, PEO-2 | **M** |
 | 43 | `FST-612` | Praktik Kerja Lapangan(PKL) | 3 | **M** | **M** | **M** | **M** | | | | | **M** | **M** | **M** | **M** | **M** | **M** | Seluruh PL | PEO-1, PEO-2 | **M** |
@@ -245,22 +289,22 @@ Matriks ini memetakan relasi langsung antara 21 Bahan Kajian Standar APTIKOM SI 
 | **BK-IS01** | *Foundations of Information Systems* | `STI-101`, `FST-101` | `STI-306` | 3 MK | ✅ Sangat Kuat |
 | **BK-IS02** | *Data and Information Management* | `FST-207`, `STI-415`, `STI-520`, `STA-601` | `STA-501`, `STA-701` | 6 MK | ✅ Sangat Kuat |
 | **BK-IS03** | *IT Infrastructure and Networking* | `STI-103`, `STI-312`, `STI-417`, `STI-310` | `STB-501`, `STB-601`, `STI-521` | 7 MK | ✅ Sangat Kuat |
-| **BK-IS04** | *Enterprise Architecture* | `STB-703` | `STI-306`, `STI-727` | 3 MK | ✅ Terpenuhi |
+| **BK-IS04** | *Enterprise Architecture* | `STB-703` | `STI-306`, `STI-625` | 3 MK | ✅ Terpenuhi |
 | **BK-IS05** | *IS Management and Governance* | `STB-701`, `STB-702` | `STI-523`, `STB-602` | 4 MK | ✅ Terpenuhi |
 | **BK-IS06** | *Information Security and Risk Management* | `STI-418`, `STI-519`, `STB-501`, `STB-602` | `FST-206` | 5 MK | ✅ Sangat Kuat |
 | **BK-IS07** | *Systems Analysis and Design* | `STI-306`, `STI-309` | `FST-610`, `STC-601` | 4 MK | ✅ Sangat Kuat |
 | **BK-IS08** | *Project Management* | `STI-523`, `STC-703` | `FST-610`, `FST-612` | 4 MK | ✅ Sangat Kuat |
-| **BK-IS09** | *Business Process Management* | `STC-601` | `STI-306`, `STI-727` | 3 MK | ✅ Terpenuhi |
+| **BK-IS09** | *Business Process Management* | `STC-601` | `STI-306`, `STI-625` | 3 MK | ✅ Terpenuhi |
 | **BK-IS10** | *Applied Mathematics and Logic* | `STI-102`, `STI-204`, `STI-205`, `FST-408` | — | 4 MK | ✅ Sangat Kuat |
-| **BK-IS11** | *Programming Fundamentals & OOP* | `FST-102`, `FST-203`, `FST-205` | `STI-311`, `STI-416` | 5 MK | ✅ Sangat Kuat |
-| **BK-IS12** | *Web and Mobile App Development* | `STI-311`, `STI-416`, `STI-522`, `STI-727` | `STC-602`, `STC-702` | 6 MK | ✅ Sangat Kuat |
+| **BK-IS11** | *Programming Fundamentals & Object-Oriented* | `FST-102`, `FST-203` | `STI-311`, `STI-416` | 4 MK | ✅ Sangat Kuat |
+| **BK-IS12** | *Web and Mobile Application Development* | `STI-311`, `STI-416`, `STI-522`, `STI-625` | `STC-602`, `STC-702` | 6 MK | ✅ Sangat Kuat |
 | **BK-IS13** | *Data Analytics and Business Intelligence* | `STI-415`, `STI-520`, `STA-501` | `STI-413`, `STA-701` | 5 MK | ✅ Sangat Kuat |
 | **BK-IS14** | *IT Audit and Compliance* | `STB-701`, `STB-602` | `FST-206`, `STB-702` | 4 MK | ✅ Terpenuhi |
 | **BK-IS15** | *Digital Innovation and Entrepreneurship* | `MKU-204`, `STI-728`, `FST-610` | `STC-703` | 4 MK | ✅ Sangat Kuat |
-| **BK-IS16** | *Artificial Intelligence & Intelligent Systems*| `STI-307`, `STI-414`, `STI-726`, `STA-602`, `STA-702` | `STI-413`, `STA-703` | 7 MK | ✅ Sangat Kuat |
+| **BK-IS16** | *Artificial Intelligence & Intelligent Systems*| `STI-307`, `STI-414`, `STI-624`, `STA-602`, `STA-702` | `STI-413`, `STA-703` | 7 MK | ✅ Sangat Kuat |
 | **BK-IS17** | *Human-Computer Interaction & UX* | `STI-308`, `STC-501` | `STI-311`, `STI-522` | 4 MK | ✅ Sangat Kuat |
-| **BK-IS18** | *Machine Learning and Data Science* | `STI-413`, `STI-726`, `STA-701` | `STA-601`, `STA-703` | 5 MK | ✅ Sangat Kuat |
-| **BK-IS19** | *Cloud Architecture & DevOps* | `STI-417`, `STB-601` | `STI-727`, `STC-702` | 4 MK | ✅ Sangat Kuat |
+| **BK-IS18** | *Machine Learning and Data Science* | `STI-413`, `STI-624`, `STA-701` | `STA-601`, `STA-703` | 5 MK | ✅ Sangat Kuat |
+| **BK-IS19** | *Cloud Architecture & DevOps* | `STI-417`, `STB-601` | `STI-625`, `STC-702` | 4 MK | ✅ Sangat Kuat |
 | **BK-IS20** | *Ethics, Use and Implications for Society* | `FST-206` | `STI-418`, `STI-727`, `STB-701` | 4 MK | ✅ Terpenuhi |
 | **BK-IS21** | *Internship and Professional Practice* | `FST-612` | `MKU-507`, `FST-610` | 3 MK | ✅ Terpenuhi |
 
@@ -274,16 +318,16 @@ Matriks ini memetakan relasi langsung antara 21 Bahan Kajian Standar APTIKOM SI 
 | Kode BoK IT | Nomenklatur Bahan Kajian Utama IT2017 | Mata Kuliah Pembina Primer (●) | Mata Kuliah Pembina Sekunder (○) | Total MK | Status Cakupan |
 |---|---|---|---|:---:|:---:|
 | **BK-IT01** | *Information Technology Fundamentals* | `FST-101`, `STI-101` | `FST-204` | 3 MK | ✅ Sangat Kuat |
-| **BK-IT02** | *Applied AI & Intelligent Technologies* | `STI-307`, `STI-413`, `STI-414`, `STI-726`, `STI-726` | `STA-602, STA-701..703` | 9 MK | ✅ Sangat Kuat |
+| **BK-IT02** | *Applied AI & Intelligent Technologies* | `STI-307`, `STI-413`, `STI-414`, `STI-624` | `STA-602`, `STA-701`, `STA-702`, `STA-703` | 8 MK | ✅ Sangat Kuat |
 | **BK-IT03** | *Networking & Communications* | `STI-312` | `STI-417`, `STI-521`, `STB-501` | 4 MK | ✅ Sangat Kuat |
-| **BK-IT04** | *Platform Technologies & Web/Mobile* | `STI-311`, `STI-416`, `STI-522`, `STI-727` | `STC-602, STC-701..702` | 7 MK | ✅ Sangat Kuat |
+| **BK-IT04** | *Platform Technologies & Web/Mobile* | `STI-311`, `STI-416`, `STI-522`, `STI-625` | `STC-602`, `STC-701`, `STC-702` | 7 MK | ✅ Sangat Kuat |
 | **BK-IT05** | *Cloud Computing & Virtualization* | `STI-417`, `STB-601` | `STI-310`, `STC-702` | 4 MK | ✅ Sangat Kuat |
 | **BK-IT06** | *Cybersecurity Principles & Defense* | `STI-418`, `STI-519`, `STB-501` | `STB-602` | 4 MK | ✅ Sangat Kuat |
-| **BK-IT07** | *System Integration and Architecture* | `STI-726`, `STI-727`, `FST-610` | `STB-703`, `STC-601` | 5 MK | ✅ Sangat Kuat |
+| **BK-IT07** | *System Integration and Architecture* | `STI-624`, `STI-625`, `FST-610` | `STB-703`, `STC-601` | 5 MK | ✅ Sangat Kuat |
 | **BK-IT08** | *IT Service Management & Governance* | `STB-701`, `STB-702` | `STI-523` | 3 MK | ✅ Terpenuhi |
 | **BK-IT09** | *Data Analytics & Information Visualization*| `STI-415`, `STI-520` | `STA-501`, `STA-701` | 4 MK | ✅ Sangat Kuat |
 | **BK-IT10** | *User Experience & Interaction Design* | `STI-308`, `STC-501` | `STI-311`, `STC-701` | 4 MK | ✅ Sangat Kuat |
-| **BK-IT11** | *Software Development Practices* | `STI-309`, `STI-416`, `STI-727` | `FST-205`, `STC-702` | 5 MK | ✅ Sangat Kuat |
+| **BK-IT11** | *Software Development Practices* | `STI-309`, `STI-416`, `STI-625` | `STC-702` | 4 MK | ✅ Sangat Kuat |
 | **BK-IT12** | *IT Risk Management and Compliance* | `STB-602`, `STB-701` | `FST-206` | 3 MK | ✅ Terpenuhi |
 | **BK-IT13** | *Technology Entrepreneurship* | `MKU-204`, `STI-728`, `FST-610` | `STC-703` | 4 MK | ✅ Sangat Kuat |
 | **BK-IT14** | *IoT and Embedded Smart Systems* | `STI-521`, `STA-703` | `STI-310`, `STI-312` | 4 MK | ✅ Sangat Kuat |
@@ -316,8 +360,8 @@ Sesuai Keputusan Menteri Pendidikan dan Kebudayaan No. 210/M/2023 tentang Indika
 | 9 | `STI-204` | Matematika Diskrit & Logika | 3 | 20% | 0% | 80% | 20% | *MK Teori Dasar Sains* |
 | 10 | `STI-205` | Aljabar Linear & Matriks | 3 | 20% | 0% | 80% | 20% | *MK Teori Dasar Sains* |
 | 11 | `FST-203` | Struktur Data & Algoritma | 3 | 20% | 40% | 40% | **60%** | ✅ Patuh IKU 7 |
-| 12 | `FST-204` | Organisasi & Arsitektur Kom | 2 | 20% | 30% | 50% | **50%** | ✅ Patuh IKU 7 |
-| 13 | `FST-205` | Pemrograman Lanjut (OOP) | 2 | 20% | 45% | 35% | **65%** | ✅ Patuh IKU 7 |
+| 12 | `FST-204` | Pengantar Kecerdasan Artifisial & Data | 2 | 20% | 30% | 50% | **50%** | ✅ Patuh IKU 7 |
+| 13 | `FST-205` | Bahasa Inggris Dasar untuk TI | 2 | 20% | 45% | 35% | **65%** | ✅ Patuh IKU 7 |
 | 14 | `FST-206` | Etika Profesi & Hukum Dig. | 2 | 40% | 20% | 40% | **60%** | ✅ Patuh IKU 7 |
 | 15 | `FST-207` | Sistem Basis Data | 3 | 20% | 45% | 35% | **65%** | ✅ Patuh IKU 7 |
 | 16 | `MKU-204` | Kewirausahaan I | 2 | 30% | 40% | 30% | **70%** | ✅ Patuh IKU 7 |
@@ -346,8 +390,8 @@ Sesuai Keputusan Menteri Pendidikan dan Kebudayaan No. 210/M/2023 tentang Indika
 | 38.B | `MKU-508` | Kewirausahaan II | 0 | 30% | 40% | 30% | **70%** | *MKWU 0 SKS (Sem 5)* |
 | 39 | `STI-726` | Integrasi Layanan Cerdas AI| 3 | 20% | 55% | 25% | **75%** | ✅ Patuh IKU 7 |
 | 40 | `STI-727` | Smart City & Pem. Digital | 2 | 35% | 35% | 30% | **70%** | ✅ Patuh IKU 7 |
-| 41 | `STI-726` | Deep Learning & Neural Net | 3 | 20% | 50% | 30% | **70%** | ✅ Patuh IKU 7 |
-| 42 | `STI-727` | Digital Platform Engineering| 3 | 20% | 55% | 25% | **75%** | ✅ Patuh IKU 7 |
+| 41 | `STI-624` | Pembelajaran Mendalam & Jaringan Saraf | 3 | 20% | 50% | 30% | **70%** | ✅ Patuh IKU 7 |
+| 42 | `STI-625` | Rekayasa Platform Digital | 3 | 20% | 55% | 25% | **75%** | ✅ Patuh IKU 7 |
 | 43 | `FST-611` | Metodologi Penelitian | 2 | 30% | 40% | 30% | **70%** | ✅ Patuh IKU 7 |
 | 44 | `STA/B/C` | MK Pilihan Peminatan 2 | 3 | 20% | 50% | 30% | **70%** | ✅ Patuh IKU 7 |
 | 45 | `STA/B/C` | MK Pilihan Peminatan 3 | 3 | 20% | 50% | 30% | **70%** | ✅ Patuh IKU 7 |
