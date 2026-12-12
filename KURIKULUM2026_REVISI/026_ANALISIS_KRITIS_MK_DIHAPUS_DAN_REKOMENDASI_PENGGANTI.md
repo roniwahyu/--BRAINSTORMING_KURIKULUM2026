@@ -19,14 +19,14 @@ Yang perlu diperbaiki adalah **catatan penyerapannya**, yang saat ini menunjuk m
 
 ## 1. RUANG LINGKUP DAN BATAS ANALISIS
 
-Analisis ini **hanya** menguji 2 mata kuliah Kurikulum 2025 berkategori **E5 (Tanpa Padanan)**, yaitu mata kuliah yang dihapus tanpa MK pengganti pada Kurikulum 2026:
+Analisis ini **hanya** menguji 2 dari **3** mata kuliah Kurikulum 2025 berkategori **E5 (Tanpa Padanan)**, yaitu mata kuliah yang dihapus tanpa MK pengganti pada Kurikulum 2026:
 
 | Kode K2025 | Nama Mata Kuliah | SKS | Smt | Perlakuan Dok 024 |
 |:---:|---|:---:|:---:|---|
 | `STI-423` | Game Design dan Gamifikasi Sosial (+P) | 3 | 4 | Dihapus, diakui sebagai kredit bebas 3 SKS |
 | `STI-638` | Intelligent Signal Processing | 3 | 6 | Dihapus, diakui sebagai kredit bebas 3 SKS |
 
-**Yang TIDAK dicakup analisis ini:** kategori E1 (34 MK), E2 (11 MK), E3 (8 MK), dan E4 (1 MK). Keempat kategori tersebut telah diverifikasi terpisah oleh `_tools/verify_k2025_ground_truth.py` pada aspek atribut MK, neraca SKS, dan Zero Orphan — bukan pada aspek kebenaran substansi materi.
+**Yang TIDAK dicakup analisis ini:** kategori E1 (34 MK), E2 (10 MK), E3 (8 MK), E4 (1 MK), serta MK E5 ketiga (`STI-317` Metode Komputasi dan Numerik, yang kehilangan padanan E2 karena `STA-601` diganti menjadi Rekayasa Big Data menurut Dok 047/048). Keempat kategori tersebut telah diverifikasi terpisah oleh `_tools/verify_k2025_ground_truth.py` pada aspek atribut MK, neraca SKS, dan Zero Orphan — bukan pada aspek kebenaran substansi materi.
 
 ---
 
@@ -150,15 +150,15 @@ Untuk menunjukkan konsekuensinya secara terukur, dilakukan rekalkulasi seandainy
 
 | Indikator Konsensus | Kondisi Sekarang (E5) | Bila Dipaksa E2 | Perubahan |
 |---|:---:|:---:|:---:|
-| Neraca kategori E2 | 11 MK / 29 SKS | 13 MK / 35 SKS | +2 MK |
-| Neraca kategori E5 | 2 MK / 6 SKS | **0 MK / 0 SKS** | −2 MK |
-| SKS diakui jalur P1 | 120 SKS | 123 SKS | +3 |
+| Neraca kategori E2 | 10 MK / 27 SKS | 12 MK / 33 SKS | +2 MK |
+| Neraca kategori E5 | 3 MK / 8 SKS | 1 MK / 2 SKS (`STI-317` tetap E5) | −2 MK |
+| SKS diakui jalur P1 | 117 SKS | 120 SKS | +3 |
 | SKS diakui jalur P2 | 120 SKS | 120 SKS | 0 |
 | SKS diakui jalur P3 | 117 SKS | 120 SKS | +3 |
-| Defisit jalur P1 / P2 / P3 | 26 / 26 / 29 SKS | 23 / 26 / 26 SKS | berubah |
+| Defisit jalur P1 / P2 / P3 | 29 / 26 / 29 SKS | 26 / 26 / 26 SKS | berubah |
 
 > [!WARNING]
-> **Menaikkan status ke E2 akan mengubah angka konsensus yang sudah final** pada `AGENTS.md` dan Dokumen 024 (neraca E1–E5, serta simulasi "P1/P2 = 120 SKS, P3 = 117 SKS"), sementara dasar substantifnya tidak terpenuhi (overlap 0–6,2%). Selain itu, pengakuan menjadi tidak setara antar jalur: jalur P2 tidak memperoleh tambahan apa pun karena kedua MK pengganti berada di peminatan P1 dan P3.
+> **Menaikkan status ke E2 akan mengubah angka konsensus yang sudah final** pada `AGENTS.md` dan Dokumen 024 (neraca E1–E5, serta simulasi "P2 = 120 SKS, P1/P3 = 117 SKS"), sementara dasar substantifnya tidak terpenuhi (overlap 0–6,2%). Selain itu, pengakuan menjadi tidak setara antar jalur: jalur P2 tidak memperoleh tambahan apa pun karena kedua MK pengganti berada di peminatan P1 dan P3.
 
 ---
 
@@ -206,7 +206,7 @@ Kedua opsi berikut **bukan** ekivalensi, melainkan perluasan cakupan kurikulum. 
 | 7 | Perluasan cakupan sinyal sensor pada `STI-521` | ⏸️ Kewenangan Rapat Tim Kurikulum |
 
 > [!IMPORTANT]
-> **Dokumen 024 belum diubah.** Angka konsensus tetap: E1 34 MK / E2 11 MK / E3 8 MK / E4 1 MK / **E5 2 MK**, dengan simulasi pengakuan P1 = P2 = 120 SKS dan P3 = 117 SKS. Rekomendasi Bagian 6.1 dan 6.2 bersifat perbaikan redaksi dan **tidak mengubah satu pun angka tersebut**.
+> **Dokumen 024 telah dikoreksi pada 12 Desember 2026** (kode `STI-726`/`STI-727` Semester 6–7 diselaraskan ke Dok 005). Angka konsensus kini: E1 34 MK / **E2 10 MK** / E3 8 MK / E4 1 MK / **E5 3 MK** = 56 MK / 146 SKS, dengan simulasi pengakuan **P2 = 120 SKS dan P1/P3 = 117 SKS**. Rekomendasi Bagian 6.1 dan 6.2 bersifat perbaikan redaksi dan **tidak mengubah satu pun angka tersebut**.
 
 ---
 *Disahkan sebagai Dokumen Resmi 026 — Kurikulum OBE Revisi SISTEKIN 2026.*
