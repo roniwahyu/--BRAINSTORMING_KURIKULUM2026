@@ -296,10 +296,10 @@ Sebagai program studi baru yang sedang bertumbuh, SISTEKIN menerapkan evaluasi P
 ### SEMESTER 6 (19 SKS)
 | No | Kode MK | Nama Mata Kuliah | SKS | Tipe | Kategori | Prasyarat |
 |:---:|:---:|---|:---:|:---:|:---:|---|
-| 39 | STI-726 | Deep Learning & Neural Networks | 3 | +P | Core STI | STI-413 |
-| 40 | STI-727 | Digital Platform Engineering | 3 | +P | Core STI | STI-416 |
-| 41 | FST-610 | Capstone Project FSTI | 3 | Proyek | FSTI | STI-523, $\ge 100\text{ SKS}$ |
-| 42 | FST-611 | Metodologi Penelitian | 2 | Teori | FSTI | $\ge 76\text{ SKS}$ |
+| 39 | STI-624 | Pembelajaran Mendalam & Jaringan Saraf | 3 | +P | Core STI | STI-413 |
+| 40 | STI-625 | Rekayasa Platform Digital | 3 | +P | Core STI | STI-416 |
+| 41 | FST-611 | Metodologi Penelitian | 2 | Teori | FSTI | $\ge 76\text{ SKS}$ |
+| 42 | FST-610 | Capstone Project FSTI | 3 | Proyek | FSTI | STI-523, $\ge 100\text{ SKS}$ |
 | 43 | FST-612 | Praktik Kerja Lapangan (PKL) | 3 | Magang | FSTI | $\ge 100\text{ SKS}$ |
 | 44 | FST-613 | Pra-Skripsi / Seminar Proposal | 2 | Seminar | FSTI | FST-611, $\ge 100\text{ SKS}$ |
 | 45 | STA/B/C | **MK Pilihan Peminatan 2** | 3 | Elektif | Peminatan | Prasyarat Peminatan |
@@ -316,7 +316,7 @@ Sebagai program studi baru yang sedang bertumbuh, SISTEKIN menerapkan evaluasi P
 |:---:|:---:|---|:---:|:---:|:---:|---|
 | 46 | STI-726 | Integrasi Layanan Cerdas Berbasis AI | 3 | +P | Core STI | STI-413, STI-416 |
 | 47 | STI-727 | Smart City & Pemerintahan Digital | 2 | Teori | Core STI | STI-521 |
-| 48 | STI-728 | Inovasi Teknologi dan Startup Digital | 3 | +P | Core STI | STI-727, MKU-204 |
+| 48 | STI-728 | Inovasi Teknologi dan Startup Digital | 3 | +P | Core STI | STI-625, MKU-204 |
 | 49 | STA/B/C | **MK Pilihan Peminatan 3** | 3 | Elektif | Peminatan | Prasyarat Peminatan |
 | 50 | STA/B/C | **MK Pilihan Peminatan 4** | 3 | Elektif | Peminatan | Prasyarat Peminatan |
 | 51 | STA/B/C | **MK Pilihan Peminatan 5** | 3 | Elektif | Peminatan | Prasyarat Peminatan |
@@ -346,8 +346,8 @@ Sebagai program studi baru yang sedang bertumbuh, SISTEKIN menerapkan evaluasi P
 | Sem 3 | 7 MK | 20 SKS | 59 SKS | 13,6% | Tahap Penguatan Core RPL, OS & Jaringan |
 | Sem 4 | 8 MK | 21 SKS | 80 SKS | 14,3% | Tahap Penguatan Core AI/ML, DW & Cloud |
 | Sem 5 | 7 MK | 21 SKS | 101 SKS | 14,4% | Tahap Spesialisasi Keamanan Lanjut & IoT |
-| Sem 6 | 7 MK | 19 SKS | 120 SKS | 13,0% | Tahap Spesialisasi Deep Learning & Platform Eng |
-| Sem 7 | 7 MK | 20 SKS | 140 SKS | 13,7% | Tahap Integrasi Capstone, PKL & Sempro |
+| Sem 6 | 7 MK | 19 SKS | 120 SKS | 13,0% | Tahap Spesialisasi Deep Learning, Capstone, PKL & Pra-Skripsi |
+| Sem 7 | 7 MK | 20 SKS | 140 SKS | 13,7% | Tahap Integrasi Layanan Cerdas, Smart City, Startup & Peminatan Lanjutan |
 | Sem 8 | 1 MK | 6 SKS | 146 SKS | 4,1% | Tahap Penyelesaian Skripsi / Non-Skripsi |
 | TOTAL | 55 MK | 146 SKS | 146 SKS | 100,0% | Paket Lulus Tepat Waktu (4 Tahun) |
 
@@ -355,7 +355,7 @@ Sebagai program studi baru yang sedang bertumbuh, SISTEKIN menerapkan evaluasi P
 
 ## 4. SKEMA 3 PEMINATAN SPESIALISASI (@ 18 SKS / 6 MK)
 
-Mahasiswa memilih 1 paket peminatan penuh (ditempuh 1 MK di Sem 5, 2 MK di Sem 6, dan 3 MK di Sem 7):
+Mahasiswa memilih 1 paket peminatan penuh (ditempuh 1 MK di Sem 5, 1 MK di Sem 6, dan 4 MK di Sem 7):
 
 ### 3 PEMINATAN SPESIALISASI KEAHLIAN SISTEKIN
 
@@ -391,7 +391,7 @@ Fokus keahlian: Rekayasa sistem berbasis AI, machine learning pipelines, deep le
 | 3 | `STA-602` | Intelligent Agent Systems | 3 | +P | Sem 7 | `STI-307` Sistem Cerdas | BK-IT02 Multi-Agent Systems, Reinforcement |
 | 4 | `STA-701` | MLOps and AI Pipeline | 3 | +P | Sem 7 | `STI-413`, `STI-726` Integrasi AI | BK-IS18 Machine Learning Engineering |
 | 5 | `STA-702` | Conversational AI and Intelligent Assistant | 3 | +P | Sem 7 | `STI-413`, `STI-416` Web Back End | BK-IT02 LLM, RAG Architecture, Prompt Eng |
-| 6 | `STA-703` | Smart Surveillance and IoT Analytics | 3 | +P | Sem 7 | `STI-726`, `STI-521` IoT | BK-IT02 Video Analytics, Edge AI, Vision |
+| 6 | `STA-703` | Smart Surveillance and IoT Analytics | 3 | +P | Sem 7 | `STI-624`, `STI-521` IoT | BK-IT02 Video Analytics, Edge AI, Vision |
 
 ### 4.2 PEMINATAN 2: CLOUD INFRASTRUCTURE & CYBERSECURITY (VOLUME — 6 MK / 18 SKS)
 Fokus keahlian: Arsitektur cloud computing, otomatisasi DevOps, tata kelola keamanan siber, manajemen risiko, forensik digital, dan enterprise architecture (Profil Lulusan: `PL-2`).
@@ -440,8 +440,8 @@ Fokus keahlian: Rekayasa antarmuka pengguna interaktif (UI/UX research), otomasi
 | Jalur MBKM | Semester | Paket MK yang Dikonversi | Total SKS Dikonversi |
 | --- | --- | --- | --- |
 | Magang Industri | Sem 6 | • MK Pilihan Peminatan 2 (3) | **19 SKS** |
-| Bersertifikat (MSIB) |  | • STI-726 Deep Learning (3) |  |
-|  |  | • STI-727 Platform Eng (3) |  |
+| Bersertifikat (MSIB) |  | • STI-624 Deep Learning (3) |  |
+|  |  | • STI-625 Platform Eng (3) |  |
 |  |  | • FST-610 Capstone FSTI (3) |  |
 |  |  | • FST-611 Metopel (2) |  |
 |  |  | • FST-612 PKL Industri (3) |  |
@@ -907,8 +907,8 @@ Untuk menjamin hak akademik mahasiswa yang telah menempuh kurikulum 2025, diberl
 | `STI-204` | Matematika Diskrit (Lama) | 3 | `STI-204` | Matematika Diskrit dan Logika | 3 | Ekuivalen Penuh (Integrasi Logika) |
 | `STI-205` | Aljabar Linier & Matriks | 3 | `STI-205` | Aljabar Linear & Matriks | 3 | Ekuivalen Penuh |
 | `FST-203` | Struktur Data & Algoritma | 3 | `FST-203` | Struktur Data & Algoritma | 3 | Ekuivalen Penuh |
-| `FST-204` | Organisasi & Arsitektur Komputer | 2 | `FST-204` | Organisasi & Arsitektur Komputer | 2 | Ekuivalen Penuh |
-| `FST-205` | Pemrograman Lanjut | 2 | `FST-205` | Pemrograman Lanjut (OOP) | 2 | Ekuivalen Penuh |
+| — | *(tidak ada padanan di K2025)* | — | `FST-204` | Pengantar Kecerdasan Artifisial & Data | 2 | **MK Baru — Wajib Tempuh** |
+| `MFT-201` | Bahasa Inggris | 2 | `FST-205` | Bahasa Inggris Dasar untuk TI | 2 | Ekuivalen Penuh (E1) |
 | `FST-207` | Sistem Basis Data | 3 | `FST-207` | Sistem Basis Data | 3 | Ekuivalen Penuh |
 | `STI-310` | Sistem Operasi | 3 | `STI-310` | Sistem Operasi (Digeser ke Sem 3) | 3 | Ekuivalen Penuh |
 | `STI-312` | Jaringan Komputer | 3 | `STI-312` | Jaringan Komputer (Digeser ke Sem 3) | 3 | Ekuivalen Penuh |
@@ -999,11 +999,11 @@ graph LR
 | 9 | `STI-204` | Matematika Diskrit & Logika | 3 | | **I** | | | **I** | | | | | | | | | | PL-1, PL-2 | PEO-1, PEO-3 | **I** |
 | 10 | `STI-205` | Aljabar Linear & Matriks | 3 | | | | | **I** | | | | | | | | | | PL-1, PL-2 | PEO-1, PEO-3 | **I** |
 | 11 | `FST-203` | Struktur Data & Algoritma | 3 | | | | | | | | **I** | | | | | | | PL-1, PL-3 | PEO-1, PEO-3 | **I** |
-| 12 | `FST-204` | Organisasi & Arsitektur Kom | 2 | | | | | | | **I** | | | | | | | | PL-2 | PEO-1 | **I** |
-| 13 | `FST-205` | Pemrograman Lanjut (OOP) | 2 | | | | | | | | **I** | | | | | | | PL-1, PL-3 | PEO-1 | **I** |
+| 12 | `FST-204` | Pengantar Kecerdasan Artifisial & Data | 2 | | | | | | **I** | | | | | | | | | PL-1 | PEO-1, PEO-3 | **I** |
+| 13 | `FST-205` | Bahasa Inggris Dasar untuk TI | 2 | | | **I** | | | | | | | | | | | | Seluruh PL | PEO-1, PEO-2, PEO-3 | **I** |
 | 14 | `FST-206` | Etika Profesi & Hukum Dig. | 2 | **I** | | | **I** | | | | | | | | | | | Seluruh PL | PEO-1, PEO-2 | **I** |
 | 15 | `FST-207` | Sistem Basis Data | 3 | | | | | | **I** | | **I** | | | | | | | PL-1, PL-3 | PEO-1 | **I** |
-| 16 | `MKU-204` | Kewirausahaan I | 2 | | | | | | | | | | | | | | | **I** | PL-4 | PEO-2 | **I** |
+| 16 | `MKU-204` | Kewirausahaan I | 2 |  |  |  |  |  |  |  |  |  |  |  |  |  | **I** | PL-4 | PEO-2 | **I** |
 
 ---
 
@@ -1026,6 +1026,7 @@ graph LR
 | 29 | `FST-408` | Probabilitas & Statistika | 3 | | | | | **R** | | | | | | | | | | PL-1, PL-2 | PEO-1, PEO-3 | **R** |
 | 30 | `STI-414` | Pengantar NLP & IR | 2 | | | | | | **R** | | | **R** | | | | | | PL-1 | PEO-1, PEO-3 | **R** |
 | 31 | `MKU-405` | Kewarganegaraan | 2 | **I** | | | | | | | | | | | | | | Seluruh PL | PEO-1, PEO-2, PEO-3 | **I** |
+| 31.B | `MKU-406` | Agama II | 0 | **I** | | | | | | | | | | | | | | Seluruh PL | PEO-1, PEO-2, PEO-3 | **I** |
 
 ---
 
@@ -1033,20 +1034,21 @@ graph LR
 
 | No | Kode MK | Nama Mata Kuliah | SKS | S1 | KU1 | KU2 | KU3 | P1 | P2 | P3 | P4 | KK1 | KK2 | KK3 | KK4 | KK5 | KK6 | Target PL | Target PEO | Status IRM |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| 32 | `STI-519` | Deep Learning & Neural Net | 3 | | | | | | | | | **R** | **R** | | | | | PL-1 | PEO-1, PEO-3 | **R** |
+| 32 | `STI-519` | Keamanan Informasi Lanjut | 3 | | | | | | | **M** | | | | **M** | **M** | | | PL-2 | PEO-1 | **M** |
 | 33 | `STI-520` | Data Mining & Visualisasi | 3 | | | | | | **R** | | | | **R** | | | | | PL-1 | PEO-1 | **R** |
 | 34 | `STI-521` | Internet of Things (IoT) | 3 | | | | | | | **R** | | | | **R** | | | | PL-2 | PEO-1 | **R** |
 | 35 | `STI-522` | Pemrograman Aplikasi Mobile| 3 | | | | | | | | **R** | | | | | **R** | | PL-3 | PEO-1, PEO-2 | **R** |
 | 36 | `STI-523` | Manajemen Proyek TI | 3 | | | | | | | | | | | | | | **R** | PL-4 | PEO-1, PEO-2 | **R** |
 | 37 | `MKU-507` | KPM (Kuliah Pengabdian Kepada Masyarakat) | 3 | **M** | | | **M** | | | | | | | | | | | Seluruh PL | PEO-1, PEO-2, PEO-3 | **M** |
 | 38 | `STA/B/C` | **MK Pilihan Peminatan 1** | 3 | | | | | | | | | * | * | * | * | * | * | PL-1..3 | PEO-1..3 | **R** |
-| 39 | `STI-726` | Integrasi Layanan Cerdas AI | 3 | | | | | | **M** | | | **M** | | | | | | PL-1 | PEO-1, PEO-3 | **M** |
-| 40 | `STI-727` | Smart City & Pem. Digital | 2 | | | | | | | **M** | | | | **M** | | | | PL-2 | PEO-1 | **M** |
-| 41 | `STI-726` | Keamanan Informasi Lanjut | 3 | | | | | | | **M** | | | | **M** | **M** | | | PL-2 | PEO-1 | **M** |
-| 42 | `STI-727` | Digital Platform Engineering| 3 | | | | | | | | **M** | | | | | **M** | | PL-3 | PEO-1, PEO-2 | **M** |
-| 43 | `FST-611` | Metodologi Penelitian | 2 | | **M** | **M** | | | | | | | | | | | | Seluruh PL | PEO-3 | **M** |
-| 44 | `STA/B/C` | **MK Pilihan Peminatan 2** | 3 | | | | | | | | | * | * | * | * | * | * | PL-1..3 | PEO-1..3 | **M** |
-| 45 | `STA/B/C` | **MK Pilihan Peminatan 3** | 3 | | | | | | | | | * | * | * | * | * | * | PL-1..3 | PEO-1..3 | **M** |
+| 38.B | `MKU-508` | Kewirausahaan II | 0 | | | | | | | | | | | | | | **R** | PL-4 | PEO-2 | **R** |
+| 39 | `STI-624` | Pembelajaran Mendalam & Jaringan Saraf | 3 | | | | | | | | | **R** | **R** | | | | | PL-1 | PEO-1, PEO-3 | **R** |
+| 40 | `STI-625` | Rekayasa Platform Digital | 3 | | | | | | | | **M** | | | | | **M** | | PL-3 | PEO-1, PEO-2 | **M** |
+| 41 | `FST-611` | Metodologi Penelitian | 2 | | **M** | **M** | | | | | | | | | | | | Seluruh PL | PEO-3 | **M** |
+| 42 | `FST-610` | Capstone Project FSTI | 3 | **M** | **M** | **M** | **M** | | | | | **M** | **M** | **M** | **M** | **M** | **M** | Seluruh PL | PEO-1, PEO-2 | **M** |
+| 43 | `FST-612` | Praktik Kerja Lapangan(PKL) | 3 | **M** | **M** | **M** | **M** | | | | | **M** | **M** | **M** | **M** | **M** | **M** | Seluruh PL | PEO-1, PEO-2 | **M** |
+| 44 | `FST-613` | Pra-Skripsi / Sempro | 2 | | **M** | **M** | | | | | | | | | | | | Seluruh PL | PEO-1, PEO-3 | **M** |
+| 45 | `STA/B/C` | **MK Pilihan Peminatan 2** | 3 | | | | | | | | | * | * | * | * | * | * | PL-1..3 | PEO-1..3 | **M** |
 
 ---
 
@@ -1055,9 +1057,9 @@ graph LR
 | No | Kode MK | Nama Mata Kuliah | SKS | S1 | KU1 | KU2 | KU3 | P1 | P2 | P3 | P4 | KK1 | KK2 | KK3 | KK4 | KK5 | KK6 | Target PL | Target PEO | Status IRM |
 |:---:|:---:|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | 46 | `STI-728` | Inovasi & Startup Digital | 3 | | | | | | | | | | | | | | **M** | PL-4 | PEO-2 | **M** |
-| 47 | `FST-610` | Capstone Project FSTI | 3 | **M** | **M** | **M** | **M** | | | | | **M** | **M** | **M** | **M** | **M** | **M** | Seluruh PL | PEO-1, PEO-2 | **M** |
-| 48 | `FST-612` | Praktik Kerja Lapangan(PKL) | 3 | **M** | **M** | **M** | **M** | | | | | **M** | **M** | **M** | **M** | **M** | **M** | Seluruh PL | PEO-1, PEO-2 | **M** |
-| 49 | `FST-613` | Pra-Skripsi / Sempro | 2 | | **M** | **M** | | | | | | | | | | | | Seluruh PL | PEO-1, PEO-3 | **M** |
+| 47 | `STI-726` | Integrasi Layanan Cerdas AI | 3 | | | | | | **M** | | | **M** | | | | | | PL-1 | PEO-1, PEO-3 | **M** |
+| 48 | `STI-727` | Smart City & Pem. Digital | 2 | | | | | | | **M** | | | | **M** | | | | PL-2 | PEO-1 | **M** |
+| 49 | `STA/B/C` | **MK Pilihan Peminatan 3** | 3 | | | | | | | | | * | * | * | * | * | * | PL-1..3 | PEO-1..3 | **M** |
 | 50 | `STA/B/C` | **MK Pilihan Peminatan 4** | 3 | | | | | | | | | * | * | * | * | * | * | PL-1..3 | PEO-1..3 | **M** |
 | 51 | `STA/B/C` | **MK Pilihan Peminatan 5** | 3 | | | | | | | | | * | * | * | * | * | * | PL-1..3 | PEO-1..3 | **M** |
 | 52 | `STA/B/C` | **MK Pilihan Peminatan 6** | 3 | | | | | | | | | * | * | * | * | * | * | PL-1..3,4 | PEO-1..3 | **M** |
@@ -1212,8 +1214,8 @@ Sesuai Keputusan Menteri Pendidikan dan Kebudayaan No. 210/M/2023 tentang Indika
 | 9 | `STI-204` | Matematika Diskrit & Logika | 3 | 20% | 0% | 80% | 20% | *MK Teori Dasar Sains* |
 | 10 | `STI-205` | Aljabar Linear & Matriks | 3 | 20% | 0% | 80% | 20% | *MK Teori Dasar Sains* |
 | 11 | `FST-203` | Struktur Data & Algoritma | 3 | 20% | 40% | 40% | **60%** | ✅ Patuh IKU 7 |
-| 12 | `FST-204` | Organisasi & Arsitektur Kom | 2 | 20% | 30% | 50% | **50%** | ✅ Patuh IKU 7 |
-| 13 | `FST-205` | Pemrograman Lanjut (OOP) | 2 | 20% | 45% | 35% | **65%** | ✅ Patuh IKU 7 |
+| 12 | `FST-204` | Pengantar Kecerdasan Artifisial & Data | 2 | 20% | 30% | 50% | **50%** | ✅ Patuh IKU 7 |
+| 13 | `FST-205` | Bahasa Inggris Dasar untuk TI | 2 | 20% | 45% | 35% | **65%** | ✅ Patuh IKU 7 |
 | 14 | `FST-206` | Etika Profesi & Hukum Dig. | 2 | 40% | 20% | 40% | **60%** | ✅ Patuh IKU 7 |
 | 15 | `FST-207` | Sistem Basis Data | 3 | 20% | 45% | 35% | **65%** | ✅ Patuh IKU 7 |
 | 16 | `MKU-204` | Kewirausahaan I | 2 | 30% | 40% | 30% | **70%** | ✅ Patuh IKU 7 |
@@ -1232,7 +1234,7 @@ Sesuai Keputusan Menteri Pendidikan dan Kebudayaan No. 210/M/2023 tentang Indika
 | 29 | `FST-408` | Probabilitas & Statistika | 3 | 20% | 10% | 70% | 30% | *MK Teori Dasar Sains* |
 | 30 | `STI-414` | Pengantar NLP & IR | 2 | 20% | 45% | 35% | **65%** | ✅ Patuh IKU 7 |
 | 31 | `MKU-405` | Kewarganegaraan | 2 | 30% | 30% | 40% | **60%** | ✅ Patuh IKU 7 |
-| 32 | `STI-519` | Deep Learning & Neural Net | 3 | 20% | 50% | 30% | **70%** | ✅ Patuh IKU 7 |
+| 32 | `STI-519` | Keamanan Informasi Lanjut | 3 | 30% | 40% | 30% | **70%** | ✅ Patuh IKU 7 |
 | 33 | `STI-520` | Data Mining & Visualisasi | 3 | 20% | 45% | 35% | **65%** | ✅ Patuh IKU 7 |
 | 34 | `STI-521` | Internet of Things (IoT) | 3 | 20% | 50% | 30% | **70%** | ✅ Patuh IKU 7 |
 | 35 | `STI-522` | Pemrograman Mobile | 3 | 20% | 50% | 30% | **70%** | ✅ Patuh IKU 7 |
@@ -1241,8 +1243,8 @@ Sesuai Keputusan Menteri Pendidikan dan Kebudayaan No. 210/M/2023 tentang Indika
 | 38 | `STA/B/C` | MK Pilihan Peminatan 1 | 3 | 20% | 50% | 30% | **70%** | ✅ Patuh IKU 7 |
 | 39 | `STI-726` | Integrasi Layanan Cerdas AI| 3 | 20% | 55% | 25% | **75%** | ✅ Patuh IKU 7 |
 | 40 | `STI-727` | Smart City & Pem. Digital | 2 | 35% | 35% | 30% | **70%** | ✅ Patuh IKU 7 |
-| 41 | `STI-726` | Keamanan Informasi Lanjut | 3 | 30% | 40% | 30% | **70%** | ✅ Patuh IKU 7 |
-| 42 | `STI-727` | Digital Platform Engineering| 3 | 20% | 55% | 25% | **75%** | ✅ Patuh IKU 7 |
+| 41 | `STI-624` | Pembelajaran Mendalam & Jaringan Saraf | 3 | 20% | 50% | 30% | **70%** | ✅ Patuh IKU 7 |
+| 42 | `STI-625` | Rekayasa Platform Digital | 3 | 20% | 55% | 25% | **75%** | ✅ Patuh IKU 7 |
 | 43 | `FST-611` | Metodologi Penelitian | 2 | 30% | 40% | 30% | **70%** | ✅ Patuh IKU 7 |
 | 44 | `STA/B/C` | MK Pilihan Peminatan 2 | 3 | 20% | 50% | 30% | **70%** | ✅ Patuh IKU 7 |
 | 45 | `STA/B/C` | MK Pilihan Peminatan 3 | 3 | 20% | 50% | 30% | **70%** | ✅ Patuh IKU 7 |
@@ -1807,18 +1809,26 @@ Setiap mata kuliah dalam dokumen ini disusun secara modular dan terstruktur dala
 
 ---
 
-### 12. FST-204 — Organisasi dan Arsitektur Komputer (Computer Org & Arch)
+### 12. FST-204 — Pengantar Kecerdasan Artifisial & Data (Introduction to Artificial Intelligence and Data)
+
+> [!WARNING]
+> **IDENTITAS SELARAS DOK 005, ISI BELUM SELARAS.** Kode, nama, SKS, tipe, semester, prasyarat,
+> CPL, PL, dan PEO pada Tabel 12.A mengikuti Dok 005. Namun **Tabel 12.B (CPMK) dan Tabel 12.C
+> (rencana 16 pertemuan) masih memuat materi mata kuliah lama** (*Organisasi dan Arsitektur
+> Komputer*: ISA, pipelining CPU, cache, RAID). Tidak ada CPMK kanonik untuk *Pengantar
+> Kecerdasan Artifisial & Data* di Dok 043 maupun `PERANGKAT_AJAR/`, sehingga kedua tabel itu
+> **wajib disusun ulang oleh koordinator MK** sebelum diedarkan.
 
 #### Tabel 12.A: Identitas & Pemetaan Makro Mata Kuliah
 | Atribut Kurikulum | Spesifikasi & Rujukan OBE |
 |---|---|
-| **Kode & Nama Mata Kuliah** | **FST-204 — Organisasi dan Arsitektur Komputer** (*Computer Org & Arch*) |
+| **Kode & Nama Mata Kuliah** | **FST-204 — Pengantar Kecerdasan Artifisial & Data** (*Introduction to Artificial Intelligence and Data*) |
 | **Bobot SKS / Tipe** | **2 SKS** / Tipe: **Teori** (100m Kuliah + 120m Mandiri) |
-| **Semester / Rumpun MK** | **Semester 2** / Komputasi & Arsitektur Sistem (FSTI) |
+| **Semester / Rumpun MK** | **Semester 2** / Kecerdasan Artifisial & Data (FSTI) |
 | **Prasyarat Akademik** | `FST-101` Dasar Teknologi Digital |
-| **CPL yang Dibebankan** | `P3` (Arsitektur Perangkat Keras, CPU Pipelining & Cache Memori) |
-| **Profil Lulusan (PL)** | `PL-2` (Cloud Infrastructure & Cybersecurity) |
-| **Target PEO** | `PEO-1` (Professional Practice) |
+| **CPL yang Dibebankan** | `P2` / `CPL-06` (Konsep sistem informasi cerdas, arsitektur data & tata kelola) |
+| **Profil Lulusan (PL)** | `PL-1` (Intelligent IS Dev & AI Engineer) |
+| **Target PEO** | `PEO-1` (Professional Practice), `PEO-3` (Advanced Study, Research & Lifelong Learning) |
 
 #### Tabel 12.B: Formulasi CPMK (Format ABCD & Level Bloom)
 | Kode CPMK | Rumusan Capaian Pembelajaran Mata Kuliah (Format ABCD Eksplisit) | Level Bloom | CPL Didukung |
@@ -1849,18 +1859,26 @@ Setiap mata kuliah dalam dokumen ini disusun secara modular dan terstruktur dala
 
 ---
 
-### 13. FST-205 — Pemrograman Lanjut (Advanced Object-Oriented Programming)
+### 13. FST-205 — Bahasa Inggris Dasar untuk TI (Basic English for IT)
+
+> [!WARNING]
+> **IDENTITAS SELARAS DOK 005, ISI BELUM SELARAS.** Kode, nama, SKS, tipe, semester, prasyarat,
+> CPL, PL, dan PEO pada Tabel 13.A mengikuti Dok 005. Namun **Tabel 13.B (CPMK) dan Tabel 13.C
+> (rencana 16 pertemuan) masih memuat materi mata kuliah lama** (*Pemrograman Lanjut / Advanced
+> OOP*: pilar OOP, SOLID, GoF Design Patterns). Tidak ada CPMK kanonik untuk *Bahasa Inggris
+> Dasar untuk TI* di Dok 043 maupun `PERANGKAT_AJAR/`, sehingga kedua tabel itu **wajib disusun
+> ulang oleh koordinator MK** sebelum diedarkan.
 
 #### Tabel 13.A: Identitas & Pemetaan Makro Mata Kuliah
 | Atribut Kurikulum | Spesifikasi & Rujukan OBE |
 |---|---|
-| **Kode & Nama Mata Kuliah** | **FST-205 — Pemrograman Lanjut** (*Advanced Object-Oriented Programming*) |
-| **Bobot SKS / Tipe** | **2 SKS** / Tipe: **+P** (50m Teori + 170m Lab + 120m Mandiri) |
-| **Semester / Rumpun MK** | **Semester 2** / Rekayasa Perangkat Lunak & Platform (FSTI) |
-| **Prasyarat Akademik** | `FST-102` Algoritma dan Pemrograman |
-| **CPL yang Dibebankan** | `P4` (Pemrograman Berorientasi Objek & Prinsip SOLID) |
-| **Profil Lulusan (PL)** | `PL-1`, `PL-3` |
-| **Target PEO** | `PEO-1` (Professional Practice) |
+| **Kode & Nama Mata Kuliah** | **FST-205 — Bahasa Inggris Dasar untuk TI** (*Basic English for IT*) |
+| **Bobot SKS / Tipe** | **2 SKS** / Tipe: **Teori** (100m Kuliah + 120m Mandiri) |
+| **Semester / Rumpun MK** | **Semester 2** / Bahasa & Komunikasi Ilmiah (FSTI) |
+| **Prasyarat Akademik** | — (tidak ada prasyarat) |
+| **CPL yang Dibebankan** | `KU2` / `CPL-03` (Komunikasi efektif ilmiah, kepemimpinan & kolaborasi tim) |
+| **Profil Lulusan (PL)** | Seluruh PL |
+| **Target PEO** | `PEO-1`, `PEO-2`, `PEO-3` |
 
 #### Tabel 13.B: Formulasi CPMK (Format ABCD & Level Bloom)
 | Kode CPMK | Rumusan Capaian Pembelajaran Mata Kuliah (Format ABCD Eksplisit) | Level Bloom | CPL Didukung |
@@ -2155,7 +2173,7 @@ Setiap mata kuliah dalam dokumen ini disusun secara modular dan terstruktur dala
 | **Kode & Nama Mata Kuliah** | **STI-309 — Rekayasa Perangkat Lunak** (*Software Engineering*) |
 | **Bobot SKS / Tipe** | **3 SKS** / Tipe: **Teori** (150m Kuliah + 180m Mandiri) |
 | **Semester / Rumpun MK** | **Semester 3** / Rekayasa Perangkat Lunak & Platform (Core STI) |
-| **Prasyarat Akademik** | `FST-205` Pemrograman Lanjut |
+| **Prasyarat Akademik** | `FST-203` Struktur Data dan Algoritma |
 | **CPL yang Dibebankan** | `P4` (Arsitektur Perangkat Lunak), `KK5` (Jaminan Kualitas & Pengujian Software) |
 | **Profil Lulusan (PL)** | `PL-1`, `PL-3` |
 | **Target PEO** | `PEO-1` (Professional Practice) |
@@ -2198,7 +2216,7 @@ Setiap mata kuliah dalam dokumen ini disusun secara modular dan terstruktur dala
 | **Kode & Nama Mata Kuliah** | **STI-310 — Sistem Operasi** (*Operating Systems*) |
 | **Bobot SKS / Tipe** | **3 SKS** / Tipe: **Teori** (150m Kuliah + 180m Mandiri) |
 | **Semester / Rumpun MK** | **Semester 3** / Sistem Komputer & Infrastruktur (Core STI) |
-| **Prasyarat Akademik** | `FST-204` Organisasi & Arsitektur Komputer |
+| **Prasyarat Akademik** | `STI-103` Arsitektur dan Organisasi Sistem Teknologi Informasi |
 | **CPL yang Dibebankan** | `P3` (Kernel OS, Konkurensi & Manajemen Memori), `KK3` (Infrastruktur Sistem) |
 | **Profil Lulusan (PL)** | `PL-2` (Cloud & Cyber Specialist) |
 | **Target PEO** | `PEO-1` (Professional Practice) |
@@ -3027,14 +3045,14 @@ Rencana beban per minggu mengikuti konvensi paket perangkat ajar 3 SKS `+P`: **T
 
 ---
 
-### 40. STI-726 — Deep Learning & Neural Networks (Deep Learning & Neural Networks)
+### 40. STI-624 — Deep Learning & Neural Networks (Deep Learning & Neural Networks)
 
 #### Tabel 40.A: Identitas & Pemetaan Makro Mata Kuliah
 | Atribut Kurikulum | Spesifikasi & Rujukan OBE |
 |---|---|
-| **Kode & Nama Mata Kuliah** | **STI-726 — Deep Learning & Neural Networks** (*Deep Learning & Neural Networks*) |
+| **Kode & Nama Mata Kuliah** | **STI-624 — Deep Learning & Neural Networks** (*Deep Learning & Neural Networks*) |
 | **Bobot SKS / Tipe** | **3 SKS** / Tipe: **+P** (100m Teori + 170m Lab + 180m Mandiri) |
-| **Semester / Rumpun MK** | **Semester 7** / Sistem Cerdas & Sains Data (Core STI) |
+| **Semester / Rumpun MK** | **Semester 6** / Sistem Cerdas & Sains Data (Core STI) |
 | **Prasyarat Akademik** | `STI-413` Machine Learning |
 | **CPL yang Dibebankan** | `KK1` (Pemodelan Deep Learning Vision & NLP), `KK2` (Rekayasa Dataset Citra & Teks) |
 | **Profil Lulusan (PL)** | `PL-1` (Intelligent IS Dev / Deep Learning Engineer) |
@@ -3070,12 +3088,12 @@ Rencana beban per minggu mengikuti konvensi paket perangkat ajar 3 SKS `+P`: **T
 
 ---
 
-### 41. STI-727 — Digital Platform Engineering (Digital Platform Engineering)
+### 41. STI-625 — Digital Platform Engineering (Digital Platform Engineering)
 
 #### Tabel 41.A: Identitas & Pemetaan Makro Mata Kuliah
 | Atribut Kurikulum | Spesifikasi & Rujukan OBE |
 |---|---|
-| **Kode & Nama Mata Kuliah** | **STI-727 — Digital Platform Engineering** (*Digital Platform Engineering*) |
+| **Kode & Nama Mata Kuliah** | **STI-625 — Digital Platform Engineering** (*Digital Platform Engineering*) |
 | **Bobot SKS / Tipe** | **3 SKS** / Tipe: **+P** (100m Teori + 170m Lab + 180m Mandiri) |
 | **Semester / Rumpun MK** | **Semester 6** / Rekayasa Perangkat Lunak & Platform (Core STI) |
 | **Prasyarat Akademik** | `STI-416` Web Back End Development |
@@ -3589,7 +3607,7 @@ Rencana beban per minggu mengikuti konvensi paket perangkat ajar 3 SKS `+P`: **T
 | **Kode & Nama Mata Kuliah** | **STA-703 — Smart Surveillance and IoT Analytics** (*Smart Surveillance and IoT Analytics*) |
 | **Bobot SKS / Tipe** | **3 SKS** / Tipe: **+P** (100m Teori + 170m Lab + 180m Mandiri) |
 | **Semester / Rumpun MK** | **Semester 7** / Peminatan 1: Integrated Smart Systems |
-| **Prasyarat Akademik** | `STI-726` Deep Learning & `STI-521` IoT |
+| **Prasyarat Akademik** | `STI-624` Deep Learning & `STI-521` IoT |
 | **CPL yang Dibebankan** | `P3` (Edge AI & Video Analytics), `KK1` (Computer Vision Real-Time), `KK3` (Integrasi Sensor & CCTV) |
 | **Profil Lulusan (PL)** | `PL-1`, `PL-2` (Smart Systems Integrator) |
 | **Target PEO** | `PEO-1` (Professional Practice), `PEO-3` (Research) |
