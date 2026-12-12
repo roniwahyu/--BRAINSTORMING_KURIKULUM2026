@@ -528,18 +528,25 @@ Setiap mata kuliah dalam dokumen ini disusun secara modular dan terstruktur dala
 
 ---
 
-### 12. FST-204 — Organisasi dan Arsitektur Komputer (Computer Org & Arch)
+### 12. FST-204 — Pengantar Kecerdasan Artifisial & Data (Introduction to Artificial Intelligence and Data)
+
+> **⚠️ PERINGATAN — IDENTITAS SELARAS DOK 005, ISI BELUM SELARAS.** Kode, nama, SKS, tipe,
+> semester, prasyarat, CPL, PL, dan PEO pada Tabel 12.A mengikuti Dok 005. Namun **Tabel 12.B
+> (CPMK) dan Tabel 12.C (rencana 16 pertemuan) masih memuat materi mata kuliah lama**
+> (*Organisasi dan Arsitektur Komputer*: ISA, pipelining CPU, cache, RAID). Tidak ada CPMK
+> kanonik untuk *Pengantar Kecerdasan Artifisial & Data* di Dok 043 maupun `PERANGKAT_AJAR/`,
+> sehingga kedua tabel itu **wajib disusun ulang oleh koordinator MK** sebelum diedarkan.
 
 #### Tabel 12.A: Identitas & Pemetaan Makro Mata Kuliah
 | Atribut Kurikulum | Spesifikasi & Rujukan OBE |
 |---|---|
-| **Kode & Nama Mata Kuliah** | **FST-204 — Organisasi dan Arsitektur Komputer** (*Computer Org & Arch*) |
+| **Kode & Nama Mata Kuliah** | **FST-204 — Pengantar Kecerdasan Artifisial & Data** (*Introduction to Artificial Intelligence and Data*) |
 | **Bobot SKS / Tipe** | **2 SKS** / Tipe: **Teori** (100m Kuliah + 120m Mandiri) |
-| **Semester / Rumpun MK** | **Semester 2** / Komputasi & Arsitektur Sistem (FSTI) |
+| **Semester / Rumpun MK** | **Semester 2** / Kecerdasan Artifisial & Data (FSTI) |
 | **Prasyarat Akademik** | `FST-101` Dasar Teknologi Digital |
-| **CPL yang Dibebankan** | `P3` (Arsitektur Perangkat Keras, CPU Pipelining & Cache Memori) |
-| **Profil Lulusan (PL)** | `PL-2` (Cloud Infrastructure & Cybersecurity) |
-| **Target PEO** | `PEO-1` (Professional Practice) |
+| **CPL yang Dibebankan** | `P2` / `CPL-06` (Konsep sistem informasi cerdas, arsitektur data & tata kelola) |
+| **Profil Lulusan (PL)** | `PL-1` (Intelligent IS Dev & AI Engineer) |
+| **Target PEO** | `PEO-1` (Professional Practice), `PEO-3` (Advanced Study, Research & Lifelong Learning) |
 
 #### Tabel 12.B: Formulasi CPMK (Format ABCD & Level Bloom)
 | Kode CPMK | Rumusan Capaian Pembelajaran Mata Kuliah (Format ABCD Eksplisit) | Level Bloom | CPL Didukung |
@@ -570,18 +577,25 @@ Setiap mata kuliah dalam dokumen ini disusun secara modular dan terstruktur dala
 
 ---
 
-### 13. FST-205 — Pemrograman Lanjut (Advanced Object-Oriented Programming)
+### 13. FST-205 — Bahasa Inggris Dasar untuk TI (Basic English for IT)
+
+> **⚠️ PERINGATAN — IDENTITAS SELARAS DOK 005, ISI BELUM SELARAS.** Kode, nama, SKS, tipe,
+> semester, prasyarat, CPL, PL, dan PEO pada Tabel 13.A mengikuti Dok 005. Namun **Tabel 13.B
+> (CPMK) dan Tabel 13.C (rencana 16 pertemuan) masih memuat materi mata kuliah lama**
+> (*Pemrograman Lanjut / Advanced OOP*: pilar OOP, SOLID, GoF Design Patterns). Tidak ada CPMK
+> kanonik untuk *Bahasa Inggris Dasar untuk TI* di Dok 043 maupun `PERANGKAT_AJAR/`,
+> sehingga kedua tabel itu **wajib disusun ulang oleh koordinator MK** sebelum diedarkan.
 
 #### Tabel 13.A: Identitas & Pemetaan Makro Mata Kuliah
 | Atribut Kurikulum | Spesifikasi & Rujukan OBE |
 |---|---|
-| **Kode & Nama Mata Kuliah** | **FST-205 — Pemrograman Lanjut** (*Advanced Object-Oriented Programming*) |
-| **Bobot SKS / Tipe** | **2 SKS** / Tipe: **+P** (50m Teori + 170m Lab + 120m Mandiri) |
-| **Semester / Rumpun MK** | **Semester 2** / Rekayasa Perangkat Lunak & Platform (FSTI) |
-| **Prasyarat Akademik** | `FST-102` Algoritma dan Pemrograman |
-| **CPL yang Dibebankan** | `P4` (Pemrograman Berorientasi Objek & Prinsip SOLID) |
-| **Profil Lulusan (PL)** | `PL-1`, `PL-3` |
-| **Target PEO** | `PEO-1` (Professional Practice) |
+| **Kode & Nama Mata Kuliah** | **FST-205 — Bahasa Inggris Dasar untuk TI** (*Basic English for IT*) |
+| **Bobot SKS / Tipe** | **2 SKS** / Tipe: **Teori** (100m Kuliah + 120m Mandiri) |
+| **Semester / Rumpun MK** | **Semester 2** / Bahasa & Komunikasi Ilmiah (FSTI) |
+| **Prasyarat Akademik** | — (tidak ada prasyarat) |
+| **CPL yang Dibebankan** | `KU2` / `CPL-03` (Komunikasi efektif ilmiah, kepemimpinan & kolaborasi tim) |
+| **Profil Lulusan (PL)** | Seluruh PL |
+| **Target PEO** | `PEO-1`, `PEO-2`, `PEO-3` |
 
 #### Tabel 13.B: Formulasi CPMK (Format ABCD & Level Bloom)
 | Kode CPMK | Rumusan Capaian Pembelajaran Mata Kuliah (Format ABCD Eksplisit) | Level Bloom | CPL Didukung |
@@ -876,7 +890,7 @@ Setiap mata kuliah dalam dokumen ini disusun secara modular dan terstruktur dala
 | **Kode & Nama Mata Kuliah** | **STI-309 — Rekayasa Perangkat Lunak** (*Software Engineering*) |
 | **Bobot SKS / Tipe** | **3 SKS** / Tipe: **Teori** (150m Kuliah + 180m Mandiri) |
 | **Semester / Rumpun MK** | **Semester 3** / Rekayasa Perangkat Lunak & Platform (Core STI) |
-| **Prasyarat Akademik** | `FST-205` Pemrograman Lanjut |
+| **Prasyarat Akademik** | `FST-203` Struktur Data dan Algoritma |
 | **CPL yang Dibebankan** | `P4` (Arsitektur Perangkat Lunak), `KK5` (Jaminan Kualitas & Pengujian Software) |
 | **Profil Lulusan (PL)** | `PL-1`, `PL-3` |
 | **Target PEO** | `PEO-1` (Professional Practice) |
@@ -919,7 +933,7 @@ Setiap mata kuliah dalam dokumen ini disusun secara modular dan terstruktur dala
 | **Kode & Nama Mata Kuliah** | **STI-310 — Sistem Operasi** (*Operating Systems*) |
 | **Bobot SKS / Tipe** | **3 SKS** / Tipe: **Teori** (150m Kuliah + 180m Mandiri) |
 | **Semester / Rumpun MK** | **Semester 3** / Sistem Komputer & Infrastruktur (Core STI) |
-| **Prasyarat Akademik** | `FST-204` Organisasi & Arsitektur Komputer |
+| **Prasyarat Akademik** | `STI-103` Arsitektur dan Organisasi Sistem Teknologi Informasi |
 | **CPL yang Dibebankan** | `P3` (Kernel OS, Konkurensi & Manajemen Memori), `KK3` (Infrastruktur Sistem) |
 | **Profil Lulusan (PL)** | `PL-2` (Cloud & Cyber Specialist) |
 | **Target PEO** | `PEO-1` (Professional Practice) |
