@@ -34,7 +34,7 @@ Buku Kurikulum Pendidikan Tinggi (KPT) Berbasis Outcome-Based Education (OBE) Pr
 | ----- | ----- | ----- |
 | Rektor Universitas Widya Gama Malang  | Dr. Anwar, SH., M.Hum. | 1 |
 | Wakil Rektor Bidang Akademik | Ir. Gigih Priyandoko, MT., Ph.D. | 2 |
-| Dekan Fakultas Sains dan Teknologi Informasi | Ir. Fitri Marisa, S.Kom., [M.Pd](http://m.pd)., Ph.D. | 3 |
+| Dekan Fakultas Sains dan Teknologi Informasi | Ir. Fitri Marisa, S.Kom., M.Pd., Ph.D. | 3 |
 | Ketua Program Studi Sistem dan Teknologi Informasi | Syahroni Wahyu Iriananda, S.Kom., M.T.  | 4 |
 
 Ditetapkan di	: Malang  
@@ -175,7 +175,7 @@ Tabel 1\. Daftar Singkatan	xi
 Tabel 2\. Identitas Program Studi	1  
 Tabel 3\. Hasil Evaluasi Kurikulum Berjalan	3  
 Tabel 4\. Hasil Masukan Stakeholder	4  
-Tabel 5\. Benchmarking Kurikuum	5  
+Tabel 5\. Benchmarking Kurikulum	5  
 Tabel 6\. Strategi Pencapaian Tujuan Program Studi	10  
 Tabel 7\. Program Educational Objectives	12  
 Tabel 8\. Rumusan Profil Lulusan	12  
@@ -192,7 +192,17 @@ Tabel 18\. Rekapitulasi Mata Kuliah	25
 
 # **DAFTAR GAMBAR**
 
-Gambar 1\. Pemetaan Kurikulum	31
+Gambar 1\. Pemetaan Kurikulum  
+Gambar 2\. Peta Kurikulum (Lampiran 20)  
+Gambar 3\. Alur SOP Pelaksanaan MBKM  
+Gambar 4\. Alur Prosedur SOP Evaluasi Kurikulum  
+Gambar 5\. Siklus Penjaminan Mutu PPEPP & CQI Kurikulum  
+Gambar 6\. Alur Prosedur SOP Tugas Akhir/Skripsi  
+Gambar 7\. Peta Jalan (Roadmap) Penelitian Program Studi 2026–2030  
+
+> Nomor halaman tidak dicantumkan karena pagination dibangkitkan ulang saat ekspor ke
+> DOCX/PDF. Gambar 1 (§8.5) dan Gambar 2 (Lampiran 20) menyajikan struktur 8 semester yang
+> sama dalam resolusi berbeda; keduanya wajib dibangkitkan ulang apabila struktur berubah.
 
 # **DAFTAR LAMPIRAN**
 
@@ -201,8 +211,8 @@ Struktur lampiran mengikuti 38 butir `Template_KPT_2024.docx`. Status mengikuti 
 
 | No | Butir Lampiran (Template KPT 2024) | Status | Sumber / Catatan |
 |:---:|---|:--:|---|
-| 1 | SK Tim Penyusun Kurikulum | 🔴 | Surat Tugas Dekan FSTI No. 025/PTS.030.H9.FSTI/ST/VIII/2026 |
-| 2 | SK Penetapan Kurikulum | 🔴 | SK Rector — menunggu pengesahan |
+| 1 | SK Tim Penyusun Kurikulum | 🟡 | Pemindaian Surat Tugas Dekan FSTI No. 025/PTS.030.H9.FSTI/ST/VIII/2026 (18 Agustus 2026) pada halaman TIM PENYUSUN — tingkat fakultas, wajib verifikasi |
+| 2 | SK Penetapan Kurikulum | 🔴 | SK Rektor — menunggu pengesahan |
 | 3 | Berita Acara Penyusunan Kurikulum | 🔴 | Sekretariat Kurikulum |
 | 4 | Notulensi Rapat Kurikulum | 🔴 | `ARSIP/KURIKULUM2025/Notulensi Rapat VMTS & Kurikulum ... 090626.pdf` + rapat lanjutan |
 | 5 | Daftar Hadir Rapat Kurikulum | 🔴 | Arsip sekretariat |
@@ -240,7 +250,7 @@ Struktur lampiran mengikuti 38 butir `Template_KPT_2024.docx`. Status mengikuti 
 | 37 | Pemetaan Laboratorium dan Sarana Pendukung Pembelajaran | 🔴 | Bagian Sarana-Prasarana |
 | 38 | Dokumen Sistem Penjaminan Mutu Internal terkait kurikulum | 🔴 | LPM/UPPS |
 
-**Rekapitulasi status:** 🟢 SIAP 14 · 🟡 RAKIT 5 · 🟠 PENULISAN BARU 4 · 🔴 UPPS 15 = **38 lampiran**.
+**Rekapitulasi status:** 🟢 SIAP 14 · 🟡 RAKIT 6 · 🟠 PENULISAN BARU 4 · 🔴 UPPS 14 = **38 lampiran**.
 Nomor halaman tidak dicantumkan karena pagination dibangkitkan ulang saat ekspor ke DOCX/PDF.
 
 # **DAFTAR SINGKATAN**
@@ -370,7 +380,7 @@ Berdasarkan hasil tracer study, diperoleh informasi mengenai masa tunggu lulusan
 
 ## **2.7 Benchmarking Kurikulum**
 
-**Tabel 5\.** Benchmarking Kurikuum
+**Tabel 5\.** Benchmarking Kurikulum
 
 | Perguruan Tinggi/Program Studi Pembanding | Aspek yang Dibandingkan | Hasil Benchmarking | Implikasi pada Kurikulum |
 | ----- | ----- | ----- | ----- |
@@ -501,7 +511,7 @@ Program Studi S1 Sistem dan Teknologi Informasi mengembangkan penyelenggaraan pe
 
 ## **5.1 Program Educational Objectives**
 
-   **Tabel 7\.** Program Educational Objectives
+**Tabel 7\.** Program Educational Objectives
 
 | Kode PEO | Rumusan PEO |
 | ----- | ----- |
@@ -799,7 +809,7 @@ Mata kuliah dalam kurikulum Program Studi Sistem dan Teknologi Informasi (SISTEK
 | Mata Kuliah Wajib Fakultas (FSTI) | 13 MK | 36 SKS |
 | Mata Kuliah Inti Program Studi (Core STI) | 28 MK | 79 SKS |
 | Mata Kuliah Pilihan Peminatan (Elektif) | 6 MK | 18 SKS |
-| Total Paket DiTempuh Mahasiswa  | 55 MK | 146 SKS |
+| Total Paket Ditempuh Mahasiswa  | 55 MK | 146 SKS |
 
 # **BAB VIII** **MATRIKS KURIKULUM, PETA KURIKULUM, DAN MASA TEMPUH**
 
@@ -1020,8 +1030,6 @@ Mahasiswa memilih **1 paket peminatan penuh**: 1 MK di Semester 5, 1 MK di Semes
 
 > **Portofolio ditawarkan:** 3 jalur × 6 MK = **18 MK / 54 SKS**. **Paket ditempuh mahasiswa:** 1 jalur = **6 MK / 18 SKS**.
 
-
-# 
 
 # **BAB IX** **MODALITAS PEMBELAJARAN DAN RENCANA PEMBELAJARAN SEMESTER**
 
@@ -1632,9 +1640,20 @@ Dokumen ini bersifat dinamis dan dapat ditinjau secara berkala melalui mekanisme
 
 1\. SK Tim Penyusun Kurikulum
 
-> 🔴 **Data UPPS — belum tersedia pada repositori kurikulum.** Salinan SK Tim Penyusun Kurikulum
-> (Surat Tugas Dekan FSTI) dilampirkan oleh Sekretariat Kurikulum/Fakultas. Nomor surat yang tercatat
-> pada dokumen ini: **025/PTS.030.H9.FSTI/ST/VIII/2026** — wajib diverifikasi terhadap arsip asli.
+> 🟡 **Pemindaian tersedia pada halaman TIM PENYUSUN dokumen ini.** Surat Tugas Dekan FSTI
+> **No. 025/PTS.030.H9.FSTI/ST/VIII/2026**, tertanggal **Malang, 18 Agustus 2026**, ditandatangani
+> Dekan FSTI **Ir. Fitri Marisa, S.Kom., M.Pd., Ph.D.**, menugaskan penyusunan **Buku KPT Fakultas
+> Sains dan Teknologi Informasi** kepada tim yang memuat unsur tiga program studi (Teknik Informatika,
+> Bisnis Digital, dan Sistem dan Teknologi Informasi). **Syahroni Wahyu Iriananda, S.Kom., M.T.**
+> tercantum sebagai anggota tim Sistem dan Teknologi Informasi.
+>
+> ⚠️ **Dua hal yang wajib diverifikasi terhadap arsip asli sebelum pengesahan:**
+>
+> 1. Surat tugas tersebut diterbitkan untuk **Buku KPT tingkat fakultas**, bukan khusus Program Studi
+>    SISTEKIN. Apabila pengesahan buku ini mensyaratkan SK Tim Penyusun tingkat program studi, SK
+>    tersendiri wajib diterbitkan.
+> 2. Nama, gelar, dan NDP seluruh anggota tim disalin dari pemindaian resolusi rendah. Transkripsi
+>    resmi daftar Tim Penyusun menjadi tanggung jawab Sekretariat Kurikulum/Fakultas.
 
 2\. SK Penetapan Kurikulum
 
@@ -2162,6 +2181,8 @@ Matriks keterlacakan 14 CPL berkode baku terhadap 55 mata kuliah paket ditempuh 
 
 ![][image7]
 
+Gambar 2\. Peta Kurikulum (Lampiran 20)
+
 > **Sumber gambar:** Peta Kurikulum disusun dari Dok 005 (struktur 8 semester) dan Dok 012 (analisis
 > jalur pondasi & tree prasyarat). Gambar wajib dibangkitkan ulang apabila terjadi perubahan struktur.
 
@@ -2263,9 +2284,9 @@ Untuk mata kuliah berbasis proyek (Project-Based Learning / PjBL) dengan beban 3
 | ----- | ----- |
 | Judul & Sifat Proyek | Pengembangan Sistem / Solusi TI Berbasis Kasus Nyata Industri atau Masyarakat (Kelompok 3–4 Mahasiswa / Mandiri) |
 | Sasaran Sub-CPMK | Mahasiswa mampu menganalisis kebutuhan, merancang arsitektur, mengimplementasikan kode/sistem, melakukan pengujian, serta menyusun dokumentasi proyek secara sistematis. |
-| Tahapan & Milestones Pengerjaan | **1\. Inisiasi & Analisis (Pekan 1–4):** Identifikasi masalah, pengumpulan data/kebutuhan pengguna, proposal proyek.**2\. Perancangan & Desain (Pekan 5–7):** Desain arsitektur, UML/ERD, Wireframe/UI-UX, spesifikasi sistem (Review UTS Pekan 8).**3\. Konstruksi & Implementasi (Pekan 9–12):** Coding/konfigurasi infrastruktur, integrasi modul, iterasi fitur utama.**4\. Pengujian, Penyempurnaan & Laporan (Pekan 13–15):** Testing (Unit/UAT), pembuatan dokumentasi & manual pengguna.**5\. Demoday & Evaluasi Final (Pekan 16):** Presentasi final, demonstrasi produk, penyerahan artefak proyek. |
-| Luaran (Deliverables) Wajib | 1\. Dokumen Proposal & Spesifikasi Kebutuhan Perangkat Lunak/Sistem (SKPL/SRS)2\. Repositori Source Code / Konfigurasi Sistem (GitHub/GitLab)3\. Produk Berfungsi (Working Software / Prototype / Model Teruji)4\. Laporan Akhir Proyek & Dokumentasi Pengujian5\. Video Demonstrasi Produk (3–5 menit) & Slide Presentasi |
-| Kriteria & Bobot Penilaian Proyek | • Kejelasan Analisis & Kualitas Desain Solusi (20%)• Kualitas Teknis Eksekusi & Fungsionalitas Produk (30%)• Pengujian, Keandalan & Kelengkapan Dokumentasi (20%)• Presentasi, Demoday & Penguasaan Tanya Jawab (15%)• Kerjasama Tim, Kontribusi Individu & Peer Assessment (15%) |
+| Tahapan & Milestones Pengerjaan | **1\. Inisiasi & Analisis (Pekan 1–4):** Identifikasi masalah, pengumpulan data/kebutuhan pengguna, proposal proyek.<br>**2\. Perancangan & Desain (Pekan 5–7):** Desain arsitektur, UML/ERD, Wireframe/UI-UX, spesifikasi sistem (Review UTS Pekan 8).<br>**3\. Konstruksi & Implementasi (Pekan 9–12):** Coding/konfigurasi infrastruktur, integrasi modul, iterasi fitur utama.<br>**4\. Pengujian, Penyempurnaan & Laporan (Pekan 13–15):** Testing (Unit/UAT), pembuatan dokumentasi & manual pengguna.<br>**5\. Demoday & Evaluasi Final (Pekan 16):** Presentasi final, demonstrasi produk, penyerahan artefak proyek. |
+| Luaran (Deliverables) Wajib | 1\. Dokumen Proposal & Spesifikasi Kebutuhan Perangkat Lunak/Sistem (SKPL/SRS)<br>2\. Repositori Source Code / Konfigurasi Sistem (GitHub/GitLab)<br>3\. Produk Berfungsi (Working Software / Prototype / Model Teruji)<br>4\. Laporan Akhir Proyek & Dokumentasi Pengujian<br>5\. Video Demonstrasi Produk (3–5 menit) & Slide Presentasi |
+| Kriteria & Bobot Penilaian Proyek | • Kejelasan Analisis & Kualitas Desain Solusi (20%)<br>• Kualitas Teknis Eksekusi & Fungsionalitas Produk (30%)<br>• Pengujian, Keandalan & Kelengkapan Dokumentasi (20%)<br>• Presentasi, Demoday & Penguasaan Tanya Jawab (15%)<br>• Kerjasama Tim, Kontribusi Individu & Peer Assessment (15%) |
 
 24\. Rubrik Penilaian
 
@@ -2286,19 +2307,24 @@ menentukan klaster MK yang diampu, lalu menerapkan rubrik evaluasi yang bersesua
 
 | Klaster | Mata Kuliah |
 | :----: | --- |
-| **K-1** | `STI-102` Kalkulus · `STI-103` Arsitektur dan Organisasi Sistem Teknologi Informasi · `STI-204` Matematika Diskrit dan Logika · `STI-205` Aljabar Linear dan Matriks · `STI-418` Dasar Keamanan Informasi · `FST-408` Probabilitas dan Statistika · `FST-611` Metodologi Penelitian |
-| **K-2** | `FST-102` Algoritma dan Pemrograman · `FST-203` Struktur Data dan Algoritma · `FST-207` Sistem Basis Data · `STI-311` Pengembangan Web Front End · `STI-416` Pengembangan Web Back End · `STI-522` Pemrograman Aplikasi Mobile · `STI-415` Gudang Data & Kecerdasan Bisnis · `STI-625` Rekayasa Platform Digital |
-| **K-3** | `STI-307` Sistem Cerdas · `STI-413` Pembelajaran Mesin · `STI-414` Pengantar NLP & Temu Balik Informasi · `STI-624` Pembelajaran Mendalam & Jaringan Saraf · `STI-521` Internet untuk Segala (IoT) · `STI-417` Komputasi Awan · `STI-519` Keamanan Informasi Lanjut · `STI-726` Integrasi Layanan Cerdas Berbasis AI · seluruh MK Pilihan `STA` dan `STB` |
-| **K-4** | `STI-306` Analisis dan Perancangan Sistem Informasi · `STI-309` Rekayasa Perangkat Lunak · `STI-523` Manajemen Proyek TI · `STI-727` Smart City & Pemerintahan Digital · `STI-728` Inovasi Teknologi dan Startup Digital · `FST-610` Capstone Project FSTI · `FST-612` Praktik Kerja Lapangan (PKL) · `FST-613` Pra-Skripsi / Seminar Proposal · `FST-714` Skripsi / Tugas Akhir |
+| **K-1** | `STI-102` Kalkulus · `STI-103` Arsitektur dan Organisasi Sistem Teknologi Informasi · `STI-204` Matematika Diskrit dan Logika · `STI-205` Aljabar Linear dan Matriks · `STI-418` Dasar Keamanan Informasi · `FST-408` Probabilitas dan Statistika · `FST-611` Metodologi Penelitian · `FST-101` Dasar Teknologi Digital · `STI-101` Pengantar Sistem dan Teknologi Informasi |
+| **K-2** | `FST-102` Algoritma dan Pemrograman · `FST-203` Struktur Data dan Algoritma · `FST-207` Sistem Basis Data · `STI-311` Pengembangan Web Front End · `STI-416` Pengembangan Web Back End · `STI-522` Pemrograman Aplikasi Mobile · `STI-415` Gudang Data & Kecerdasan Bisnis · `STI-625` Rekayasa Platform Digital · `STI-308` Desain & Prototyping UI/UX · `STI-520` Penambangan Data & Visualisasi Data · `STC-501` Riset & Desain Pengalaman Pengguna (UX) · `STC-601` Rekayasa & Otomasi Proses Bisnis (BPA) · `STC-602` Rekayasa Aplikasi Industri Vertikal (FinTech & EdTech) · `STC-701` Media Imersif & Pengembangan XR · `STC-702` Arsitektur SaaS & Multi-Tenansi |
+| **K-3** | `STI-307` Sistem Cerdas · `STI-413` Pembelajaran Mesin · `STI-414` Pengantar NLP & Temu Balik Informasi · `STI-624` Pembelajaran Mendalam & Jaringan Saraf · `STI-521` Internet untuk Segala (IoT) · `STI-417` Komputasi Awan · `STI-519` Keamanan Informasi Lanjut · `STI-726` Integrasi Layanan Cerdas Berbasis AI · `FST-204` Pengantar Kecerdasan Artifisial & Data · `STI-310` Sistem Operasi · `STI-312` Jaringan Komputer · seluruh MK Pilihan `STA` dan `STB` |
+| **K-4** | `STI-306` Analisis dan Perancangan Sistem Informasi · `STI-309` Rekayasa Perangkat Lunak · `STI-523` Manajemen Proyek TI · `STI-727` Smart City & Pemerintahan Digital · `STI-728` Inovasi Teknologi dan Startup Digital · `FST-610` Capstone Project FSTI · `FST-612` Praktik Kerja Lapangan (PKL) · `FST-613` Pra-Skripsi / Seminar Proposal · `FST-714` Skripsi / Tugas Akhir · `MKU-204` Kewirausahaan I · `MKU-507` Kuliah Pengabdian Kepada Masyarakat (KPM) · `MKU-508` Kewirausahaan II (0 SKS) · `STC-703` Manajemen Produk Digital & Praktik Agile |
 
-> 🟠 **Butir terbuka — MK belum terpetakan ke klaster.** Dok 018 §3 hanya mendaftarkan sebagian mata
-> kuliah. MK berikut **belum memiliki klaster rubrik** dan wajib ditetapkan oleh Tim Kurikulum/GPM:
-> seluruh 8 MKWU (`MKU-101`, `MKU-102`, `MKU-103`, `MKU-204`, `MKU-405`, `MKU-507`, …) ·
-> `FST-101` Dasar Teknologi Digital · `FST-204` Pengantar Kecerdasan Artifisial & Data ·
-> `FST-205` Bahasa Inggris Dasar untuk TI · `FST-206` Etika Profesi & Hukum Digital ·
-> `STI-101` Pengantar Sistem dan Teknologi Informasi · `STI-308` Desain & Prototyping UI/UX ·
-> `STI-310` Sistem Operasi · `STI-312` Jaringan Komputer · `STI-520` Penambangan Data & Visualisasi Data ·
-> seluruh 6 MK Pilihan `STC`.
+> 🟠 **Butir terbuka — 7 MK belum terpetakan ke klaster.** Pada 12 Desember 2026 Dok 018 §3
+> dikoreksi terhadap Dok 005: 16 dari 23 MK yang sebelumnya tanpa klaster kini **telah dipetakan**
+> ke K-1 (+2), K-2 (+7), K-3 (+3), dan K-4 (+4) — lihat tabel 24.2 di atas. Tersisa **7 MK**
+> yang tidak dapat dipetakan ke K-1 s.d. K-4 karena keempat rubrik tersebut mensyaratkan artefak
+> teknis (formula, kode + repositori Git, pipeline ML, atau MVP produk):
+> `MKU-101` Agama I · `MKU-102` Pancasila · `MKU-103` Bahasa Indonesia · `MKU-405` Kewarganegaraan ·
+> `MKU-406` Agama II (0 SKS) · `FST-205` Bahasa Inggris Dasar untuk TI ·
+> `FST-206` Etika Profesi & Hukum Digital.
+>
+> **Usulan K-5 "MKWU, Bahasa, Etika & Humaniora"** beserta rubrik lengkap dan dasar pemetaan
+> tersedia pada **Dok 018 §3 (KLASTER 5) dan §3.1**. Klaster tersebut **belum disahkan** dan
+> merupakan kewenangan Rapat Tim Kurikulum / GPM. Selama K-5 belum disahkan, ketujuh MK di atas
+> tetap berstatus tanpa klaster rubrik dan tabel 24.1, 24.3, 24.4, serta 24.5 tidak memuat K-5.
 
 **24.3 Bentuk Asesmen per Klaster**
 
@@ -2338,11 +2364,11 @@ menentukan klaster MK yang diampu, lalu menerapkan rubrik evaluasi yang bersesua
 | **Cukup** | 56 – 67 | Kriteria dasar terpenuhi sebagian |
 | **Kurang** | < 56 | Kriteria dasar tidak terpenuhi |
 
-> **Catatan koreksi kode terhadap Dok 018 §3.** Dok 018 masih memakai kode pra-pertukaran Semester 6–7:
-> `STI-727 Platform Engineering` ( seharusnya `STI-625` Rekayasa Platform Digital) dan
-> `STI-726 Deep Learning` (seharusnya `STI-624` Pembelajaran Mendalam & Jaringan Saraf), serta memakai
-> `STI-726` untuk dua MK berbeda. Daftar di atas telah diselaraskan dengan **Dok 005**; koreksi pada
-> Dok 018 sendiri masih menunggu pengesahan Tim Kurikulum.
+> **Catatan koreksi kode terhadap Dok 018 §3 (diperbarui 12 Desember 2026).** Dok 018 §3 sebelumnya
+> memakai kode pra-pertukaran Semester 6–7 (`STI-727 Platform Engineering` dan `STI-726 Deep Learning`)
+> serta memakai `STI-726` untuk dua MK berbeda. **Koreksi tersebut kini telah diterapkan pada Dok 018
+> sendiri**, sehingga tabel 24.2 di atas dan Dok 018 §3 sudah selaras dengan **Dok 005**. Butir yang
+> masih terbuka hanyalah pengesahan klaster K-5 (lihat butir 🟠 di atas).
 
 25\. Instrumen Penilaian CPL
 
@@ -2427,7 +2453,9 @@ Capstone Project FSTI, PKL, serta mata kuliah tingkat akhir. Rincian konversi pe
 
 Mengacu pada Permendikbudristek No. 53 Tahun 2023 Pasal 17–18, Dok 006, dan Dok 034, SOP ini mengatur pelaksanaan kegiatan Merdeka Belajar–Kampus Merdeka (MBKM) dari tahap pengajuan proposal hingga rekognisi kredit akademik. Mahasiswa berhak menempuh maksimal 20 SKS per semester di luar program studi dan maksimal 40 SKS (2 semester) di luar perguruan tinggi melalui tiga skema: *Free Form* (bebas), *Structured Form* (disetarakan langsung dengan paket MK kurikulum), dan *Hybrid Form* (gabungan).
 
-**![][image8]**
+![][image8]
+
+Gambar 3\. Alur SOP Pelaksanaan MBKM
 
 **27.2 Sembilan Bentuk Kegiatan Pembelajaran (BKP) MBKM**
 
@@ -2531,7 +2559,9 @@ Sub-CPMK, skema 4 titik asesmen, serta penerapan pembelajaran berpusat pada maha
 
 **Alur Prosedur SOP Evaluasi Kurikulum:**
 
-**![][image9]**
+![][image9]
+
+Gambar 4\. Alur Prosedur SOP Evaluasi Kurikulum
 
 1. Pengumpulan data Ketercapaian CPL/CPMK, Rekap Nilai, dan Umpan Balik Stakeholder (Survei/Tracer Study).
 2. Analisis Evaluasi Formatif Semesteran oleh Tim Kurikulum dan GPM/BPM.
@@ -2556,11 +2586,13 @@ pemangku kepentingan.
 | **4\. Pengendalian (P)** | Melaksanakan *Root Cause Analysis* (RCA) atas CPL/MK di bawah target dan membahas *skills gap* industri dalam Rapat Tinjauan Manajemen (RTM) | Notulen RTM, Laporan RCA, Rencana Tindak Lanjut (RTL) |
 | **5\. Peningkatan (P)** | Melaksanakan perbaikan berkelanjutan (*Continuous Quality Improvement* / CQI) pada RPS, modul praktikum, fasilitas lab, atau pemutakhiran kurikulum 4–5 tahunan | Revisi RPS/Silabus, Dokumen Pengembangan Kurikulum |
 
-### ***1\. Diagram Konsep Siklus Evaluasi Kurikulum (PPEPP & CQI)***
+**Diagram Konsep Siklus Evaluasi Kurikulum (PPEPP & CQI)**
 
-### ***![][image10]***
+![][image10]
 
-### ***2\. Matriks Konsep Operasional Lampiran 31 (SOP Evaluasi Kurikulum)***
+Gambar 5\. Siklus Penjaminan Mutu PPEPP & CQI Kurikulum
+
+**Matriks Konsep Operasional SOP Evaluasi Kurikulum**
 
 | *Tahap Siklus PPEPP* | *Fokus Evaluasi & Aktivitas Inti* | *Instrumen / Sumber Data* | *Penanggung Jawab* | *Output & Bukti Sahih* |
 | :---- | :---- | :---- | :---- | :---- |
@@ -2620,7 +2652,9 @@ Tugas 2, dan UAS berbentuk *Case Method* / *Team-Based Project*.
 
 **Alur Prosedur SOP Tugas Akhir/Skripsi:**
 
-**![][image11]**
+![][image11]
+
+Gambar 6\. Alur Prosedur SOP Tugas Akhir/Skripsi
 
 1. Pengajuan Topik/Opsi Tugas Akhir (Skripsi, Capstone Project, Prototype/Startup, Publikasi Ilmiah) &
    Verifikasi Prasyarat SKS.
@@ -2667,17 +2701,19 @@ Sumber: Dok 009 (Pedoman Capstone Project dan Tugas Akhir Non-Skripsi).
 
 Peta Jalan (Roadmap) Penelitian Program Studi SISTEKIN (2026-2030):
 
-### **1\. Diagram Alir Peta Jalan (Roadmap) Penelitian (2026–2030)**
+**Diagram Alir Peta Jalan (Roadmap) Penelitian (2026–2030)**
 
-### **![][image12]**
+![][image12]
 
-### **2\. Matriks Konsep Operasional Roadmap Penelitian (Lampiran 34)**
+Gambar 7\. Peta Jalan (Roadmap) Penelitian Program Studi 2026–2030
+
+**Matriks Konsep Operasional Roadmap Penelitian**
 
 | Fase & Periode | Tema Strategis Penelitian | Fokus Topik & Sub-Bidang Keilmuan | Keterkaitan Peminatan & MK Kunci | Target Luaran & Indikator |
 | :---- | :---- | :---- | :---- | :---- |
-| **Fase 1**  *(2026–2027)*  | **Applied AI & Intelligent System Architecture** | • Pengembangan model ML/DL terapan untuk kebutuhan bisnis & industri • Algoritma NLP Bahasa Indonesia & *Information Retrieval*  • Arsitektur basis data cerdas, DWH/BI, & sistem pendukung keputusan enterprise  | **P1: Integrated Smart Systems**  (STI-307, STI-413, STI-414, STI-624, STA-501, STA-601, STA-702)  | • Prototipe model AI & sistem cerdas (TRL 4–5) • Dataset/korpus lokal teranotasi • Publikasi jurnal nasional terakreditasi (SINTA) & prosiding  |
-| **Fase 2**  *(2027–2028)*  | **Smart Infrastructure, Cloud & Cyber Resilience** | • Integrasi *IoT-Edge Computing* & analitik sensor waktu nyata • Rekayasa keamanan infrastruktur komputasi awan (*Cloud/DevOps*) • Operasionalisasi model (*MLOps*) & tata kelola ketahanan siber (COBIT/ISO 27001\)  | **P2: Cloud Infra & Cybersecurity**  (STI-417, STI-418, STI-519, STI-521, STB-501..703, STA-701, STA-703)  | • Sistem infrastruktur cerdas & *pipeline* MLOps teruji mitra (TRL 6\) • Pendaftaran HKI / Hak Cipta perangkat lunak • Publikasi jurnal SINTA 1–2 / Scopus  |
-| **Fase 3**  *(2029–2030)*  | **Autonomous Digital Platform & Smart Governance Innovation** | • Rekayasa platform digital otonom terdistribusi skala besar (*Microservices* & *SaaS*) • Ekosistem *Smart City* & tata kelola pemerintahan digital (SPBE) • Hilirisasi inovasi platform *technopreneurship* & inkubasi *startup* digital  | **P3: Digital Platform Eng. & Lintas Peminatan**  (STI-625, STI-726, STI-727, STI-728, STC-501..703, FST-610)  | • Produk digital siap pakai / komersialisasi industri (TRL ≥ 7\) • Perusahaan rintisan (*tech startup*) & mitra DUDI berkelanjutan • Publikasi jurnal internasional bereputasi (Scopus/WoS)  |
+| **Fase 1**  *(2026–2027)*  | **Applied AI & Intelligent System Architecture** | • Pengembangan model ML/DL terapan untuk kebutuhan bisnis & industri<br>• Algoritma NLP Bahasa Indonesia & *Information Retrieval*<br>• Arsitektur basis data cerdas, DWH/BI, & sistem pendukung keputusan enterprise  | **P1: Integrated Smart Systems**  (STI-307, STI-413, STI-414, STI-624, STA-501, STA-601, STA-702)  | • Prototipe model AI & sistem cerdas (TRL 4–5)<br>• Dataset/korpus lokal teranotasi<br>• Publikasi jurnal nasional terakreditasi (SINTA) & prosiding  |
+| **Fase 2**  *(2027–2028)*  | **Smart Infrastructure, Cloud & Cyber Resilience** | • Integrasi *IoT-Edge Computing* & analitik sensor waktu nyata<br>• Rekayasa keamanan infrastruktur komputasi awan (*Cloud/DevOps*)<br>• Operasionalisasi model (*MLOps*) & tata kelola ketahanan siber (COBIT/ISO 27001\)  | **P2: Cloud Infra & Cybersecurity**  (STI-417, STI-418, STI-519, STI-521, STB-501..703, STA-701, STA-703)  | • Sistem infrastruktur cerdas & *pipeline* MLOps teruji mitra (TRL 6\)<br>• Pendaftaran HKI / Hak Cipta perangkat lunak<br>• Publikasi jurnal SINTA 1–2 / Scopus  |
+| **Fase 3**  *(2029–2030)*  | **Autonomous Digital Platform & Smart Governance Innovation** | • Rekayasa platform digital otonom terdistribusi skala besar (*Microservices* & *SaaS*)<br>• Ekosistem *Smart City* & tata kelola pemerintahan digital (SPBE)<br>• Hilirisasi inovasi platform *technopreneurship* & inkubasi *startup* digital  | **P3: Digital Platform Eng. & Lintas Peminatan**  (STI-625, STI-726, STI-727, STI-728, STC-501..703, FST-610)  | • Produk digital siap pakai / komersialisasi industri (TRL ≥ 7\)<br>• Perusahaan rintisan (*tech startup*) & mitra DUDI berkelanjutan<br>• Publikasi jurnal internasional bereputasi (Scopus/WoS)  |
 
 35\. Roadmap Pengabdian kepada Masyarakat Program Studi
 
@@ -2692,8 +2728,8 @@ Tabel Pemetaan Dosen Tetap Perguruan Tinggi (DTPR) Fakultas Sains dan Teknologi 
 | :---: | ----- | ----- | ----- |
 | 1 | Ir. Fitri Marisa, S.Kom., M.Pd., Ph.D. | Dekan FSTI | System Information & Data Science |
 | 2 | Aviv Yuniar Rahman, S.T., M.T., Ph.D. | Ketua Tim Kurikulum / Kaprodi Teknik Informatika | Intelligent Systems & Software Engineering |
-| 3 | Mamba'us Sa'adah, S.ST., M.T. | Sekretaris Tim Kurikulum | Network, Cloud Computing & Cybersecurity |
-| 4 | Ahmad Fairuzabadi, S.Kom., M.Kom. | Anggota Tim Kurikulum | IT Governance, Enterprise Architecture & ERP |
+| 3 | Mamba'us Sa'adah, S.ST., M.T. | Anggota Tim Kurikulum — Sistem dan Teknologi Informasi | Network, Cloud Computing & Cybersecurity |
+| 4 | Ahmad Fairuzabadi, S.Kom., M.Kom. | Sekretaris Tim Kurikulum | IT Governance, Enterprise Architecture & ERP |
 | 5 | Syahroni Wahyu Iriananda, S.Kom., M.T. | Ketua Program Studi SISTEKIN | UI/UX Design & Digital Platform Engineering |
 
 > ⚠️ **Data UPPS — wajib diverifikasi sebelum pengesahan.** Tabel di atas hanya memuat 5 dosen dan
@@ -2701,8 +2737,16 @@ Tabel Pemetaan Dosen Tetap Perguruan Tinggi (DTPR) Fakultas Sains dan Teknologi 
 > Pengantar** dokumen ini, yang keduanya menetapkan **Syahroni Wahyu Iriananda, S.Kom., M.T. sebagai
 > Ketua Program Studi Sistem dan Teknologi Informasi**. Versi tabel sebelumnya menugaskan peran
 > tersebut kepada Ahmad Fairuzabadi, S.Kom., M.Kom. dan menempatkan Syahroni Wahyu Iriananda sebagai
-> Sekprodi Teknik Informatika — kontradiksi ini telah dihapus. Kelengkapan daftar dosen, pendidikan,
-> bidang keahlian, dan homebase tetap menjadi tanggung jawab Bagian Kepegawaian/Fakultas.
+> Sekprodi Teknik Informatika — kontradiksi ini telah dihapus.
+>
+> 📌 **Koreksi terhadap Surat Tugas No. 025/PTS.030.H9.FSTI/ST/VIII/2026 (pemindaian pada halaman
+> TIM PENYUSUN).** Surat tugas menetapkan **Ahmad Fairuzabadi, S.Kom., M.Kom. sebagai Sekretaris**
+> dan **Mamba'us Sa'adah, S.ST., M.T. sebagai anggota tim Sistem dan Teknologi Informasi**. Versi
+> tabel sebelumnya justru menukar kedua peran tersebut; susunan di atas kini mengikuti surat tugas.
+>
+> Peran **"Kaprodi Teknik Informatika"** pada baris 2 serta jabatan struktural lain yang tidak
+> tercantum dalam surat tugas wajib diverifikasi oleh Bagian Kepegawaian/Fakultas. Kelengkapan daftar
+> dosen, pendidikan, bidang keahlian, dan homebase tetap menjadi tanggung jawab unit tersebut.
 
 37\. Pemetaan Laboratorium dan Sarana Pendukung Pembelajaran
 
