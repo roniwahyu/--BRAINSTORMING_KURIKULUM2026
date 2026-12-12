@@ -3,7 +3,7 @@
 Verifikator Ground Truth Kurikulum 2025 (SIAKAD).
 
 SUMBER TUNGGAL KEBENARAN (single source of truth) untuk seluruh data Kurikulum 2025:
-    KURIKULUM2025/Laporan Daftar Kurikulum Prodi Sistekin.pdf
+    ARSIP/KURIKULUM2025/Laporan Daftar Kurikulum Prodi Sistekin.pdf
     (Laporan resmi SIAKAD, dicetak 05 Agustus 2026, 3 halaman, 56 MK / 146 SKS)
 
 Skrip ini mengekstrak data mentah dari PDF tersebut, lalu memverifikasi bahwa
@@ -24,7 +24,7 @@ except ImportError:
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROOT = os.path.dirname(BASE)
-PDF_GT = os.path.join(ROOT, "KURIKULUM2025", "Laporan Daftar Kurikulum Prodi Sistekin.pdf")
+PDF_GT = os.path.join(ROOT, "ARSIP", "KURIKULUM2025", "Laporan Daftar Kurikulum Prodi Sistekin.pdf")
 DOK024 = os.path.join(BASE, "024_MATRIKS_EKIVALENSI_KURIKULUM2025_KE_KURIKULUM2026.md")
 DOK005 = os.path.join(BASE, "005_STRUKTUR_KURIKULUM_8_SEMESTER_DAN_PEMINATAN.md")
 
